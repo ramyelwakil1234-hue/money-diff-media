@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-06T21:05:31Z",
+  "fetched_at_utc": "2026-12-06T21:06:21Z",
   "sources": {
     "coinmetrics": {
       "ok": true,
@@ -14,10 +14,10 @@
       "ok": true,
       "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=365&interval=daily",
       "file": "coingecko_btc_usd_daily.csv",
-      "rows": 365,
-      "first": "2025-12-07",
-      "last": "2026-12-06",
-      "note": "CoinGecko daily points at 00:00 UTC; the last row may be a live intraday price"
+      "rows": 366,
+      "first": "2025-12-06",
+      "last": "2026-12-06 (live)",
+      "note": "CoinGecko 00:00 UTC points relabelled as the previous UTC day's close, to line up with the other sources; a final '(live)' row is an intraday price"
     },
     "fred_cbbtcusd": {
       "ok": true,
