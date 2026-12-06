@@ -1,0 +1,19 @@
+p261207-01 v2fix audio check, file media/2026-12-07/p261207-01_v2fix_1.mp4, Dec 6 2026 evening
+Duration 40.3 s; integrated loudness -14.8 LUFS; sample peak -1.9 dBFS
+Speech-to-text: Whisper small.en via sherpa-onnx
+
+[ 0.16- 2.36] Chat GPT's new tax estimate.
+[ 2.84- 5.12] What if a crypto trade is missing from its inputs?
+[ 5.62-11.22] On December 3rd, OpenAI began rolling out tax check-up to eligible U.S. users.
+[11.72-13.22] It estimates what you may owe.
+[13.72-15.04] It doesn't file or pay.
+[15.58-18.78] Puzzle, you told at your salary and one crypto sale. What's missing?
+[19.24-20.52] 3, 2, 1.
+[21.30-26.62] The swap you forgot. In this sample, it's in the exchange export, not in what you typed.
+[27.14-31.04] In the U.S., trading one crypto for another can be a taxable sale too.
+[31.56-34.98] An estimate can miss a trade absent from the information it uses.
+[35.44-36.62] Check the source records.
+[37.12-40.30] Which record would you check first? Tell us in the comments.
+
+Pauses over 0.45 s between speech blocks (s): [0.48, 0.5, 0.5, 0.5, 0.54, 0.46, 0.78, 0.52, 0.52, 0.46, 0.5]
+Shorter in-speech pauses 0.12 to 0.45 s (s): [0.32, 0.12, 0.2, 0.44, 0.12, 0.24, 0.28]

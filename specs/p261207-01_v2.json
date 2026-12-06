@@ -1,0 +1,63 @@
+{
+ "css": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nbody{width:1080px;height:1920px;background:#101418;color:#f4f1ea;font-family:Inter,sans-serif;position:relative;overflow:hidden}\n.w{position:absolute;left:70px;right:70px;top:190px}\n.k{font-size:34px;letter-spacing:6px;color:#9aa3ad;font-weight:700;margin-bottom:36px}\nh1{font-size:68px;line-height:1.15;font-weight:800;margin-bottom:40px}\n.c{background:#1c2229;border-radius:22px;padding:30px 36px;margin-bottom:26px;font-size:44px;line-height:1.4}\n.c small{display:block;font-size:32px;color:#9aa3ad}\n.red{border:4px solid #ff5c5c;background:#3a1e23}.grn{border:4px solid #3ddc97;background:#163126}\n.dash{border:4px dashed #5a6470;background:transparent;text-align:center;color:#9aa3ad}\n.r{color:#ff5c5c;font-weight:800}.g{color:#3ddc97;font-weight:800}\n.big{font-size:260px;font-weight:900;text-align:center;margin-top:20px}\nul{list-style:none}li{font-size:46px;line-height:1.35;margin:10px 0}li:before{content:\"\\2713  \";color:#3ddc97}\n.tag{display:inline-block;font-size:30px;font-weight:800;letter-spacing:3px;background:#ff5c5c;color:#101418;padding:6px 16px;border-radius:10px;margin-bottom:24px}\n.cap{position:absolute;left:70px;right:70px;top:1330px;font-size:50px;line-height:1.3;font-weight:700;text-align:center;background:rgba(0,0,0,.55);border-radius:18px;padding:24px 28px}\n.f{position:absolute;left:70px;right:70px;bottom:150px;font-size:30px;color:#9aa3ad;line-height:1.4}\n.n{font-size:40px;line-height:1.4;color:#c9ccd1;margin-bottom:26px}.src{font-size:30px;color:#9aa3ad}.mono{font-family:'DejaVu Sans Mono',monospace;font-size:36px;line-height:1.6;white-space:pre}</style>",
+ "wrap": "<div class=w>{body}</div><div class=cap>{caption}</div><div class=f>Sample data. Educational only, not financial or tax advice.</div>",
+ "caption": true,
+ "lead_in": 0.15,
+ "scenes": [
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "ChatGPT's new tax estimate: what if a crypto trade is missing from its inputs?",
+     "html": "<div class=k>MONEY DIFF · AI + MONEY</div><h1>ChatGPT's new tax estimate: what if a crypto trade is missing from its inputs?</h1>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "On December third, OpenAI began rolling out Tax Checkup to eligible US users. It estimates what you may owe. It doesn't file or pay.",
+     "cap": "On December 3, OpenAI began rolling out Tax Checkup to eligible US users. It estimates what you may owe. It doesn't file or pay.",
+     "html": "<div class=k>MONEY DIFF · AI + MONEY</div><span class=tag>NEW · DEC 3, 2026</span><h1>Tax Checkup in ChatGPT</h1><div class=c>Estimates what you may owe or get back<br>Does not file your return<br>Does not make payments<small>Rolling out to eligible US users</small></div><div class=src>Source: OpenAI ChatGPT release notes</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.75,
+   "frames": [
+    {
+     "say": "Puzzle. You told it your salary and one crypto sale. What's missing? Three. Two. One.",
+     "html": "<div class=k>MONEY DIFF · PUZZLE</div><span class=tag>SAMPLE DATA</span><h1>What you told the estimate</h1><div class=c>Salary&nbsp; $62,000<br>Sold Coin A in May&nbsp; $1,400</div><div class=\"c dash\">What's missing?<br>3 · 2 · 1</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "The swap you forgot. In this sample, it's in the exchange export, not in what you typed. In the US, trading one crypto for another can be a taxable sale too.",
+     "html": "<div class=k>MONEY DIFF · ANSWER</div><span class=tag>SAMPLE DATA</span><h1>The swap you forgot</h1><div class=\"c red\"><small>Mar 2</small>Coin A → Coin B: <span class=r>not entered</span></div><div class=n>In this sample, it's in the exchange export. Not in what you typed.</div><div class=c><small>US</small>Trading one crypto for another can be a taxable sale.</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "An estimate can miss a trade absent from the information it uses. Check the source records.",
+     "html": "<div class=k>MONEY DIFF · TAKEAWAY</div><h1>An estimate can miss a trade absent from the information it uses.</h1><div class=\"c grn\">Check the source records<small>Exchange exports · wallet histories · old or closed accounts</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Which record would you check first? Tell us in the comments.",
+     "html": "<div class=k>MONEY DIFF · YOUR TURN</div><h1>Which record would you check first?</h1><div class=c>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}

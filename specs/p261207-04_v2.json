@@ -1,0 +1,64 @@
+{
+ "css": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nbody{width:1080px;height:1920px;background:#101418;color:#f4f1ea;font-family:Inter,sans-serif;position:relative;overflow:hidden}\n.w{position:absolute;left:70px;right:70px;top:190px}\n.k{font-size:34px;letter-spacing:6px;color:#9aa3ad;font-weight:700;margin-bottom:36px}\nh1{font-size:68px;line-height:1.15;font-weight:800;margin-bottom:40px}\n.c{background:#1c2229;border-radius:22px;padding:30px 36px;margin-bottom:26px;font-size:44px;line-height:1.4}\n.c small{display:block;font-size:32px;color:#9aa3ad}\n.red{border:4px solid #ff5c5c;background:#3a1e23}.grn{border:4px solid #3ddc97;background:#163126}\n.dash{border:4px dashed #5a6470;background:transparent;text-align:center;color:#9aa3ad}\n.r{color:#ff5c5c;font-weight:800}.g{color:#3ddc97;font-weight:800}\n.big{font-size:260px;font-weight:900;text-align:center;margin-top:20px}\nul{list-style:none}li{font-size:46px;line-height:1.35;margin:10px 0}li:before{content:\"\\2713  \";color:#3ddc97}\n.tag{display:inline-block;font-size:30px;font-weight:800;letter-spacing:3px;background:#ff5c5c;color:#101418;padding:6px 16px;border-radius:10px;margin-bottom:24px}\n.cap{position:absolute;left:70px;right:70px;top:1330px;font-size:50px;line-height:1.3;font-weight:700;text-align:center;background:rgba(0,0,0,.55);border-radius:18px;padding:24px 28px}\n.f{position:absolute;left:70px;right:70px;bottom:150px;font-size:30px;color:#9aa3ad;line-height:1.4}\n.n{font-size:40px;line-height:1.4;color:#c9ccd1;margin-bottom:26px}.src{font-size:30px;color:#9aa3ad}.mono{font-family:'DejaVu Sans Mono',monospace;font-size:36px;line-height:1.6;white-space:pre}</style>",
+ "wrap": "<div class=w>{body}</div><div class=cap>{caption}</div><div class=f>Sample data. Educational only, not financial or tax advice.</div>",
+ "caption": true,
+ "lead_in": 0.15,
+ "scenes": [
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Need a crypto wallet balance for November thirtieth? Here's how to reconstruct it.",
+     "cap": "Need a crypto wallet balance for November 30? Here's how to reconstruct it.",
+     "html": "<div class=k>MONEY DIFF · HOW TO · MONTH-END CLOSE</div><h1>How to reconstruct a crypto wallet balance for Nov 30</h1>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "A current screenshot doesn't establish a past balance. Some reports only show current balances.",
+     "html": "<div class=k>MONEY DIFF · THE PROBLEM</div><h1>A current screenshot doesn't establish a past balance.</h1><div class=c>Some reports only show current balances.</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Download a statement or export for the month, if available.",
+     "html": "<div class=k>MONEY DIFF · STEP 1</div><h1>Download a statement or export for the month, if available.</h1><div class=c>PDF or CSV</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Start with a verified opening balance. Add complete signed movements and fees once, through a defined cutoff.",
+     "html": "<div class=k>MONEY DIFF · STEP 2</div><span class=tag>SAMPLE DATA · BTC</span><div class=c><div class=mono>Nov 1 00:00 UTC opening  1.2500\nNov 12 sent             -0.0600\nNov 12 network fee      -0.0100\nNov 30 23:59 UTC        1.1800</div><small>Cutoff Nov 30 23:59 UTC · fee not included in the sent amount</small></div><div class=n>Verified opening balance + complete signed movements and fees, once, through a defined cutoff.</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Record transfers crossing the cutoff separately; don't count the same transfer twice.",
+     "html": "<div class=k>MONEY DIFF · STEP 3</div><span class=tag>SAMPLE DATA</span><div class=c><div class=mono>Sent     Nov 30 23:50 UTC\nArrived  Dec 1  00:20 UTC</div></div><h1>Record it separately. Count it once.</h1>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Save the records, cutoff, reconciliation and unresolved differences. What's your month end headache?",
+     "html": "<div class=k>MONEY DIFF · STEP 4</div><h1>Save the records, cutoff, reconciliation and unresolved differences.</h1><div class=c>What's your month-end headache?<small>Comment below.</small></div>",
+     "cap": "Save the records, cutoff, reconciliation and unresolved differences. What's your month-end headache?"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+p261207-02 v2fix audio check, file media/2026-12-07/p261207-02_v2fix_1.mp4, Dec 6 2026 evening
+Duration 37.4 s; integrated loudness -14.7 LUFS; sample peak -1.8 dBFS
+Speech-to-text: Whisper small.en via sherpa-onnx
+
+[ 0.14- 4.94] A blank cost basis box on your crypto tax form doesn't mean your cost was zero.
+[ 5.46- 9.14] On Form 1099DA, Box 1F is Proceeds.
+[ 9.68-11.64] Box 1G is cost basis.
+[12.14-17.42] If box 9 is checked, the asset is non-covered and the broker may leave basis blank.
+[17.96-24.50] Crypto acquired before 2026 or transferred into the broker is non-covered under these instructions.
+[25.00-27.84] A blank box does not establish your actual basis.
+[28.36-31.26] Purchase and transfer records can help establish it.
+[31.84-34.38] Save those exports now before the year ends.
+[34.90-37.36] which box on the form confuses you most.
+
+Pauses over 0.45 s between speech blocks (s): [0.52, 0.54, 0.5, 0.54, 0.5, 0.52, 0.58, 0.52]
+Shorter in-speech pauses 0.12 to 0.45 s (s): [0.36, 0.22, 0.2, 0.3, 0.36, 0.26, 0.2, 0.16]

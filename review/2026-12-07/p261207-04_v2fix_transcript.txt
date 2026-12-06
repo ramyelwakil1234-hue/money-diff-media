@@ -1,0 +1,17 @@
+p261207-04 v2fix audio check, file media/2026-12-07/p261207-04_v2fix_1.mp4, Dec 6 2026 evening
+Duration 33.4 s; integrated loudness -14.7 LUFS; sample peak -1.8 dBFS
+Speech-to-text: Whisper small.en via sherpa-onnx
+
+[ 0.14- 2.68] Need a crypto wallet balance for November 30th.
+[ 3.14- 4.54] Here's how to reconstruct it.
+[ 5.06- 7.88] A current screenshot doesn't establish a past balance.
+[ 8.34-10.66] Some reports only show current balances.
+[11.18-14.34] Download a statement or export for the month, if available.
+[14.84-16.96] Start with a verified opening balance.
+[17.46-21.42] Add complete sign movements and fees once through a defined cutoff.
+[21.94-26.74] Record transfers crossing the cutoff separately. Don't count the same transfer twice.
+[27.26-31.42] Save the records, cut off reconciliation and unresolved differences.
+[31.90-33.38] What's your month and headache?
+
+Pauses over 0.45 s between speech blocks (s): [0.46, 0.52, 0.46, 0.52, 0.5, 0.5, 0.52, 0.52, 0.48]
+Shorter in-speech pauses 0.12 to 0.45 s (s): [0.18, 0.34, 0.28, 0.42, 0.22]
