@@ -1,0 +1,78 @@
+{
+ "css": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nbody{width:1080px;height:1920px;background:#101418;color:#f4f1ea;font-family:Inter,sans-serif;position:relative;overflow:hidden}\n.w{position:absolute;left:70px;right:70px;top:190px}\n.k{font-size:34px;letter-spacing:6px;color:#9aa3ad;font-weight:700;margin-bottom:36px}\nh1{font-size:68px;line-height:1.15;font-weight:800;margin-bottom:40px}\n.c{background:#1c2229;border-radius:22px;padding:30px 36px;margin-bottom:26px;font-size:44px;line-height:1.4}\n.c small{display:block;font-size:32px;color:#9aa3ad}\n.red{border:4px solid #ff5c5c;background:#3a1e23}.grn{border:4px solid #3ddc97;background:#163126}\n.dash{border:4px dashed #5a6470;background:transparent;text-align:center;color:#9aa3ad}\n.r{color:#ff5c5c;font-weight:800}.g{color:#3ddc97;font-weight:800}\n.big{font-size:260px;font-weight:900;text-align:center;margin-top:20px}\nul{list-style:none}li{font-size:46px;line-height:1.35;margin:10px 0}li:before{content:\"\\2713  \";color:#3ddc97}\n.tag{display:inline-block;font-size:30px;font-weight:800;letter-spacing:3px;background:#ff5c5c;color:#101418;padding:6px 16px;border-radius:10px;margin-bottom:24px}\n.cap{position:absolute;left:70px;right:70px;top:1330px;font-size:50px;line-height:1.3;font-weight:700;text-align:center;background:rgba(0,0,0,.55);border-radius:18px;padding:24px 28px}\n.f{position:absolute;left:70px;right:70px;bottom:150px;font-size:30px;color:#9aa3ad;line-height:1.4}\n</style>",
+ "wrap": "<div class=w>{body}</div><div class=cap>{caption}</div><div class=f>Sample data. Educational only, not financial or tax advice.</div>",
+ "caption": true,
+ "scenes": [
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Crypto transfer marked as a sale? Spot the missing record.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><span class=tag>SAMPLE</span><h1>Crypto transfer marked as a sale?<br>Spot the missing record.</h1><div class=\"c red\"><small>Sample tax report</small><span class=r>SALE</span>&nbsp; value $15,000<br>cost $10,000 \u00b7 gain $5,000</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.7,
+   "frames": [
+    {
+     "say": "This sample withdrawal left the exchange. So why does the report say sale?",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><span class=tag>SAMPLE</span><h1>Why does the report say sale?</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c dash\">Receiving record: ?</div><div class=\"c red\"><small>Sample tax report</small><span class=r>SALE</span>&nbsp; value $15,000<br>cost $10,000 \u00b7 gain $5,000</div>"
+    },
+    {
+     "say": "Three.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><span class=tag>SAMPLE</span><h1>Why does the report say sale?</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c dash\" style=\"font-size:150px;font-weight:900;color:#f4f1ea;padding:10px\">3</div><div class=\"c red\"><small>Sample tax report</small><span class=r>SALE</span>&nbsp; value $15,000<br>cost $10,000 \u00b7 gain $5,000</div>"
+    },
+    {
+     "say": "Two.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><span class=tag>SAMPLE</span><h1>Why does the report say sale?</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c dash\" style=\"font-size:150px;font-weight:900;color:#f4f1ea;padding:10px\">2</div><div class=\"c red\"><small>Sample tax report</small><span class=r>SALE</span>&nbsp; value $15,000<br>cost $10,000 \u00b7 gain $5,000</div>"
+    },
+    {
+     "say": "One.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><span class=tag>SAMPLE</span><h1>Why does the report say sale?</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c dash\" style=\"font-size:150px;font-weight:900;color:#f4f1ea;padding:10px\">1</div><div class=\"c red\"><small>Sample tax report</small><span class=r>SALE</span>&nbsp; value $15,000<br>cost $10,000 \u00b7 gain $5,000</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "In this sample, the receiving wallet was missing from the import.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><h1>Answer</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c grn\"><small>Sample Wallet B \u00b7 Mar 14, 15:31 UTC</small>Deposit&nbsp; 0.49990 BTC<br><small>Missing from the import</small></div>"
+    },
+    {
+     "say": "With both records, the tool may match them as a transfer.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><h1>With both records</h1><div class=c><small>Sample Exchange A \u00b7 Mar 14, 15:02 UTC</small>Withdrawal&nbsp; 0.50000 BTC<br><small>Fee field: 0.00010 BTC (sample fee confirmed by withdrawal record)</small></div><div class=\"c grn\"><small>Sample Wallet B \u00b7 Mar 14, 15:31 UTC</small>Deposit&nbsp; 0.49990 BTC<br><small>Missing from the import</small></div><div class=\"c\"><span class=g>TRANSFER</span>&nbsp; the tool <i>may</i> match them<br><small>Matching rules differ by tool</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Same asset, matching reference where available, confirmed wallet ownership and documented fee. Compare the balance.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><h1>Check before you trust it</h1><div class=c><ul><li>Same asset</li><li>Matching reference where available</li><li>Confirmed wallet ownership</li><li>Documented fee: 0.00010 BTC (sample, from the withdrawal record)</li><li>Compare the balance</li></ul></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "US tax note. Crypto used to pay a transfer fee is a separate disposal.",
+     "cap": "US tax note: crypto used to pay a transfer fee is a separate disposal.",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><h1>US tax note</h1><div class=c>Crypto used to pay a transfer fee is a separate disposal.<br><small>Source: IRS digital asset FAQs</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Which record would you check first?",
+     "html": "<div class=k>MONEY DIFF \u00b7 SPOT THE PROBLEM</div><h1>Which record would you check first?</h1><div class=c>Comment below.</div>"
+    }
+   ]
+  }
+ ]
+}
