@@ -1,0 +1,43 @@
+{
+  "fetched_at_utc": "2026-12-06T21:05:31Z",
+  "sources": {
+    "coinmetrics": {
+      "ok": true,
+      "url": "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=btc&metrics=PriceUSD&frequency=1d&start_time=2010-01-01&page_size=10000",
+      "file": "coinmetrics_btc_usd_daily.csv",
+      "rows": 5985,
+      "first": "2010-07-18",
+      "last": "2026-12-05",
+      "note": "PriceUSD is Coin Metrics' reference rate at 00:00 UTC for that date"
+    },
+    "coingecko": {
+      "ok": true,
+      "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=365&interval=daily",
+      "file": "coingecko_btc_usd_daily.csv",
+      "rows": 365,
+      "first": "2025-12-07",
+      "last": "2026-12-06",
+      "note": "CoinGecko daily points at 00:00 UTC; the last row may be a live intraday price"
+    },
+    "fred_cbbtcusd": {
+      "ok": true,
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD",
+      "file": "fred_cbbtcusd_daily.csv",
+      "rows": 4353,
+      "first": "2014-12-01",
+      "last": "2026-12-05",
+      "note": "FRED CBBTCUSD: Coinbase Bitcoin price, daily (as published by FRED)"
+    },
+    "kraken": {
+      "ok": true,
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440",
+      "file": "kraken_btc_usd_daily.csv",
+      "rows": 721,
+      "first": "2024-12-16",
+      "last": "2026-12-06",
+      "note": "Kraken XBTUSD daily candle close (UTC day); last row is the still-open candle"
+    }
+  },
+  "drawdowns_basis": "coinmetrics",
+  "drawdowns_rule": "Each row is the largest fall from an all-time high (daily data) before the next all-time high; rows of 25% or more only. Historical record, not a forecast."
+}

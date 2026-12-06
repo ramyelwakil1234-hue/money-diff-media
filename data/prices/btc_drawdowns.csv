@@ -1,0 +1,18 @@
+peak_date,peak_usd,trough_date,trough_usd,drawdown_pct,days_peak_to_trough,status
+2010-07-18,0.09,2010-07-25,0.05,41.1,7,ended at a new all-time high
+2010-11-06,0.4,2010-12-09,0.2,50.1,33,ended at a new all-time high
+2011-02-12,1.08,2011-04-04,0.68,37.0,51,ended at a new all-time high
+2011-05-13,8.14,2011-05-20,5.62,31.0,7,ended at a new all-time high
+2011-06-08,29.03,2011-11-18,2.11,92.7,163,ended at a new all-time high
+2013-04-09,230.68,2013-07-06,66.34,71.2,88,ended at a new all-time high
+2013-12-04,1134.93,2015-01-14,175.64,84.5,406,ended at a new all-time high
+2017-03-03,1289.36,2017-03-24,935.06,27.5,21,ended at a new all-time high
+2017-06-11,2974.21,2017-07-16,1910.75,35.8,35,ended at a new all-time high
+2017-09-01,4918.17,2017-09-14,3247.47,34.0,13,ended at a new all-time high
+2017-12-16,19640.51,2018-12-15,3185.07,83.8,364,ended at a new all-time high
+2021-01-08,40775.4,2021-01-27,30358.93,25.5,19,ended at a new all-time high
+2021-04-13,63445.64,2021-07-20,29766.66,53.1,98,ended at a new all-time high
+2021-11-08,67541.76,2022-11-09,15758.29,76.7,366,ended at a new all-time high
+2024-03-13,73081.58,2024-09-06,53838.95,26.3,177,ended at a new all-time high
+2024-12-17,106115.91,2025-04-08,76351.43,28.0,112,ended at a new all-time high
+2025-10-06,124824.45,2026-12-05,42835.44,65.7,425,ongoing (no new all-time high since)
