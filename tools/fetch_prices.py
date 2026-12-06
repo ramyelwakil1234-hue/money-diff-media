@@ -47,11 +47,17 @@ def coingecko():
     url = ("https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd"
            "&days=365&interval=daily")
     j = json.loads(get(url))
-    rows = {}
-    for ms, p in j["prices"]:
-        d = datetime.fromtimestamp(ms / 1000, timezone.utc).strftime("%Y-%m-%d")
-        rows[d] = float(p)  # last point of a UTC day wins (the final point may be intraday)
-    return url, sorted(rows.items()), "CoinGecko daily points at 00:00 UTC; the last row may be a live intraday price"
+    rows, pts = {}, j["prices"]
+    for i, (ms, p) in enumerate(pts):
+        t = datetime.fromtimestamp(ms / 1000, timezone.utc)
+        is_live = i == len(pts) - 1 and (t.hour or t.minute)
+        if is_live:
+            rows[t.strftime("%Y-%m-%d") + " (live)"] = float(p)
+        else:
+            # CoinGecko's 00:00 UTC point on day D is the close of day D-1; label it D-1
+            rows[datetime.fromtimestamp(ms / 1000 - 86400, timezone.utc).strftime("%Y-%m-%d")] = float(p)
+    return url, sorted(rows.items()), ("CoinGecko 00:00 UTC points relabelled as the previous UTC day's close, "
+                                       "to line up with the other sources; a final '(live)' row is an intraday price")
 
 def fred():
     url = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CBBTCUSD"
@@ -87,6 +93,8 @@ def drawdowns(rows, threshold=0.25):
                         "days_peak_to_trough": (datetime.fromisoformat(trough_d) - datetime.fromisoformat(peak_d)).days,
                         "status": "ongoing (no new all-time high since)" if ongoing else "ended at a new all-time high"})
     for d, p in rows:
+        if "live" in d:
+            continue
         if p > peak:
             close(False)
             peak_d, peak, trough_d, trough = d, p, None, None
@@ -119,7 +127,7 @@ def main():
         status["drawdowns_basis"] = next(k for k in ("coinmetrics", "fred_cbbtcusd", "coingecko") if k in series)
         status["drawdowns_rule"] = ("Each row is the largest fall from an all-time high (daily data) before the next "
                                     "all-time high; rows of 25% or more only. Historical record, not a forecast.")
-    dates = sorted({d for s in series.values() for d, _ in s})[-21:]
+    dates = sorted({d for s in series.values() for d, _ in s if "live" not in d})[-21:]
     look = {k: dict(v) for k, v in series.items()}
     with open(os.path.join(OUT, "recent_comparison.csv"), "w", newline="") as f:
         w = csv.writer(f); w.writerow(["date_utc"] + list(look))
