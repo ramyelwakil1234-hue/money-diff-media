@@ -1,0 +1,12 @@
+P1205-10 v2fix speech-to-text (Whisper small.en via sherpa-onnx), file media/2026-12-06/p1205-10_v2fix_1.mp4, run Dec 6 about 6:00 PM ET
+
+[ 0.18- 3.54] Crypto transfer marked as a sale. Spot the missing record.
+[ 4.14-10.28] This sample withdrawal left the exchange. So why does the report say sale? Three, two, one.
+[11.06-14.38] In this sample, the receiving wallet was missing from the import.
+[14.92-18.16] With both records, the tool may match them as a transfer.
+[18.74-24.20] Same asset, matching reference where available, confirmed wallet ownership and documented fee.
+[24.74-25.70] Compare the balance.
+[26.26-30.84] US tax note, crypto used to pay a transfer fee is a separate disposal.
+[31.40-33.04] Which record would you check first?
+
+Pauses between speech blocks over 0.45 s (s): [0.6, 0.78, 0.54, 0.58, 0.54, 0.56, 0.56]
