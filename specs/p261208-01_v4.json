@@ -1,0 +1,115 @@
+{
+ "version": 2,
+ "topic": "BITCOIN DROP · TAXES",
+ "music": "calm",
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Bitcoin fell about twenty-seven percent in three days.",
+     "cap": "Bitcoin fell about 27% in three days.",
+     "html": "<div class='hero r pop'><b class=count data-to='-27' data-fmt='{}%' data-dur='1.1' data-d='0.1'>−27%</b></div><div class='in' style='--d:.35s;width:100%'>{{chart from=2026-12-02 to=2026-12-05 d=0.4}}</div>"
+    },
+    {
+     "say": "So, does a price drop mean checking yes on the US tax return?",
+     "html": "<div class='h in'>Does a price drop mean checking <span class=y>Yes</span> on the US tax return?</div><div class='hero y pop blink' style='--d:.5s;align-self:center'>?</div>",
+     "sfx": "tick",
+     "sfx_at": 0.5,
+     "cap": "So, does a price drop mean checking Yes on the US tax return?"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Yes or no, on the IRS's own digital asset question.",
+     "cap": "Yes or no, on the IRS's own digital asset question.",
+     "html": "<span class='tag in'>YES OR NO?</span><div class='form in' style='--d:.2s'><div class=fq>The digital asset question on the US tax return</div><div class='opt left' style='--d:.6s'><i class=box></i>Yes</div><div class='opt left' style='--d:.8s'><i class=box></i>No</div></div><div class='src fade' style='--d:1s'>Source: IRS, irs.gov/filing/digital-assets</div>"
+    },
+    {
+     "say": "Three sample people. Assume these are their only digital-asset activities for the tax year.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='card pop' style='--d:.1s'>Person 1<small>held</small></div><div class='card pop' style='--d:.3s'>Person 2<small>moved</small></div><div class='card pop' style='--d:.5s'>Person 3<small>swapped</small></div><div class='t in' style='--d:1.2s'>Assume these are their only digital-asset activities for the tax year.</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.6,
+   "frames": [
+    {
+     "say": "Person one only held their bitcoin while the price fell.",
+     "html": "<span class='tag in'>PERSON 1 · SAMPLE</span><div class='card left' style='--d:.15s'>Held 0.4 BTC<small>Price fell. Did nothing else.</small></div><div class='hero y pop blink' style='--d:1.2s;align-self:center'>?</div><div class='h in center' style='--d:1.4s;align-self:center'>Yes or no?</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "That's a no.",
+     "html": "<div class='yn stamp' no style='align-self:center'>NO</div><div class='quote in' style='--d:.4s'>\"Only owned or held digital assets in a wallet or account\"</div><div class='src fade' style='--d:.6s'>IRS, Digital assets: when to check No</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Person two moved bitcoin to their own wallet.",
+     "html": "<span class='tag in'>PERSON 2 · SAMPLE</span><div class=ba><div class='card left' style='--d:.15s'>Exchange account<small>0.4 BTC</small></div><div class='arrow pop' style='--d:.5s'>↓</div><div class='card right' style='--d:.7s'>Own wallet<small>same owner</small></div></div>"
+    },
+    {
+     "say": "Also a no, unless they paid the fee in crypto.",
+     "html": "<div class='yn stamp' no style='align-self:center'>NO*</div><div class='t in' style='--d:.4s'>*Unless a transaction fee was paid with digital assets.</div><div class='src fade' style='--d:.7s'>IRS, Digital assets: when to check No</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Person three swapped bitcoin for another coin.",
+     "html": "<span class='tag in'>PERSON 3 · SAMPLE</span><div class=ba><div class='card left' style='--d:.15s'>0.4 BTC</div><div class='arrow pop' style='--d:.5s'>⇄</div><div class='card right' style='--d:.7s'>Coin B<small>no dollars touched</small></div></div>"
+    },
+    {
+     "say": "That's a yes.",
+     "html": "<div class='yn stamp' yes style='align-self:center'>YES</div><div class='quote red in' style='--d:.4s'>Disposed of digital assets \"for another digital asset\"</div><div class='src fade' style='--d:.6s'>IRS, Digital assets: when to check Yes</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "A price drop alone isn't a sale.",
+     "html": "<div class=ba><div class='card bad strike in' style='--sd:.9s'>Price drop = sale</div></div>"
+    },
+    {
+     "say": "A swap is a disposal.",
+     "html": "<div class=ba><div class='card bad strike' style='--sd:0s'>Price drop = sale</div><div class='card grn pop' style='--d:.1s'>Swap = disposal</div></div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "Checking yes doesn't automatically mean tax is owed.",
+     "cap": "Checking Yes doesn't automatically mean tax is owed.",
+     "html": "<div class='form in'><div class=fq>Digital asset question</div><div class=opt><i class='box on' style='--td:.4s'></i>Yes</div></div><div class='h in' style='--d:.7s'>≠ tax automatically owed</div>"
+    },
+    {
+     "say": "Which surprised you most?",
+     "align": "center",
+     "html": "<div class='h in'>Which surprised you most?</div><div class='hero y pop' style='--d:.2s;font-size:200px'>1 · 2 · 3</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
