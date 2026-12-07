@@ -1,0 +1,44 @@
+{
+ "version": 2,
+ "topic": "QUANTUM · FACT CHECK",
+ "music": "calm",
+ "scenes": [
+  {"pause_after": 0.5, "frames": [
+   {"say": "Did the US government just say Bitcoin is broken?",
+    "align": "center",
+    "html": "<span class='tag in'>THE CLAIM GOING AROUND</span><div class='yn stamp' yes style='font-size:150px;--d:.15s'>BROKEN?</div><div class='h in' style='--d:.5s'>Bitcoin, says the US government?</div>",
+    "sfx": "pop", "sfx_at": 0.2},
+   {"say": "Here's what the December second notices say.",
+    "cap": "Here's what the December 2 notices say.",
+    "html": "<div class='h in'>What the Dec 2, 2026 notices actually say</div><div class='card left' style='--d:.25s'>NSA press release<small>Dec 2, 2026</small></div><div class='card right' style='--d:.45s'>Joint statement<small>ONCD, NSA and CISA · Dec 2, 2026</small></div>"}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "On December second, the NSA told national security system owners to move faster to post-quantum cryptography.",
+    "cap": "On December 2, the NSA told national security system owners to move faster to post-quantum cryptography.",
+    "html": "<span class='tag in'>NSA PRESS RELEASE · DEC 2, 2026</span><div class='card left' style='--d:.2s'>Who<small>Owners, operators and vendors of National Security Systems</small></div><div class='arrow pop' style='--d:.9s'>↓</div><div class='card grn right' style='--d:1.2s'>Move faster to post-quantum cryptography</div><div class='src fade' style='--d:1.6s'>Source: nsa.gov press release, Dec 2, 2026</div>"}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "A joint statement that day said recent advances do not present an immediate and widespread threat.",
+    "html": "<span class='tag in'>JOINT STATEMENT · DEC 2, 2026</span><div class='quote in' style='--d:.3s'>\"do not present an immediate and widespread threat to that cryptography\"</div><div class='src fade' style='--d:.8s'>ONCD, NSA and CISA, Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities</div>"}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "Neither text mentions Bitcoin or crypto, or says which systems are affected.",
+    "html": "<div class='h in'>What the two texts don't say</div><div class='card left' style='--d:.3s'>Mentions Bitcoin? <span class='r pop' style='--d:.7s;float:right'>NO</span></div><div class='card left' style='--d:.9s'>Crypto or blockchain? <span class='r pop' style='--d:1.3s;float:right'>NO</span></div><div class='card left' style='--d:1.5s'>Names the systems? <span class='r pop' style='--d:1.9s;float:right'>NO</span></div><div class='src fade' style='--d:2.2s'>NSA press release and joint statement, Dec 2, 2026</div>",
+    "sfx": "tick", "sfx_at": 0.7}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "CoinDesk reported no public evidence the findings could be used to steal bitcoin.",
+    "html": "<div class='yn stamp' no style='font-size:120px;align-self:center'>NO PUBLIC EVIDENCE</div><div class='h in' style='--d:.4s'>the findings could be used to steal bitcoin</div><div class='src fade' style='--d:.7s'>Per CoinDesk, Dec 3, 2026</div>"},
+   {"say": "Experts still disagree on how serious it is.",
+    "html": "<div class='hero y pop' style='align-self:center'>?</div><div class='h in' style='--d:.3s'>Experts disagree on how serious the findings are.</div><div class='src fade' style='--d:.9s'>CoinDesk, Dec 3, 2026</div>"}
+  ]},
+  {"pause_after": 0.4, "frames": [
+   {"say": "So if a post says Bitcoin's been confirmed broken, check the source.",
+    "html": "<div class=ba><div class='card bad strike in' style='--sd:.9s'>\"The government confirmed Bitcoin is broken\"</div><div class='arrow pop' style='--d:1.2s'>↓</div><div class='card grn pop' style='--d:1.4s'>Check the source</div></div>",
+    "sfx": "pop", "sfx_at": 1.4},
+   {"say": "Which claim have you seen most?",
+    "align": "center",
+    "html": "<div class='hero y pop'>?</div><div class='h in' style='--d:.2s'>Which claim have you seen most?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"}
+  ]}
+ ]
+}
