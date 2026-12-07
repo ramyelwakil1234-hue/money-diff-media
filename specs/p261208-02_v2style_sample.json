@@ -1,0 +1,12 @@
+{
+ "topic": "IRS NOTICE 2026-20",
+ "slides": [
+  {"html": "<span class=tag>IRS DATE</span><div class='hero y' style='font-size:330px'>Dec 31</div><div class=h>A crypto records relief ends this year.</div><div class=t>IRS Notice 2026-20, in plain words.</div>"},
+  {"html": "<div class=h>What the notice does</div><div class=t>Extends a temporary IRS relief from Notice 2025-7 by one more year.</div><div class='card grn'>Relief period<small style='font-size:50px;color:#f6f3ec;font-weight:800'>Jan 1, 2025 → Dec 31, 2026</small></div><div class=src>Source: IRS Notice 2026-20, irs.gov/pub/irs-drop/n-26-20.pdf</div>"},
+  {"html": "<div class=h>What it lets you do</div><div class=t>Crypto held with a broker: pick which units you sold using your own books and records.</div><div class=quote>The record has to exist no later than the time of the sale.</div><div class=src>Source: IRS Notice 2026-20</div>"},
+  {"html": "<div class=h>What the record needs</div><div class=t>Enough to tell the basis and holding period of the units you picked.</div><div class=card><span class=g>✓</span> Purchase date and time</div><div class=card><span class=g>✓</span> Or purchase price</div><div class=card><span class=g>✓</span> Logged before the sale</div><div class=src>Examples from IRS Notice 2026-20</div>"},
+  {"html": "<span class=tag>SAMPLE DATA</span><div class=h>A sample log</div><div class='card mono'>Lot 1  bought 2024-03-02  0.20\nLot 2  bought 2025-11-10  0.20</div><div class='card grn mono'>Dec 4, 09:58  log entry:\nsell 0.10 BTC from Lot 2</div><div class='card mono'>Dec 4, 10:05  sale 0.10 BTC</div><div class=src>Illustration of a record only, not a recommendation of which lot to pick.</div>"},
+  {"html": "<div class=h>What it does not change</div><div class='card red'>Brokers still report gross proceeds on Form 1099-DA.</div><div class=t>Broker-reported dates and basis for 2026 may not match your records.</div><div class=src>IRS Notice 2026-20. It does not cover crypto you hold yourself, outside a broker.</div>"},
+  {"align": "center", "html": "<div class='hero y'>?</div><div class=h>Does your log show which units you sold, and when?</div><div class=t>Tell us in the comments.</div><div class=src>US federal rules as of Dec 7, 2026.</div>"}
+ ]
+}

@@ -204,6 +204,8 @@ def main():
     wd = sys.argv[sys.argv.index("--workdir") + 1] if "--workdir" in sys.argv else out + ".work"
     os.makedirs(wd, exist_ok=True)
     spec = json.load(open(spec_path))
+    if spec.get("version") == 2:  # presentation upgrade (Dec 7, 2026)
+        raise SystemExit(subprocess.call([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "md_render2.py")] + sys.argv[1:]))
     from kokoro_onnx import Kokoro
     kd = os.environ.get("KOKORO_DIR", ".")
     voices = f"{kd}/voices-v1.0.bin" if os.path.exists(f"{kd}/voices-v1.0.bin") else f"{kd}/voices.bin"

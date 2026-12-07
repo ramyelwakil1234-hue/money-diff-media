@@ -15,6 +15,11 @@ ap = argparse.ArgumentParser()
 ap.add_argument("spec"); ap.add_argument("out"); ap.add_argument("--kokoro", required=True)
 a = ap.parse_args()
 spec = json.load(open(a.spec))
+if spec.get("version") == 2:  # presentation upgrade (Dec 7, 2026): version-2 specs go to md_render2.py
+    import sys
+    os.environ.setdefault("KOKORO_DIR", a.kokoro)
+    here = os.path.dirname(os.path.abspath(__file__))
+    raise SystemExit(subprocess.call([sys.executable, os.path.join(here, "md_render2.py"), a.spec, a.out]))
 from kokoro_onnx import Kokoro
 from playwright.sync_api import sync_playwright
 
