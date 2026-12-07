@@ -1,0 +1,104 @@
+{
+ "file": "media/2026-12-08/p261208-01_1.mp4",
+ "duration": 43.22,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": null,
+ "sentence_gap_max": null,
+ "scene_pauses": [
+  0.5,
+  0.5,
+  0.7,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Bitcoin fell about twenty-seven percent in three days. So, do you owe tax if you didn't sell?",
+   "heard": "Bitcoin fell about 27% in three days. So, do you owe tax if you didn't sell?",
+   "ratio": 0.971,
+   "diffs": [
+    [
+     "delete",
+     "percent",
+     ""
+    ]
+   ]
+  },
+  {
+   "script": "Let's play yes or no, with the IRS's own digital asset question. Three sample people.",
+   "heard": "Let's play yes or no with the IRS's own digital asset question. Three sample people.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Person one only held their bitcoin while the price fell. Yes or no?",
+   "heard": "Person 1 only held their Bitcoin while the price fell. Yes or no.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "That's a no. The IRS lists only holding as a no.",
+   "heard": "That's a no. The IRS lists only holding as a no.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Person two moved bitcoin from an exchange to their own wallet. Also a no, unless they paid the fee in crypto.",
+   "heard": "Person 2 moved Bitcoin from an exchange to their own wallet. Also a no, unless they paid the fee in crypto.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Person three swapped bitcoin for another coin. That's a yes. Trading one digital asset for another counts, even with no dollars involved.",
+   "heard": "Person 3 swapped Bitcoin for another coin. That's a yes. Trading one digital asset for another counts, even with no dollars involved.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "So the drop alone isn't a sale. The swap is. Which one surprised you? Tell us in the comments.",
+   "heard": "So the drop alone isn't a sale. The swap is. Which one surprised you? Tell us in the comments.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 6,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 7,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

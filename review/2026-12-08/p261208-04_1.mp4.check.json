@@ -1,0 +1,86 @@
+{
+ "file": "media/2026-12-08/p261208-04_1.mp4",
+ "duration": 40.18,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": null,
+ "sentence_gap_max": null,
+ "scene_pauses": [
+  0.5,
+  0.5,
+  0.5,
+  0.5,
+  0.5
+ ],
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Did the US government just say Bitcoin is broken? Here's what the December second notices say.",
+   "heard": "Did the U.S. government just say Bitcoin is broken? Here's what the December 2nd notices say.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "On December second, the NSA told national security system owners to move faster to post-quantum cryptography.",
+   "heard": "On December 2nd, the NSA told national security system owners to move faster to post-quantum cryptography.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "A joint statement that day said recent advances do not present an immediate and widespread threat.",
+   "heard": "A joint statement that day said recent advances do not present an immediate and widespread threat.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Neither text mentions Bitcoin or crypto, or says which systems are affected.",
+   "heard": "Neither text mentions Bitcoin or crypto or says which systems are affected.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "CoinDesk reported no public evidence the findings could be used to steal bitcoin. Experts still disagree on how serious it is.",
+   "heard": "CoinDesk reported no public evidence the findings could be used to steal Bitcoin. Experts still disagree on how serious it is.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "So if a post says Bitcoin's been confirmed broken, check the source. Which claim have you seen most?",
+   "heard": "So if a post says Bitcoin's been confirmed broken, check the source. Which claim have you seen most?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 6,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

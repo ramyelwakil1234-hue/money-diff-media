@@ -1,0 +1,71 @@
+{
+ "css": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nbody{width:1080px;height:1920px;background:#101418;color:#f4f1ea;font-family:Inter,sans-serif;position:relative;overflow:hidden}\n.w{position:absolute;left:70px;right:70px;top:190px}\n.k{font-size:34px;letter-spacing:6px;color:#9aa3ad;font-weight:700;margin-bottom:36px}\nh1{font-size:68px;line-height:1.15;font-weight:800;margin-bottom:40px}\n.c{background:#1c2229;border-radius:22px;padding:30px 36px;margin-bottom:26px;font-size:44px;line-height:1.4}\n.c small{display:block;font-size:32px;color:#9aa3ad}\n.red{border:4px solid #ff5c5c;background:#3a1e23}.grn{border:4px solid #3ddc97;background:#163126}\n.dash{border:4px dashed #5a6470;background:transparent;text-align:center;color:#9aa3ad}\n.r{color:#ff5c5c;font-weight:800}.g{color:#3ddc97;font-weight:800}\n.big{font-size:260px;font-weight:900;text-align:center;margin-top:20px}\nul{list-style:none}li{font-size:46px;line-height:1.35;margin:10px 0}li:before{content:\"\\2713  \";color:#3ddc97}\n.tag{display:inline-block;font-size:30px;font-weight:800;letter-spacing:3px;background:#ff5c5c;color:#101418;padding:6px 16px;border-radius:10px;margin-bottom:24px}\n.cap{position:absolute;left:70px;right:70px;top:1330px;font-size:50px;line-height:1.3;font-weight:700;text-align:center;background:rgba(0,0,0,.55);border-radius:18px;padding:24px 28px}\n.f{position:absolute;left:70px;right:70px;bottom:150px;font-size:30px;color:#9aa3ad;line-height:1.4}\n.n{font-size:40px;line-height:1.4;color:#c9ccd1;margin-bottom:26px}.src{font-size:30px;color:#9aa3ad}.mono{font-family:'DejaVu Sans Mono',monospace;font-size:36px;line-height:1.6;white-space:pre}.q{font-size:48px;line-height:1.35;border-left:10px solid #3ddc97;padding:10px 0 10px 32px;margin-bottom:30px}.row{display:flex;justify-content:space-between;font-size:44px;padding:22px 32px;background:#1c2229;border-radius:18px;margin-bottom:18px}.ans{font-size:120px;font-weight:900;margin:10px 0 20px}</style>",
+ "wrap": "<div class=w>{body}</div><div class=cap>{caption}</div><div class=f>Sample data. Educational only, not financial or tax advice.</div>",
+ "caption": true,
+ "scenes": [
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Bitcoin fell about twenty-seven percent in three days. So, do you owe tax if you didn't sell?",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><h1>Bitcoin fell about 27% in 3 days.</h1><div class=row><span>Dec 2 close</span><b>$58,890</b></div><div class=row><span>Dec 5 close</span><b class=r>$43,042</b></div><div class=src>CoinGecko, daily close, UTC</div><h1 style=\"margin-top:40px\">Do you owe tax if you didn't sell?</h1>",
+     "cap": "Bitcoin fell about 27% in three days. So, do you owe tax if you didn't sell?"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Let's play yes or no, with the IRS's own digital asset question. Three sample people.",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><span class=tag>SAMPLE DATA</span><h1>Yes or no?</h1><div class=n>The digital asset question on the US tax return. Three sample people.</div><div class=src>Source: IRS, irs.gov/filing/digital-assets</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.7,
+   "frames": [
+    {
+     "say": "Person one only held their bitcoin while the price fell. Yes or no?",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><span class=tag>PERSON 1 · SAMPLE</span><div class=c>Held 0.4 BTC<small>Price fell. Did nothing else.</small></div><div class=\"big\">?</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "That's a no. The IRS lists only holding as a no.",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><span class=tag>PERSON 1 · SAMPLE</span><div class=\"ans g\">NO</div><div class=q>\"Only owned or held digital assets in a wallet or account\"</div><div class=src>IRS, Digital assets: when to check No</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Person two moved bitcoin from an exchange to their own wallet. Also a no, unless they paid the fee in crypto.",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><span class=tag>PERSON 2 · SAMPLE</span><div class=c>Exchange → own wallet<small>0.4 BTC, same owner</small></div><div class=\"ans g\">NO*</div><div class=n>*Unless a transaction fee was paid with digital assets.</div><div class=src>IRS, Digital assets: when to check No</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Person three swapped bitcoin for another coin. That's a yes. Trading one digital asset for another counts, even with no dollars involved.",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><span class=tag>PERSON 3 · SAMPLE</span><div class=c>Swapped 0.4 BTC → Coin B<small>No dollars touched</small></div><div class=\"ans r\">YES</div><div class=q style=\"border-color:#ff5c5c\">Disposed of digital assets \"for another digital asset\"</div><div class=src>IRS, Digital assets: when to check Yes</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "So the drop alone isn't a sale. The swap is. Which one surprised you? Tell us in the comments.",
+     "html": "<div class=k>MONEY DIFF · BITCOIN DROP · CRYPTO TAXES</div><h1>The drop alone isn't a sale. The swap is.</h1><div class=n>Which one surprised you? Person 1, 2 or 3. Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}

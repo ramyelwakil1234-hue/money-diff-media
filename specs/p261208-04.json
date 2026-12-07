@@ -1,0 +1,63 @@
+{
+ "css": "<style>\n*{box-sizing:border-box;margin:0;padding:0}\nbody{width:1080px;height:1920px;background:#101418;color:#f4f1ea;font-family:Inter,sans-serif;position:relative;overflow:hidden}\n.w{position:absolute;left:70px;right:70px;top:190px}\n.k{font-size:34px;letter-spacing:6px;color:#9aa3ad;font-weight:700;margin-bottom:36px}\nh1{font-size:68px;line-height:1.15;font-weight:800;margin-bottom:40px}\n.c{background:#1c2229;border-radius:22px;padding:30px 36px;margin-bottom:26px;font-size:44px;line-height:1.4}\n.c small{display:block;font-size:32px;color:#9aa3ad}\n.red{border:4px solid #ff5c5c;background:#3a1e23}.grn{border:4px solid #3ddc97;background:#163126}\n.dash{border:4px dashed #5a6470;background:transparent;text-align:center;color:#9aa3ad}\n.r{color:#ff5c5c;font-weight:800}.g{color:#3ddc97;font-weight:800}\n.big{font-size:260px;font-weight:900;text-align:center;margin-top:20px}\nul{list-style:none}li{font-size:46px;line-height:1.35;margin:10px 0}li:before{content:\"\\2713  \";color:#3ddc97}\n.tag{display:inline-block;font-size:30px;font-weight:800;letter-spacing:3px;background:#ff5c5c;color:#101418;padding:6px 16px;border-radius:10px;margin-bottom:24px}\n.cap{position:absolute;left:70px;right:70px;top:1330px;font-size:50px;line-height:1.3;font-weight:700;text-align:center;background:rgba(0,0,0,.55);border-radius:18px;padding:24px 28px}\n.f{position:absolute;left:70px;right:70px;bottom:150px;font-size:30px;color:#9aa3ad;line-height:1.4}\n.n{font-size:40px;line-height:1.4;color:#c9ccd1;margin-bottom:26px}.src{font-size:30px;color:#9aa3ad}.mono{font-family:'DejaVu Sans Mono',monospace;font-size:36px;line-height:1.6;white-space:pre}.q{font-size:48px;line-height:1.35;border-left:10px solid #3ddc97;padding:10px 0 10px 32px;margin-bottom:30px}.row{display:flex;justify-content:space-between;font-size:44px;padding:22px 32px;background:#1c2229;border-radius:18px;margin-bottom:18px}.ans{font-size:120px;font-weight:900;margin:10px 0 20px}</style>",
+ "wrap": "<div class=w>{body}</div><div class=cap>{caption}</div><div class=f>Sample data. Educational only, not financial or tax advice.</div>",
+ "caption": true,
+ "scenes": [
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Did the US government just say Bitcoin is broken? Here's what the December second notices say.",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><h1>Did the US government say Bitcoin is broken?</h1><div class=n>What the Dec 2, 2026 notices actually say.</div>",
+     "cap": "Did the US government just say Bitcoin is broken? Here's what the December 2 notices say."
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "On December second, the NSA told national security system owners to move faster to post-quantum cryptography.",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><span class=tag>NSA PRESS RELEASE · DEC 2, 2026</span><div class=c>Audience<small>Owners, operators and vendors of National Security Systems</small></div><div class=c>Ask<small>Move faster to post-quantum cryptography</small></div><div class=src>Source: nsa.gov press release, Dec 2, 2026</div>",
+     "cap": "On December 2, the NSA told national security system owners to move faster to post-quantum cryptography."
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "A joint statement that day said recent advances do not present an immediate and widespread threat.",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><span class=tag>JOINT STATEMENT · DEC 2, 2026</span><div class=q>\"do not present an immediate and widespread threat to that cryptography\"</div><div class=src>ONCD, NSA and CISA, Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Neither text mentions Bitcoin or crypto, or says which systems are affected.",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><h1>What the two texts don't say</h1><div class=row><span>Mentions Bitcoin?</span><b class=r>No</b></div><div class=row><span>Crypto or blockchain?</span><b class=r>No</b></div><div class=row><span>Names the systems affected?</span><b class=r>No</b></div><div class=src>NSA press release and joint statement, Dec 2, 2026</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "CoinDesk reported no public evidence the findings could be used to steal bitcoin. Experts still disagree on how serious it is.",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><div class=c>No public evidence<small>the findings could be used to steal bitcoin, per CoinDesk</small></div><div class=c>Experts disagree<small>on how serious the findings are</small></div><div class=src>CoinDesk, Dec 3, 2026</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "So if a post says Bitcoin's been confirmed broken, check the source. Which claim have you seen most?",
+     "html": "<div class=k>MONEY DIFF · QUANTUM · FACT CHECK</div><h1>Saw \"the government confirmed Bitcoin is broken\"?</h1><div class=n>Check the source. Which claim have you seen most? Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
