@@ -6,7 +6,7 @@
   {"pause_after": 0.5, "frames": [
    {"say": "Did the US government just say Bitcoin is broken?",
     "align": "center",
-    "html": "<span class='tag in'>THE CLAIM GOING AROUND</span><div class='yn stamp' yes style='font-size:150px;--d:.15s'>BROKEN?</div><div class='h in' style='--d:.5s'>Bitcoin, says the US government?</div>",
+    "html": "<span class='tag in'>THE CLAIM GOING AROUND</span><div class='yn stamp' yes style='font-size:150px;--d:.15s'>BROKEN?</div><div class='h in' style='--d:.5s'>Did the US government say Bitcoin is broken?</div>",
     "sfx": "pop", "sfx_at": 0.2},
    {"say": "Here's what the December second notices say.",
     "cap": "Here's what the December 2 notices say.",
@@ -28,7 +28,7 @@
   ]},
   {"pause_after": 0.5, "frames": [
    {"say": "CoinDesk reported no public evidence the findings could be used to steal bitcoin.",
-    "html": "<div class='yn stamp' no style='font-size:120px;align-self:center'>NO PUBLIC EVIDENCE</div><div class='h in' style='--d:.4s'>the findings could be used to steal bitcoin</div><div class='src fade' style='--d:.7s'>Per CoinDesk, Dec 3, 2026</div>"},
+    "html": "<div class='yn stamp' no style='font-size:110px;align-self:center;margin:20px 0 40px'>NO PUBLIC EVIDENCE</div><div class='h in' style='--d:.4s'>the findings could be used to steal bitcoin</div><div class='src fade' style='--d:.7s'>Per CoinDesk, Dec 3, 2026</div>"},
    {"say": "Experts still disagree on how serious it is.",
     "html": "<div class='hero y pop' style='align-self:center'>?</div><div class='h in' style='--d:.3s'>Experts disagree on how serious the findings are.</div><div class='src fade' style='--d:.9s'>CoinDesk, Dec 3, 2026</div>"}
   ]},
