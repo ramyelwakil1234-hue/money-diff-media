@@ -41,7 +41,7 @@
    "frames": [
     {
      "say": "Person one only held their bitcoin while the price fell.",
-     "html": "<span class='tag in'>PERSON 1 \u00b7 SAMPLE</span><div class='card left' style='--d:.15s'>Held 0.4 BTC<small>Price fell. Did nothing else.</small></div><div class='in' style='--d:.4s;width:100%'>{{chart from=2026-12-02 to=2026-12-05 d=0.5}}</div><div class='hero y pop blink' style='--d:1.6s;align-self:center;font-size:160px'>?</div>"
+     "html": "<span class='tag in'>PERSON 1 \u00b7 SAMPLE</span><div class='card left' style='--d:.15s'>Held 0.4 BTC<small>Price fell. Did nothing else.</small></div><div class='hero y pop blink' style='--d:1.2s;align-self:center'>?</div><div class='h in center' style='--d:1.4s;align-self:center'>Yes or no?</div>"
     }
    ]
   },
