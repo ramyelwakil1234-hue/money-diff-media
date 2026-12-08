@@ -1,0 +1,47 @@
+{
+ "version": 2,
+ "topic": "QUANTUM · BITCOIN",
+ "music": "calm",
+ "scenes": [
+  {"pause_after": 0.45, "frames": [
+   {"say": "Is Bitcoin already broken?",
+    "html": "<div class='hero r stamp' style='align-self:center;font-size:190px'>BROKEN?</div>",
+    "sfx": "pop", "sfx_at": 0.05},
+   {"say": "Three yes-or-no questions, answered from the source.",
+    "html": "<span class='tag in'>YES OR NO?</span><div class='hero y pop' style='--d:.2s;font-size:200px'>1 · 2 · 3</div><div class='src fade' style='--d:.6s'>Source: bitcoin-dev mailing list, Dec 3, 2026</div>"}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "One. Has anyone shown a working attack on Bitcoin's keys?",
+    "html": "<span class='tag in'>QUESTION 1</span><div class='h in' style='--d:.2s'>A working attack on Bitcoin's keys?</div><div class='hero y pop blink' style='--d:.8s;align-self:center'>?</div>"},
+   {"say": "Nine Bitcoin developers wrote on December third: we are not aware of any concrete attacks.",
+    "cap": "Nine Bitcoin developers wrote on Dec 3: \"We are not aware of any concrete attacks.\"",
+    "html": "<div class='yn stamp' no style='align-self:center;font-size:140px;text-align:center'>NONE<br>KNOWN</div><div class='quote in' style='--d:.4s'>\"We are not aware of any concrete attacks\"</div><div class='src fade' style='--d:.6s'>Joint statement, 9 developers as individuals, Dec 3, 2026</div>",
+    "sfx": "pop", "sfx_at": 0.05}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "Two. Is there a plan?",
+    "html": "<span class='tag in'>QUESTION 2</span><div class='h in' style='--d:.2s'>Is there a plan?</div>"},
+   {"say": "Yes. They intend to draft proposals by the end of January twenty twenty-seven.",
+    "cap": "Yes. They intend to draft proposals by the end of January 2027.",
+    "html": "<div class='yn stamp' yes style='align-self:center'>YES</div><div class='hero y pop' style='--d:.5s'>Jan 2027</div><div class='t in' style='--d:.8s'>Target for draft proposals</div>",
+    "sfx": "pop", "sfx_at": 0.05},
+   {"say": "A new signature scheme, and at least one new output type.",
+    "html": "<div class='card left' style='--d:.1s'>Post-quantum signature scheme</div><div class='card left' style='--d:.4s'>Its integration into Bitcoin Script</div><div class='card left' style='--d:.7s'>At least one new output type</div>",
+    "sfx": "tick", "sfx_at": 0.1}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "Three. Is anything decided?",
+    "html": "<span class='tag in'>QUESTION 3</span><div class='h in' style='--d:.2s'>Is anything decided?</div>"},
+   {"say": "No. These are drafts, and adoption depends on Bitcoin's users.",
+    "html": "<div class='yn stamp' no style='align-self:center'>NO</div><div class='quote in' style='--d:.4s'>Adoption \"will depend on Bitcoin's users like any other proposal\"</div><div class='src fade' style='--d:.6s'>Joint statement, Dec 3, 2026 · BIP 360 status: Draft</div>",
+    "sfx": "pop", "sfx_at": 0.05}
+  ]},
+  {"pause_after": 0.45, "frames": [
+   {"say": "One draft proposal says the long-exposure risk is for public keys already visible on the blockchain.",
+    "html": "<span class='tag in'>BIP 360 · DRAFT</span><div class='quote in' style='--d:.2s'>\"A long exposure attack is an attack performed on exposed blockchain data, such as exposed public keys\"</div><div class='src fade' style='--d:.6s'>github.com/bitcoin/bips, BIP 360</div>"},
+   {"say": "What's the wildest claim you've seen?",
+    "align": "center",
+    "html": "<div class='h in'>What's the wildest claim you've seen?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"}
+  ]}
+ ]
+}

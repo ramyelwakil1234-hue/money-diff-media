@@ -1,0 +1,90 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/5152bece-7c5b-5800-851d-206a4115433f/scratchpad/out/p261209-01.mp4",
+ "renderer": "md_render2",
+ "duration": 38.88,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.46,
+ "music": "calm",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "New this tax season: crypto brokers have to report what you paid. But only for some coins.",
+   "heard": "New this tax season, crypto brokers have to report what you paid, but only for some coins.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Coins you bought there from twenty twenty-six on count. Older coins, or coins moved in from another wallet, don't.",
+   "heard": "Coins you bought there from 2026 on count. Older coins or coins moved in from another wallet don't.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "For those, the cost box can come back blank. Blank isn't zero. IRS instructions say if no basis is shown, you enter the correct basis.",
+   "heard": "For those, the cost box can come back blank. Blank isn't zero. IRS instructions say if no basis is shown, you enter the correct basis.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "That number comes from your own records. Sample: zero point two bitcoin, bought in twenty twenty-four for eight thousand dollars with the fee. The form shows the sale. Your buy record shows the cost.",
+   "heard": "That number comes from your own records. Sample 0.2 Bitcoin bought in 2024 for $8,000 with the fee. The form shows the sale. Your buy record shows the cost.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Which record would you need to find?",
+   "heard": "Which record would you need to find?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.27
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.34
+   ],
+   "model_gaps": [
+    0.34
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3,
+    0.3
+   ],
+   "model_gaps": [
+    0.23,
+    0.01
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3,
+    0.46
+   ],
+   "model_gaps": [
+    0.25,
+    0.46
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "version": 2,
+ "topic": "1099-DA · COST BASIS",
+ "music": "calm",
+ "scenes": [
+  {"pause_after": 0.45, "frames": [
+   {"say": "New this tax season: crypto brokers have to report what you paid.",
+    "html": "<span class='tag in'>FORM 1099-DA · 2026 SALES</span><div class='form pop' style='--d:.1s'><div class=fq>Box 1g · Cost or other basis</div><div class='opt'><i class='box'></i>$ ________</div></div><div class='hero y stamp' style='--d:.9s;align-self:center'>NEW</div>",
+    "sfx": "pop", "sfx_at": 0.9},
+   {"say": "But only for some coins.",
+    "html": "<div class='hero r pop'>Only some coins</div>"}
+  ]},
+  {"pause_after": 0.45, "frames": [
+   {"say": "Coins you bought there from twenty twenty-six on count.",
+    "cap": "Coins you bought there from 2026 on count.",
+    "html": "<div class='card grn left' style='--d:.1s'>Bought at that broker after 2025<small>covered: basis reported</small></div><div class='src fade' style='--d:.6s'>IRS, Instructions for Form 1099-DA</div>"},
+   {"say": "Older coins, or coins moved in from another wallet, don't.",
+    "html": "<div class='card left' style='--d:.1s'>Bought before 2026<small>noncovered</small></div><div class='card red right' style='--d:.4s'>Transferred in from another wallet<small>noncovered</small></div>",
+    "sfx": "whoosh", "sfx_at": 0.1}
+  ]},
+  {"pause_after": 0.5, "frames": [
+   {"say": "For those, the cost box can come back blank.",
+    "html": "<div class='form in'><div class=fq>Box 1g · Cost or other basis</div><div class='opt'><i class='box'></i>(blank)</div><div class='opt left' style='--d:.5s'><i class='box on' style='--td:.7s'></i>Box 9 · Noncovered security</div></div>",
+    "sfx": "tick", "sfx_at": 0.7},
+   {"say": "Blank isn't zero.",
+    "html": "<div class=ba><div class='card bad strike in' style='--sd:.5s'>Blank = $0 cost</div></div><div class='hero y stamp' style='--d:.6s;align-self:center'>NOT ZERO</div>",
+    "sfx": "pop", "sfx_at": 0.6},
+   {"say": "IRS instructions say if no basis is shown, you enter the correct basis.",
+    "html": "<div class='quote in'>\"No basis is shown on Form 1099-B or Form 1099-DA\" → enter the correct basis in column (e)</div><div class='src fade' style='--d:.5s'>IRS, Instructions for Form 8949</div>"}
+  ]},
+  {"pause_after": 0.45, "frames": [
+   {"say": "That number comes from your own records.",
+    "html": "<span class='tag in'>SAMPLE DATA</span><div class='h in' style='--d:.2s'>Basis = what you paid, fees included</div>"},
+   {"say": "Sample: zero point two bitcoin, bought in twenty twenty-four for eight thousand dollars with the fee.",
+    "cap": "Sample: 0.2 BTC, bought in 2024 for $8,000 with the fee.",
+    "html": "<span class='tag in'>SAMPLE DATA</span><div class='card pop' style='--d:.1s'>Buy · 2024<small>0.2 BTC · $8,000 incl. fee</small></div><div class='arrow pop' style='--d:.5s'>↓</div><div class='card left' style='--d:.7s'>Moved to exchange<small>transfer in</small></div><div class='arrow pop' style='--d:.9s'>↓</div><div class='card left' style='--d:1.1s'>Sold · 2026</div>",
+    "sfx": "pop", "sfx_at": 0.1},
+   {"say": "The form shows the sale. Your buy record shows the cost.",
+    "html": "<div class=ba><div class='card bad strike in' style='--sd:.8s'>Form 1099-DA · basis: blank</div><div class='arrow pop' style='--d:.9s'>↓</div><div class='card grn pop' style='--d:1.1s'>Your record · basis: $8,000<small>sample data</small></div></div>",
+    "sfx": "pop", "sfx_at": 1.1}
+  ]},
+  {"pause_after": 0.4, "frames": [
+   {"say": "Which record would you need to find?",
+    "align": "center",
+    "html": "<div class='h in'>Which record would you need to find?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"}
+  ]}
+ ]
+}

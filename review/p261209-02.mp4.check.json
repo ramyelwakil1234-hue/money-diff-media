@@ -1,0 +1,92 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/5152bece-7c5b-5800-851d-206a4115433f/scratchpad/out/p261209-02.mp4",
+ "renderer": "md_render2",
+ "duration": 41.37,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.43,
+ "music": "calm",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Is Bitcoin already broken? Three yes-or-no questions, answered from the source.",
+   "heard": "Is Bitcoin already broken? Three yes or no questions answered from the source.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "One. Has anyone shown a working attack on Bitcoin's keys? Nine Bitcoin developers wrote on December third: we are not aware of any concrete attacks.",
+   "heard": "One, has anyone shown a working attack on Bitcoin's keys? Nine Bitcoin developers wrote on December 3, \"We are not aware of any concrete attacks.\"",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Two. Is there a plan? Yes. They intend to draft proposals by the end of January twenty twenty-seven. A new signature scheme, and at least one new output type.",
+   "heard": "2. Is there a plan? Yes. They intend to draft proposals by the end of January 2027. A new signature scheme and at least one new output type.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Three. Is anything decided? No. These are drafts, and adoption depends on Bitcoin's users.",
+   "heard": "3 is anything decided. No, these are drafts and adoption depends on Bitcoin's users.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "One draft proposal says the long-exposure risk is for public keys already visible on the blockchain. What's the wildest claim you've seen?",
+   "heard": "One draft proposal says the long exposure risk is for public keys already visible on the blockchain. What's the wildest claim you've seen?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.43
+   ],
+   "model_gaps": [
+    0.43
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.15
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3,
+    0.3
+   ],
+   "model_gaps": [
+    0.17,
+    0.26
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.42
+   ],
+   "model_gaps": [
+    0.42
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [
+    0.42
+   ],
+   "model_gaps": [
+    0.42
+   ]
+  }
+ ]
+}
