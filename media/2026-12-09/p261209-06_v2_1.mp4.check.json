@@ -1,0 +1,80 @@
+{
+ "file": "media/2026-12-09/p261209-06_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 33.21,
+ "lufs": -14.3,
+ "true_peak": -2.2,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.46,
+ "music": "calm",
+ "background_style": "chart story / N tint / accent v1",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Today at two p.m. Eastern, the Fed's rate decision is scheduled. Bitcoin's last daily close was about forty-seven thousand three hundred dollars.",
+   "heard": "Today at 2 p.m. Eastern, the Fed's rate decision is scheduled. Bitcoin's last daily close was about $47,300.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The current target range is three point seven five to four percent, maintained at the October meeting. At two, the statement says whether that range changes. At half past two, the press conference starts.",
+   "heard": "The current target range is 3.75 to 4 percent, maintained at the October meeting. At 2, the statement says whether that range changes. At half-pass 2, the press conference starts.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "past",
+     "pass"
+    ]
+   ]
+  },
+  {
+   "script": "We won't guess the decision, or what it does to prices. Read the statement itself, not a screenshot of it.",
+   "heard": "We won't guess the decision or what it does to prices. Read the statement itself, not a screenshot of it.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "What do you want explained after the decision?",
+   "heard": "What do you want explained after the decision?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.01
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3,
+    0.46
+   ],
+   "model_gaps": [
+    0.26,
+    0.46
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.41
+   ],
+   "model_gaps": [
+    0.41
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}
