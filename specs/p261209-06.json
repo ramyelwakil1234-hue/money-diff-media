@@ -1,0 +1,77 @@
+{
+ "version": 2,
+ "topic": "FED DAY · RATES",
+ "music": "calm",
+ "bg": {
+  "template": "chart",
+  "type": "N",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Today at two p.m. Eastern, the Fed's rate decision is scheduled.",
+     "cap": "Today at 2 p.m. Eastern, the Fed's rate decision is scheduled.",
+     "html": "<span class='tag in'>FED DAY · DEC 9</span><div class='hero y pop' style='--d:.1s;font-size:230px;letter-spacing:-6px'>2:00 PM</div><div class='h in' style='--d:.5s'>Eastern</div><div class='src fade' style='--d:.8s;font-size:40px'>federalreserve.gov, December 2026 calendar</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "Bitcoin's last daily close was about forty-seven thousand three hundred dollars.",
+     "cap": "Bitcoin's last daily close (Dec 8) was about $47,300.",
+     "html": "<span class='tag in'>BTC · DAILY CLOSE, UTC</span>{{chart from=2026-12-01 to=2026-12-08 d=0.2}}"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "The current target range is three point seven five to four percent, set at the October meeting.",
+     "cap": "The current target range is 3.75 to 4 percent, set at the October meeting.",
+     "html": "<div class='card pop' style='--d:.1s'>Federal funds target range<small>since Oct 28, 2026</small></div><div class='hero g pop' style='--d:.5s;font-size:170px;letter-spacing:-4px'>3.75–4%</div><div class='src fade' style='--d:.8s;font-size:40px'>Federal Reserve press release, Oct 28, 2026</div>"
+    },
+    {
+     "say": "At two, the statement says whether that range changes.",
+     "html": "<div class='card left' style='--d:.1s'>2:00 PM · FOMC statement<small>the decision, in writing</small></div><div class='card right' style='--d:.5s'>2:30 PM · Press conference<small>live on federalreserve.gov</small></div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "At half past two, the press conference starts.",
+     "cap": "At 2:30, the press conference starts.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:230px;letter-spacing:-6px'>2:30</div><div class='h in' style='--d:.4s'>Press conference</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "We won't guess the decision, or what it does to prices.",
+     "html": "<div class='yn stamp' no style='align-self:center;font-size:150px;text-align:center'>NO<br>GUESSES</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "Read the statement itself, not a screenshot of it.",
+     "html": "<div class=ba><div class='card bad strike in' style='--sd:.6s'>Screenshot of a screenshot</div><div class='arrow pop' style='--d:.8s'>↓</div><div class='card grn pop' style='--d:1s'>federalreserve.gov<small>Newsroom · Monetary policy</small></div></div>",
+     "sfx": "pop",
+     "sfx_at": 1.0
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "What do you want explained after the decision?",
+     "align": "center",
+     "html": "<div class='h in'>What do you want explained after the decision?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}

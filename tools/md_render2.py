@@ -268,6 +268,40 @@ def lufs(x):
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
 
 
+# ---- BACKGROUND VARIATION (STANDING RULE FROM RAMY: BACKGROUND VARIATION AND VISUAL CONSISTENCY, Dec 8, 2026)
+# Fixed: palette, caption style, footer, hook style. Varied: background pattern by template, a slight glow tint
+# by type (N, H, E) and a small accent version decided on the Board. Spec key:
+#   "bg": {"template": "chart|yesno|form|ba", "type": "N|H|E", "accent": "v1"}
+# The tag to record is: "Background style: <template> / <type> tint / <accent>".
+BG_TINT = {"N": "77,163,255", "H": "255,184,77", "E": "61,220,151"}
+BG_PATTERN = {
+    "chart": "repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 120px),"
+             "repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 120px)",
+    "yesno": "repeating-linear-gradient(135deg,rgba(255,255,255,.03) 0 26px,transparent 26px 70px)",
+    "form": "repeating-linear-gradient(0deg,rgba(244,241,234,.045) 0 3px,transparent 3px 86px)",
+    "ba": "linear-gradient(90deg,rgba(255,92,92,.07) 0 50%,rgba(61,220,151,.07) 50% 100%)",
+}
+
+
+def bg_css(spec):
+    bg = spec.get("bg")
+    if not bg:
+        return ""
+    tint = BG_TINT.get(bg.get("type", "N"), BG_TINT["N"])
+    pat = BG_PATTERN.get(bg.get("template", "chart"), "none")
+    acc = bg.get("accent", "v1")
+    a2 = ".10" if acc == "v1" else ".14"
+    return ("<style>#bg{background:radial-gradient(650px 650px at 22% 24%,rgba(" + tint + ",.20),transparent 70%),"
+            "radial-gradient(700px 700px at 84% 72%,rgba(" + tint + "," + a2 + "),transparent 70%)}"
+            "#pat{position:absolute;inset:0;background:" + pat + ";pointer-events:none}</style>")
+
+
+def bg_tag(spec):
+    bg = spec.get("bg") or {}
+    names = {"chart": "chart story", "yesno": "yes-or-no game", "form": "form close-up", "ba": "before-and-after record fix"}
+    return f"{names.get(bg.get('template'), 'default')} / {bg.get('type', '-')} tint / accent {bg.get('accent', 'v1')}"
+
+
 def main():
     spec_path, out = sys.argv[1], sys.argv[2]
     wd = sys.argv[sys.argv.index("--workdir") + 1] if "--workdir" in sys.argv else out + ".work"
@@ -339,7 +373,7 @@ def main():
             if i != cur:
                 f = frames[i]
                 cap = caption_html(f.get("cap", f["say"]), sp_start[i] - shot_start[i], sp_dur[i])
-                body = (f"<div id=bg></div><div class=prog><i></i></div><div class=top><span class=brand>MONEY DIFF</span>"
+                body = (f"{bg_css(spec)}<div id=bg></div><div id=pat></div><div class=prog><i></i></div><div class=top><span class=brand>MONEY DIFF</span>"
                         f"<span class=topic>{topic}</span></div><div class=stage><div class='zoom {f.get('align', '')}'>"
                         f"{expand(f['html'])}</div></div><div class=cap>{cap}</div><div class=f>{FOOTER}</div>")
                 g.set_content(CSS + JS + body); g.wait_for_timeout(80); cur = i
@@ -361,7 +395,7 @@ def main():
     allg = [x for gl in gaplog for x in gl["sentence_gaps"]]
     res = {"file": out, "renderer": "md_render2", "duration": round(total, 2), "lufs": I, "true_peak": TP,
            "sentence_gap_min": min(allg) if allg else None, "sentence_gap_max": max(allg) if allg else None,
-           "music": spec.get("music", "calm"), "stt_ok": ok, "stt": rep, "gaps": gaplog}
+           "music": spec.get("music", "calm"), "background_style": bg_tag(spec), "stt_ok": ok, "stt": rep, "gaps": gaplog}
     json.dump(res, open(out + ".check.json", "w"), indent=1)
     print(json.dumps({k2: v for k2, v in res.items() if k2 not in ("stt", "gaps")}))
     for r in rep:

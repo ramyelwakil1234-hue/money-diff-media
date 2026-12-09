@@ -39,14 +39,14 @@ def main():
         for i, s in enumerate(spec["slides"], 1):
             dots = "".join(f"<i class={'on' if j == i else ''}></i>" for j in range(1, n + 1))
             swipe = "<div class=swipe>Swipe →</div>" if i < n else ""
-            body = (f"<div id=bg></div><div class=top><span class=brand>MONEY DIFF</span><span class=topic>{spec.get('topic','')}</span></div>"
+            body = (f"{r2.bg_css(spec)}<div id=bg></div><div id=pat></div><div class=top><span class=brand>MONEY DIFF</span><span class=topic>{spec.get('topic','')}</span></div>"
                     f"<div class=num>{i}/{n}</div><div class=stage><div class='zoom {s.get('align','')}'>{r2.expand(s['html'])}</div></div>"
                     f"<div class=dots>{dots}</div>{swipe}<div class=f>{r2.FOOTER}</div>")
             g.set_content(r2.CSS + EXTRA + r2.JS + body); g.wait_for_timeout(120)
             g.evaluate("window.__t(60,1,1)")
             g.screenshot(path=f"{outdir}/{pre}_{i}.png")
         b.close()
-    print(f"{n} slides -> {outdir}")
+    print(f"{n} slides -> {outdir} | Background style: {r2.bg_tag(spec)}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,103 @@
+{
+ "version": 2,
+ "topic": "BANKS · BLOCKCHAIN",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "N",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "A UK bank just put deposits on a public blockchain.",
+     "html": "<div class='hero y stamp' style='align-self:center;font-size:150px;letter-spacing:-3px;text-align:center'>BANK MONEY<br>ON-CHAIN?</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "Four yes-or-no questions, answered from the bank's own announcement.",
+     "html": "<span class='tag in'>YES OR NO?</span><div class='hero y pop' style='--d:.2s;font-size:180px'>1 · 2 · 3 · 4</div><div class='src fade' style='--d:.6s;font-size:42px'>Lloyds Banking Group press release, Dec 7, 2026</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "One. Is it on a public blockchain?",
+     "html": "<span class='tag in'>QUESTION 1</span><div class='h in' style='--d:.2s'>On a public blockchain?</div>"
+    },
+    {
+     "say": "Yes. The bank says the wallet uses a privacy-enabled public blockchain.",
+     "html": "<div class='yn stamp' yes style='align-self:center'>YES</div><div class='quote in' style='--d:.4s'>\"The wallet uses a privacy-enabled public blockchain.\"</div><div class='src fade' style='--d:.6s;font-size:40px'>Lloyds Banking Group, Dec 7, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Two. Can everyday customers use it?",
+     "html": "<span class='tag in'>QUESTION 2</span><div class='h in' style='--d:.2s'>Everyday customers?</div>"
+    },
+    {
+     "say": "No. It's for corporate and institutional clients.",
+     "html": "<div class='yn stamp' no style='align-self:center'>NO</div><div class='card left' style='--d:.4s'>Corporate and institutional clients<small>a select number first, more businesses in the new year</small></div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Three. Is it still bank money?",
+     "html": "<span class='tag in'>QUESTION 3</span><div class='h in' style='--d:.2s'>Still bank money?</div>"
+    },
+    {
+     "say": "Yes. The bank calls a tokenized deposit a digital version of a conventional bank deposit.",
+     "html": "<div class='yn stamp' yes style='align-self:center'>YES</div><div class='quote in' style='--d:.4s'>\"A digital representation of a conventional bank deposit recorded on blockchain infrastructure\"</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "Clients can use it to buy and sell tokenized money market funds.",
+     "html": "<div class='card left' style='--d:.1s'>Tokenized deposit</div><div class='arrow pop' style='--d:.4s'>⇄</div><div class='card grn left' style='--d:.6s'>Tokenized money market funds<small>buy and sell on a connected marketplace</small></div>",
+     "sfx": "tick",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.5,
+   "frames": [
+    {
+     "say": "Question four: does it say whether deposit protection applies?",
+     "html": "<span class='tag in'>QUESTION 4</span><div class='h in' style='--d:.2s'>Deposit protection mentioned?</div>"
+    },
+    {
+     "say": "No. It doesn't say either way.",
+     "html": "<div class='yn stamp' no style='align-self:center'>NO</div><div class='t in' style='--d:.4s'>Not stated in the press release. Ask before you assume.</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Would your business hold bank money on a blockchain?",
+     "align": "center",
+     "html": "<div class='h in'>Would your business hold bank money on a blockchain?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
