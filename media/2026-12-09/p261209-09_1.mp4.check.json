@@ -1,0 +1,86 @@
+{
+ "file": "media/2026-12-09/p261209-09_1.mp4",
+ "renderer": "md_render2",
+ "duration": 37.4,
+ "lufs": -14.0,
+ "true_peak": -1.7,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.5,
+ "music": "calm",
+ "background_style": "form close-up / H tint / accent v1",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Could your stock broker hold your crypto? On Tuesday, the SEC proposed rules for brokers that hold crypto for customers.",
+   "heard": "Could your stock broker hold your crypto? On Tuesday, the SEC proposed rules for brokers that hold crypto for customers.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The SEC chairman called it a clear pathway for brokers to hold crypto for their customers. It adds a customer protection rule just for crypto that isn't a security. And brokers would have to keep current records of their crypto activity.",
+   "heard": "The SEC chairman called it a clear pathway for brokers to hold crypto for their customers. It adds a customer protection rule just for crypto that isn't a security. And brokers would have to keep current records of their crypto activity.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "It's a proposal, not a final rule. Comments stay open for sixty days after it appears in the Federal Register.",
+   "heard": "It's a proposal, not a final rule. Comments stay open for 60 days after it appears in the Federal Register.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "For your records: the broker keeps its books. You keep yours.",
+   "heard": "For your records, The Broker keeps its books. You keep yours.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Would you hold crypto at your stock broker?",
+   "heard": "Would you hold crypto at your stock broker?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.3
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.5,
+    0.3
+   ],
+   "model_gaps": [
+    0.5,
+    0.21
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.18
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ],
+ "note": "mix gain +0.4 dB after render (measured -14.4 LUFS); speech unchanged"
+}
