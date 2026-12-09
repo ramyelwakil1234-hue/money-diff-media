@@ -1,0 +1,33 @@
+{
+ "topic": "RECORD FIX · CSV EXPORTS",
+ "bg": {
+  "template": "ba",
+  "type": "E",
+  "accent": "v1"
+ },
+ "slides": [
+  {
+   "align": "center",
+   "html": "<span class='tag'>SAMPLE DATA</span><div class='hero r'>2×</div><div class='h'>Same trade. Counted twice.</div>"
+  },
+  {
+   "html": "<span class='tag'>SAMPLE DATA</span><div class='h'>Two CSV exports from one exchange</div><div class='card'>File A<small>Jan 1 – Jun 30</small></div><div class='card'>File B<small>Jun 30 – Dec 31</small></div><div class='t'>Both ranges include Jun 30.</div>"
+  },
+  {
+   "html": "<span class='tag'>SAMPLE DATA</span><div class='h'>The Jun 30 sale is in both files</div><div class='mono'>File A  TX-1042  Jun 30  SELL 0.25 BTC\nFile B  TX-1042  Jun 30  SELL 0.25 BTC</div><div class='t'>Same transaction ID. Same date. Same amount.</div>"
+  },
+  {
+   "html": "<span class='tag'>BEFORE</span><div class=ba><div class='card bad red'>Both files imported<small>2 sales of 0.25 BTC · proceeds $20,000</small></div></div><div class='t'>Your records now show a sale that never happened.</div>"
+  },
+  {
+   "html": "<span class='tag'>AFTER</span><div class=ba><div class='card'>Confirm the rows are identical<small>Identical sale rows → keep one copy</small></div><div class='arrow'>↓</div><div class='card grn'>1 sale of 0.25 BTC<small>proceeds $10,000</small></div></div>"
+  },
+  {
+   "html": "<div class='h'>Quick check</div><div class='card'>1. Export date ranges that don't overlap</div><div class='card'>2. Match IDs and verify row details before deduping</div><div class='card'>3. Compare row counts with the exchange's own history</div>"
+  },
+  {
+   "align": "center",
+   "html": "<div class='h'>Have you ever found a duplicate in your exports?</div><div class='t'>Tell us in the comments.</div>"
+  }
+ ]
+}
