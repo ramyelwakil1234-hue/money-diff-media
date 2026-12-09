@@ -1,0 +1,85 @@
+{
+ "version": 2,
+ "topic": "SEC · BROKERS · CRYPTO",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "H",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.42,
+   "frames": [
+    {
+     "say": "Could your stock broker hold your crypto?",
+     "html": "<span class='tag in'>SEC PROPOSAL · DEC 8</span><div class='hero y stamp' style='--d:.15s;align-self:center;font-size:140px;letter-spacing:-3px;text-align:center'>YOUR BROKER.<br>YOUR CRYPTO?</div>",
+     "sfx": "pop",
+     "sfx_at": 0.15
+    },
+    {
+     "say": "On Tuesday, the SEC proposed rules for brokers that hold crypto for customers.",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>SEC · Proposed rule · Dec 8, 2026</div><div class='opt'>Broker-dealer financial responsibility requirements for crypto assets</div><div class='opt left' style='--d:.5s'><i class='box on' style='--td:.8s'></i>Proposed</div><div class='opt left' style='--d:.7s'><i class='box'></i>Final</div></div><div class='src fade' style='--d:.9s;font-size:42px'>SEC press release 2026-126, Dec 8, 2026</div>",
+     "sfx": "tick",
+     "sfx_at": 0.8
+    }
+   ]
+  },
+  {
+   "pause_after": 0.42,
+   "frames": [
+    {
+     "say": "The SEC chairman called it a clear pathway for brokers to hold crypto for their customers.",
+     "html": "<div class='quote in'>\"a clear pathway for broker-dealers to custody non-security crypto assets on behalf of their customers\"</div><div class='src fade' style='--d:.6s;font-size:42px'>SEC Chairman Paul S. Atkins, Dec 8, 2026</div>"
+    },
+    {
+     "say": "It would add a customer protection rule just for crypto that isn't a security.",
+     "html": "<div class='card grn left' style='--d:.1s'>New customer protection rule<small>for non-security crypto assets</small></div><div class='src fade' style='--d:.6s;font-size:42px'>SEC press release, Dec 8, 2026</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "And brokers would have to keep current records of their non-security crypto activity.",
+     "html": "<div class='quote in'>\"make and keep current records regarding their non-security crypto asset activities\"</div><div class='src fade' style='--d:.6s;font-size:42px'>SEC fact sheet, proposed rule 34-107081</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.42,
+   "frames": [
+    {
+     "say": "It's a proposal, not a final rule.",
+     "html": "<div class='hero r stamp' style='align-self:center;font-size:170px;letter-spacing:-3px;text-align:center'>NOT FINAL</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "Comments stay open for sixty days after it appears in the Federal Register.",
+     "cap": "Comments stay open for 60 days after it appears in the Federal Register.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:220px'>60 days</div><div class='t in' style='--d:.4s'>of public comment, counted from Federal Register publication</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.42,
+   "frames": [
+    {
+     "say": "For your records: the broker keeps its books. You keep yours.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class=ba><div class='card left' style='--d:.1s'>Broker's books<small>its crypto activity</small></div><div class='arrow pop' style='--d:.4s'>+</div><div class='card grn left' style='--d:.6s'>Your own log<small>buys · fees · every transfer between accounts</small></div></div>",
+     "sfx": "pop",
+     "sfx_at": 0.6
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Would you hold crypto at your stock broker?",
+     "align": "center",
+     "html": "<div class='h in'>Would you hold crypto at your stock broker?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
