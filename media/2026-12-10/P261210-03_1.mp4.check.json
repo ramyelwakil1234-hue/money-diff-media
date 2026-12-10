@@ -1,0 +1,97 @@
+{
+ "file": "media/2026-12-10/P261210-03_1.mp4",
+ "renderer": "md_render2",
+ "duration": 41.12,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.4,
+ "music": "calm",
+ "background_style": "yes-or-no game / N tint / accent v1",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "A Binance flaw let outsiders read users' trade alerts. Here's what was reported, in three yes or no answers.",
+   "heard": "A Binance flaw let outsiders read users trade alerts. Here's what was reported in three yes or no answers.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "users'",
+     "users"
+    ]
+   ]
+  },
+  {
+   "script": "One. Could outsiders see orders, trades, positions and withdrawals? Yes, according to researchers at the Global Cybersecurity Alliance, as reported by The Block. They said they pulled more than sixty three thousand notifications in about three minutes.",
+   "heard": "One, could outsiders see orders, trades, positions, and withdrawals? Yes, according to researchers at the Global Cybersecurity Alliance, as reported by The Block. They said they pulled more than 63,000 notifications in about three minutes.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Two. Were user funds affected? No, Binance said, per The Block.",
+   "heard": "Two were user funds affected. No Binance said per the block.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Three. Is it fixed? Binance said it resolved the issue immediately. Still unclear: how long the flaw existed, and whether anyone else used it.",
+   "heard": "3. Is it fixed? Binance said it resolved the issue immediately. Still unclear how long the flaw existed and whether anyone else used it.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Would you want an alert if your exchange had a flaw like this?",
+   "heard": "Would you want an alert if your exchange had a flaw like this?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.4
+   ],
+   "model_gaps": [
+    0.4
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3,
+    0.3
+   ],
+   "model_gaps": [
+    0.04,
+    0.11
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.39
+   ],
+   "model_gaps": [
+    0.39
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3,
+    0.3
+   ],
+   "model_gaps": [
+    0.18,
+    0.3
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

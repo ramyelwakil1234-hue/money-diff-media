@@ -1,0 +1,115 @@
+{
+ "file": "media/2026-12-10/P261210-04_1.mp4",
+ "renderer": "md_render2",
+ "duration": 38.76,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.39,
+ "music": "calm",
+ "background_style": "chart story / N tint / accent v1",
+ "stt_ok": false,
+ "stt": [
+  {
+   "script": "The Fed has raised rates twice this year. Here's Bitcoin's daily close on each hike day.",
+   "heard": "The Fed has raised rates twice this year. Here's Bitcoin's daily close on each hike day.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "September sixteenth: the Fed raised its target range a quarter point, to three and three quarters to four percent. Bitcoin's daily close that day was seventy six thousand, one hundred forty seven dollars, per CoinGecko.",
+   "heard": "September 16th, the Fed raised its target range a quarter point to three and three quarters to 4 percent. Bitcoin's daily close that day was $76,147 per coin gecko.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "sixteenth",
+     "sixteen"
+    ],
+    [
+     "replace",
+     "coingecko",
+     "coin gecko"
+    ]
+   ]
+  },
+  {
+   "script": "December ninth: another quarter point, to four to four and a quarter percent. That day, Bitcoin closed at fifty thousand, four hundred twenty five dollars.",
+   "heard": "December 9th, another quarter point to 4 to 4.25%. That day, Bitcoin closed at $50,425.",
+   "ratio": 0.894,
+   "diffs": [
+    [
+     "replace",
+     "ninth",
+     "nine"
+    ],
+    [
+     "replace",
+     "a quarter percent",
+     "point two five"
+    ]
+   ]
+  },
+  {
+   "script": "That's about thirty four percent lower, hike day to hike day. Two dates on a chart can't tell you why.",
+   "heard": "That's about 34% lower, hike day to hike day. Two dates on a chart can't tell you why.",
+   "ratio": 0.974,
+   "diffs": [
+    [
+     "delete",
+     "percent",
+     ""
+    ]
+   ]
+  },
+  {
+   "script": "What would you want charted next to a Fed decision?",
+   "heard": "What would you want charted next to a Fed decision?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.24
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.25
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.39
+   ],
+   "model_gaps": [
+    0.39
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

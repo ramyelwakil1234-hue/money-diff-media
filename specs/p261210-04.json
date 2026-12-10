@@ -1,0 +1,87 @@
+{
+ "version": 2,
+ "topic": "FED · BITCOIN",
+ "music": "calm",
+ "bg": {
+  "template": "chart",
+  "type": "N",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "The Fed has raised rates twice this year.",
+     "html": "<span class='tag'>FED · BITCOIN · DAILY CLOSE</span><div class='hero y' style='font-size:230px;letter-spacing:-5px;line-height:1'>2 HIKES</div><div class='h'>Sept 16 · Dec 9</div><div class='t'>Bitcoin's close on each hike day</div>"
+    },
+    {
+     "say": "Here's Bitcoin's daily close on each hike day.",
+     "html": "{{chart from=2026-09-16 to=2026-12-09 d=0.1}}<div class='t fade' style='--d:.4s'>Sept 16 hike day → Dec 9 hike day</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "September sixteenth: the Fed raised its target range a quarter point, to three and three quarters to four percent.",
+     "cap": "Sept 16: the Fed raised its target range a quarter point, to 3-3/4 to 4 percent.",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>Federal Reserve · FOMC statement · Sept 16, 2026</div><div class='opt'>Target range: 3-3/4 to 4 percent</div><div class='opt left' style='--d:.5s'><i class='box on' style='--td:.8s'></i>+1/4 point</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.8
+    },
+    {
+     "say": "Bitcoin's daily close that day was seventy six thousand, one hundred forty seven dollars, per CoinGecko.",
+     "cap": "Bitcoin's daily close that day: $76,147, per CoinGecko.",
+     "html": "<div class='hero pop' style='--d:.1s;font-size:210px'><b class='count' data-to='76147' data-fmt='${}' data-dur='1.2' data-d='0.1'>$76,147</b></div><div class='src fade' style='--d:.5s;font-size:42px'>Sept 16, 2026 · CoinGecko, daily close, UTC</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "December ninth: another quarter point, to four to four and a quarter percent.",
+     "cap": "Dec 9: another quarter point, to 4 to 4-1/4 percent.",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>Federal Reserve · FOMC statement · Dec 9, 2026</div><div class='opt'>Target range: 4 to 4-1/4 percent</div><div class='opt left' style='--d:.5s'><i class='box on' style='--td:.8s'></i>+1/4 point</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.8
+    },
+    {
+     "say": "That day, Bitcoin closed at fifty thousand, four hundred twenty five dollars.",
+     "cap": "That day, Bitcoin closed at $50,425.",
+     "html": "<div class='hero pop' style='--d:.1s;font-size:210px'><b class='count' data-to='50425' data-fmt='${}' data-dur='1.2' data-d='0.1'>$50,425</b></div><div class='src fade' style='--d:.5s;font-size:42px'>Dec 9, 2026 · CoinGecko, daily close, UTC</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "That's about thirty four percent lower, hike day to hike day.",
+     "cap": "That's about 34% lower, hike day to hike day.",
+     "html": "<div class='hero r pop' style='--d:.1s'><b class='count' data-to='-34' data-fmt='{}%' data-dur='1.0' data-d='0.1'>-34%</b></div><div class='t in' style='--d:.4s'>Sept 16 close to Dec 9 close</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "Two dates on a chart can't tell you why.",
+     "html": "<div class='card red left' style='--d:.1s'>Dates, not causes<small>we're not claiming the Fed moved the price</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "What would you want charted next to a Fed decision?",
+     "align": "center",
+     "html": "<div class='h in'>What would you want charted next to a Fed decision?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
