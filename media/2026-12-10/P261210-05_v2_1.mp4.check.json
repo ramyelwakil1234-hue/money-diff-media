@@ -1,0 +1,83 @@
+{
+ "file": "/root/r05/P261210-05_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 42.85,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.47,
+ "music": "calm",
+ "background_style": "form close-up / E tint / accent v1",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "This sample record says you paid zero dollars for a coin. But in this sample, the coin was bought.",
+   "heard": "This sample record says you paid zero dollars for a coin. But in this sample, the coin was bought.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "It arrived from another exchange, and that exchange's history was never imported. So the report sees a deposit, not a purchase, and the cost is listed at zero.",
+   "heard": "It arrived from another exchange, and that exchange's history was never imported. So the report sees a deposit, not a purchase, and the cost is listed at zero.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "For a cash purchase, the IRS says basis includes the purchase price and qualifying purchase fees.",
+   "heard": "For a cash purchase, the IRS says basis includes the purchase price and qualifying purchase fees.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "In the fixed sample, the original buy is imported: a thousand dollars, plus a twenty dollar purchase fee. Cost basis becomes one thousand twenty dollars, and the gain drops from fifteen hundred to four hundred eighty.",
+   "heard": "In the fixed sample, the original buy is imported\u2014a thousand dollars, plus a twenty dollar purchase fee. Cost basis becomes one thousand twenty dollars, and the gain drops from fifteen hundred to four hundred eighty.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Has a tax report ever shown you a zero cost on a coin you paid for?",
+   "heard": "Has a tax report ever shown you a zero cost on a coin you paid for?",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.47
+   ],
+   "model_gaps": [
+    0.47
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.24
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.02
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [],
+   "model_gaps": []
+  }
+ ]
+}

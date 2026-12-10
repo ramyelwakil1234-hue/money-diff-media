@@ -1,0 +1,82 @@
+{
+ "version": 2,
+ "topic": "CRYPTO \u00b7 COST BASIS",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "E",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "This sample record says you paid zero dollars for a coin.",
+     "cap": "This sample record says you paid $0 for a coin.",
+     "html": "<span class='tag'>SAMPLE DATA</span><div class='hero r' style='font-size:118px;letter-spacing:-2px;line-height:1.05'>Why does this paid coin show $0 cost?</div><div class='form'><div class=fq>Sample tax report \u00b7 Sale</div><div class='opt'>Sold 0.50 COIN-A \u00b7 $1,500 proceeds</div><div class='opt' style='color:#d43c3c'>Cost basis: $0.00</div><div class='opt'>Gain: $1,500</div></div>"
+    },
+    {
+     "say": "But in this sample, the coin was bought.",
+     "html": "<div class='hero y stamp' style='--d:.1s;font-size:190px;align-self:center'>IT WAS<br>BOUGHT</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "It arrived from another exchange, and that exchange's history was never imported.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='form pop' style='--d:.1s'><div class=fq>Sample record \u00b7 Deposit</div><div class='opt'>From: Exchange B</div><div class='opt left' style='--d:.5s'><i class='box'></i>Exchange B history imported</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.5
+    },
+    {
+     "say": "So the report sees a deposit, not a purchase, and the cost is listed at zero.",
+     "html": "<div class='ba'><div class='card left' style='--d:.1s'>Report sees: deposit</div><div class='card red left' style='--d:.4s'>Purchase: missing<small>cost shows as $0</small></div></div>",
+     "cap": "So the report sees a deposit, not a purchase, and the cost is listed at $0."
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "For a cash purchase, the IRS says basis includes the purchase price and qualifying purchase fees.",
+     "html": "<div class='quote in'>Cash purchase price + qualifying purchase fees</div><div class='src fade' style='--d:.6s;font-size:42px'>IRS digital asset FAQs 53 and 56</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "In the fixed sample, the original buy is imported: a thousand dollars, plus a twenty dollar purchase fee.",
+     "cap": "In the fixed sample, the original buy is imported: $1,000 plus a $20 purchase fee.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='form pop' style='--d:.1s'><div class=fq>Sample record \u00b7 Buy on Exchange B</div><div class='opt'>0.50 COIN-A \u00b7 $1,000 + $20 purchase fee</div><div class='opt left' style='--d:.5s'><i class='box on' style='--td:.8s'></i>Exchange B history imported</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.8
+    },
+    {
+     "say": "Cost basis becomes one thousand twenty dollars, and the gain drops from fifteen hundred to four hundred eighty.",
+     "cap": "Cost basis becomes $1,020, and the gain drops from $1,500 to $480.",
+     "html": "<div class='ba'><div class='card bad strike' style='--sd:.6s'>Cost $0 \u00b7 Gain $1,500</div><div class='arrow pop' style='--d:.8s'>\u2193</div><div class='card grn pop' style='--d:1.0s'>Cost $1,020 \u00b7 Gain $480</div></div><div class='src fade' style='--d:1.4s;font-size:36px'>Sample: $1,500 = net sale proceeds; no other adjustments</div>",
+     "sfx": "pop",
+     "sfx_at": 1.0
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Has a tax report ever shown you a zero cost on a coin you paid for?",
+     "align": "center",
+     "html": "<div class='h in'>Has a tax report ever shown you a $0 cost on a coin you paid for?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
