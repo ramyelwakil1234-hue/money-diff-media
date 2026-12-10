@@ -1,0 +1,94 @@
+{
+ "file": "media/2026-12-10/P261210-07_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.8,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.3,
+ "music": "calm",
+ "background_style": "chart story / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "US consumer prices fell zero point one percent in November, the Bureau of Labor Statistics says. That's after rises of zero point six percent in September and zero point four in October.",
+   "heard": "U.S. consumer prices fell 0.1 percent in November, the Bureau of Labor Statistics says. That's after rises of 0.6 percent in September and 0.4 in October.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Over twelve months, prices are still up three point seven percent. Core prices, without food and energy, rose zero point two percent, and two point nine over the year.",
+   "heard": "Over 12 months, prices are still up 3.7%. Core prices, without food and energy, rose 0.2% and 2.9% over the year.",
+   "ratio": 0.962,
+   "diffs": [
+    [
+     "delete",
+     "percent",
+     ""
+    ],
+    [
+     "delete",
+     "percent",
+     ""
+    ]
+   ]
+  },
+  {
+   "script": "CoinDesk reported bitcoin just above forty eight thousand dollars after the data.",
+   "heard": "CoinDesk reported Bitcoin just above $48,000 after the data.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Which number surprised you most? That's the diff. Follow for the daily Money Diff.",
+   "heard": "Which number surprised you most? That's the DIF. Follow for the Daily Money DIF.",
+   "ratio": 0.985,
+   "diffs": [
+    [
+     "replace",
+     "diff",
+     "dif"
+    ],
+    [
+     "replace",
+     "diff",
+     "dif"
+    ]
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.17
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.13
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.19
+   ]
+  }
+ ]
+}

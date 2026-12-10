@@ -1,0 +1,108 @@
+{
+ "file": "media/2026-12-10/P261210-08_1.mp4",
+ "renderer": "md_render2",
+ "duration": 30.69,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.52,
+ "music": "tense",
+ "background_style": "yes-or-no game / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "A bitcoin wallet untouched for over fifteen years just moved five hundred sixty eight bitcoin. Here's what's known, in three yes or no answers.",
+   "heard": "A Bitcoin wallet untouched for over 15 years just moved 568 Bitcoin. Here's what's known in three yes or no answers.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "One. Was it sold? No. CoinDesk says the transfer isn't a sale.",
+   "heard": "One, was it sold? No. CoinDesk says the transfer isn't a sale.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Two. Did it go to an exchange? No. None of it moved to an exchange, per CoinDesk.",
+   "heard": "Two did it go to an exchange? No. None of it moved to an exchange per coin desk.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "coindesk",
+     "coin desk"
+    ]
+   ]
+  },
+  {
+   "script": "Three. Is the owner confirmed? No. A tracker named a mining pool, but the pool hasn't confirmed it.",
+   "heard": "3 is the owner confirmed? No. A tracker named a mining pool, but the pool hasn't confirmed it.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Did you assume it was sold? That's the diff. Follow for the daily Money Diff.",
+   "heard": "Did you assume it was sold? That's the DIF. Follow for the Daily Money DIF.",
+   "ratio": 0.983,
+   "diffs": [
+    [
+     "replace",
+     "diff",
+     "dif"
+    ],
+    [
+     "replace",
+     "diff",
+     "dif"
+    ]
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.52
+   ],
+   "model_gaps": [
+    0.52
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.28
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.21
+   ]
+  }
+ ]
+}

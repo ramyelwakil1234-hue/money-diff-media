@@ -1,0 +1,71 @@
+{
+ "version": 2,
+ "topic": "US INFLATION · BLS",
+ "music": "calm",
+ "bg": {
+  "template": "chart",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "US consumer prices fell zero point one percent in November, the Bureau of Labor Statistics says.",
+     "cap": "US consumer prices fell 0.1% in November, the Bureau of Labor Statistics says.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>THE DIFF</span><div class='hero g' style='font-size:280px'>-0.1%</div><div class='h' style='font-size:70px'>US prices fell in November</div><span class='tag'>BLS · DEC 10</span>"
+    },
+    {
+     "say": "That's after rises of zero point six percent in September and zero point four in October.",
+     "cap": "That's after rises of 0.6% in September and 0.4% in October.",
+     "html": "<div style='display:flex;gap:60px;align-items:flex-end;height:520px;width:100%;justify-content:center'><div class='in' style='--d:0.1s;display:flex;flex-direction:column;align-items:center;gap:14px'><div style='font-size:56px;font-weight:900;color:#ff5c5c'>+0.6%</div><div style='width:200px;height:420px;background:#ff5c5c;border-radius:14px'></div><div style='font-size:44px;font-weight:800;color:#9aa3ad'>SEP</div></div><div class='in' style='--d:0.5s;display:flex;flex-direction:column;align-items:center;gap:14px'><div style='font-size:56px;font-weight:900;color:#ff5c5c'>+0.4%</div><div style='width:200px;height:280px;background:#ff5c5c;border-radius:14px'></div><div style='font-size:44px;font-weight:800;color:#9aa3ad'>OCT</div></div><div class='in' style='--d:0.9s;display:flex;flex-direction:column;align-items:center;gap:14px'><div style='font-size:56px;font-weight:900;color:#3ddc97'>-0.1%</div><div style='width:200px;height:70px;background:#3ddc97;border-radius:14px'></div><div style='font-size:44px;font-weight:800;color:#9aa3ad'>NOV</div></div></div><div class='src fade' style='--d:1.2s;font-size:38px'>CPI-U, monthly change, seasonally adjusted · BLS</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Over twelve months, prices are still up three point seven percent.",
+     "cap": "Over 12 months, prices are still up 3.7%.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:260px'>3.7%</div><div class='t in' style='--d:.4s'>12-month change, before seasonal adjustment</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "Core prices, without food and energy, rose zero point two percent, and two point nine over the year.",
+     "cap": "Core prices, without food and energy, rose 0.2%, and 2.9% over the year.",
+     "html": "<div class='card left' style='--d:.1s'>Core: +0.2% in November<small>2.9% over 12 months · BLS</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "CoinDesk reported bitcoin just above forty eight thousand dollars after the data.",
+     "cap": "CoinDesk reported bitcoin just above $48,000 after the data.",
+     "html": "<div class='h in'>Bitcoin after the data</div><div class='quote in' style='--d:.3s'>\"just above $48,000\"</div><div class='src fade' style='--d:.6s;font-size:40px'>CoinDesk, Dec 10, 2026, updated 9:11 AM ET</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Which number surprised you most?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Which number surprised you most?</div>"
+    },
+    {
+     "say": "That's the diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

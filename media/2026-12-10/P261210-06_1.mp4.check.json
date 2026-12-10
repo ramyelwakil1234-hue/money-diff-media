@@ -1,0 +1,105 @@
+{
+ "file": "media/2026-12-10/P261210-06_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.47,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.48,
+ "music": "calm",
+ "background_style": "before-and-after record fix / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Upbit moved its bitcoin between cold wallets it controls, The Block reports. Moving coins between your own wallets isn't a sale.",
+   "heard": "A bit moved its Bitcoin between cold wallets it controls, the block reports. Moving coins between your own wallets isn't a sale.",
+   "ratio": 0.986,
+   "diffs": [
+    [
+     "replace",
+     "upbit",
+     "a bit"
+    ]
+   ]
+  },
+  {
+   "script": "Before: a sample transfer to your own wallet, logged as a sale. After: marked as a transfer, no gain or loss.",
+   "heard": "Before, a sample transferred to your own wallet logged as a sale. After, marked as a transfer, no gain or loss.",
+   "ratio": 0.982,
+   "diffs": [
+    [
+     "replace",
+     "transfer",
+     "transferred"
+    ]
+   ]
+  },
+  {
+   "script": "The I R S F A Q calls that transfer non-taxable, even if a platform sends you a form. That F A Q covers transactions completed before 2025.",
+   "heard": "The IRS F-A-Q calls that transfer non-taxable, even if a platform sends you a form. That F-A-Q covers transactions completed before 2025.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "irsfaq",
+     "irs faq"
+    ]
+   ]
+  },
+  {
+   "script": "Has a transfer ever shown up as a sale in your records? That's the diff. Follow for the daily Money Diff.",
+   "heard": "Has a transfer ever shown up as a sale in your records? That's the DIF. Follow for the Daily Money DIF.",
+   "ratio": 0.988,
+   "diffs": [
+    [
+     "replace",
+     "diff",
+     "dif"
+    ],
+    [
+     "replace",
+     "diff",
+     "dif"
+    ]
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.34
+   ],
+   "model_gaps": [
+    0.34
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.48
+   ],
+   "model_gaps": [
+    0.48
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.22
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  }
+ ]
+}

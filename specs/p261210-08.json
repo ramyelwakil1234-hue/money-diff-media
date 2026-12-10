@@ -1,0 +1,92 @@
+{
+ "version": 2,
+ "topic": "BITCOIN · ON-CHAIN",
+ "music": "tense",
+ "bg": {
+  "template": "yesno",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "A bitcoin wallet untouched for over fifteen years just moved five hundred sixty eight bitcoin.",
+     "cap": "A bitcoin wallet untouched for over 15 years just moved 568 bitcoin.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>THE DIFF</span><div class='hero y' style='font-size:200px;letter-spacing:-4px;line-height:1'>15 YEARS<br>ASLEEP</div><div class='h' style='font-size:66px'>568 BTC just moved</div><span class='tag'>COINDESK · DEC 10</span>"
+    },
+    {
+     "say": "Here's what's known, in three yes or no answers.",
+     "cap": "Here's what's known, in 3 yes-or-no answers.",
+     "html": "<div class='hero pop' style='--d:.1s;font-size:240px;align-self:center'>1 · 2 · 3</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "One. Was it sold?",
+     "cap": "1. Was it sold?",
+     "html": "<div class='h in'>1. Was it sold?</div>"
+    },
+    {
+     "say": "No. CoinDesk says the transfer isn't a sale.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:200px;margin-bottom:50px'>NO</div><div class='src fade' style='--d:.4s;font-size:42px'>CoinDesk, Dec 10, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Two. Did it go to an exchange?",
+     "cap": "2. Did it go to an exchange?",
+     "html": "<div class='h in'>2. Did it go to an exchange?</div>"
+    },
+    {
+     "say": "No. None of it moved to an exchange, per CoinDesk.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:200px;margin-bottom:50px'>NO</div><div class='src fade' style='--d:.4s;font-size:42px'>CoinDesk, Dec 10, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Three. Is the owner confirmed?",
+     "cap": "3. Is the owner confirmed?",
+     "html": "<div class='h in'>3. Is the owner confirmed?</div>"
+    },
+    {
+     "say": "No. A tracker named a mining pool, but the pool hasn't confirmed it.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:200px;margin-bottom:50px'>NO</div><div class='src fade' style='--d:.4s;font-size:42px'>CoinDesk, Dec 10, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Did you assume it was sold?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Did you assume it was sold?</div>"
+    },
+    {
+     "say": "That's the diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

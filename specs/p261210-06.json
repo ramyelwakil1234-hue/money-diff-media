@@ -1,0 +1,75 @@
+{
+ "version": 2,
+ "topic": "UPBIT · YOUR RECORDS",
+ "music": "calm",
+ "bg": {
+  "template": "ba",
+  "type": "H",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Upbit moved its bitcoin between cold wallets it controls, The Block reports.",
+     "cap": "Upbit moved its bitcoin between cold wallets it controls, The Block reports.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>THE DIFF</span><div class='hero y' style='font-size:180px;letter-spacing:-4px;line-height:1'>MOVED,<br>NOT SOLD</div><div class='h' style='font-size:64px'>Upbit shifted its bitcoin to new cold wallets</div><span class='tag'>THE BLOCK · DEC 10</span>"
+    },
+    {
+     "say": "Moving coins between your own wallets isn't a sale.",
+     "html": "<div class='h in'>Your wallet → your wallet</div><div class='hero g pop' style='--d:.3s;font-size:150px'>NOT A SALE</div>",
+     "sfx": "pop",
+     "sfx_at": 0.3,
+     "cap": "Moving coins between your own wallets isn't a sale."
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Before: a sample transfer to your own wallet, logged as a sale.",
+     "cap": "Before: a sample transfer to your own wallet, logged as a sale.",
+     "html": "<span class='tag'>SAMPLE DATA</span><div class='card red left' style='--d:.1s'>Transfer 0.50 COIN-A → own wallet<small>Logged as: SALE · Gain $1,500</small></div>"
+    },
+    {
+     "say": "After: marked as a transfer, no gain or loss.",
+     "html": "<span class='tag'>SAMPLE DATA</span><div class='card bad strike' style='font-size:44px'>SALE · Gain $1,500</div><div class='arrow' style='font-size:70px'>↓</div><div class='card grn pop' style='--d:.1s'>TRANSFER · own wallet<small>No gain or loss</small></div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "The I R S F A Q calls that transfer non-taxable, even if a platform sends you a form.",
+     "cap": "The IRS FAQ calls that transfer non-taxable, even if a platform sends you a form.",
+     "html": "<div class='quote in'>\"the transfer is a non-taxable event\"</div><div class='src fade' style='--d:.5s;font-size:42px'>IRS virtual currency FAQ, question 38</div>"
+    },
+    {
+     "say": "That F A Q covers transactions completed before 2025.",
+     "cap": "That FAQ covers transactions completed before 2025.",
+     "html": "<div class='card left' style='--d:.1s'>Scope of that FAQ<small>\"transactions involving digital assets completed before Jan. 1, 2025\"</small></div><div class='src fade' style='--d:.5s;font-size:40px'>IRS virtual currency FAQ page</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Has a transfer ever shown up as a sale in your records?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Has a transfer ever shown up as a sale in your records?</div>"
+    },
+    {
+     "say": "That's the diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}
