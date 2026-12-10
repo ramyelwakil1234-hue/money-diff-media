@@ -1,0 +1,95 @@
+{
+ "version": 2,
+ "topic": "BINANCE \u00b7 SECURITY",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "N",
+  "accent": "v1"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "A Binance flaw let outsiders read users' trade alerts.",
+     "html": "<span class='tag'>THE BLOCK \u00b7 DEC 9</span><div class='hero y' style='font-size:190px;letter-spacing:-4px;line-height:1'>BINANCE<br>FLAW</div><div class='h'>Outsiders could read users' trade alerts</div>"
+    },
+    {
+     "say": "Here's what was reported, in three yes or no answers.",
+     "cap": "Here's what was reported, in 3 yes-or-no answers.",
+     "html": "<div class='hero pop' style='--d:.1s;font-size:240px;align-self:center'>1 \u00b7 2 \u00b7 3</div><div class='t in' style='--d:.4s;align-self:center'>yes-or-no answers</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "One. Could outsiders see orders, trades, positions and withdrawals?",
+     "cap": "1. Could outsiders see orders, trades, positions and withdrawals?",
+     "html": "<div class='h in'>1. Could outsiders see orders, trades, positions and withdrawals?</div>"
+    },
+    {
+     "say": "Yes, according to researchers at the Global Cybersecurity Alliance, as reported by The Block.",
+     "html": "<div class='yn stamp' yes style='--d:.05s;align-self:center;font-size:200px;margin-bottom:50px'>YES</div><div class='card left' style='--d:.5s'>Global Cybersecurity Alliance (GCSA)<small>researchers, reported by The Block, Dec 9, 2026</small></div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "They said they pulled more than sixty three thousand notifications in about three minutes.",
+     "cap": "They said they pulled more than 63,000 notifications in about 3 minutes.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:220px'><b class='count' data-to='63000' data-fmt='{}+' data-dur='1.2' data-d='0.1'>63,000+</b></div><div class='t in' style='--d:.5s'>notifications in about 3 minutes, in their tests</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Two. Were user funds affected?",
+     "cap": "2. Were user funds affected?",
+     "html": "<div class='h in'>2. Were user funds affected?</div>"
+    },
+    {
+     "say": "No, Binance said, per The Block.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:200px;margin-bottom:50px'>NO</div><div class='quote in' style='--d:.4s'>\"No user funds were affected.\"</div><div class='src fade' style='--d:.6s;font-size:42px'>Binance, as quoted by The Block, Dec 9, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Three. Is it fixed?",
+     "cap": "3. Is it fixed?",
+     "html": "<div class='h in'>3. Is it fixed?</div>"
+    },
+    {
+     "say": "Yes, Binance said it resolved the issue immediately.",
+     "html": "<div class='yn stamp' style='--d:.05s;align-self:center;font-size:200px;color:#3ddc97;margin-bottom:50px'>YES</div><div class='quote in' style='--d:.4s'>\"resolved the issue immediately\"</div><div class='src fade' style='--d:.6s;font-size:42px'>Binance, as quoted by The Block, Dec 9, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    },
+    {
+     "say": "Still unclear: how long the flaw existed, and whether anyone else used it.",
+     "html": "<div class='card red left' style='--d:.1s'>Still unclear<small>how long it existed \u00b7 whether anyone else used it</small></div><div class='src fade' style='--d:.6s;font-size:42px'>The Block, Dec 9, 2026</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Would you want an alert if your exchange had a flaw like this?",
+     "align": "center",
+     "html": "<div class='h in'>Would you want an alert if your exchange had a flaw like this?</div><div class='t in' style='--d:.4s'>Tell us in the comments.</div>"
+    }
+   ]
+  }
+ ]
+}
