@@ -1,0 +1,63 @@
+{
+ "file": "media/2026-12-11/P261211-08_1.mp4",
+ "renderer": "md_render2",
+ "duration": 33.38,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.58,
+ "music": "calm",
+ "background_style": "form close-up / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "No, Ledger says recovery phrases are not affected by its Taproot warning. Ledger says the risk is for Taproot accounts that sent bitcoin with its app older than 2.6.0.",
+   "heard": "No, Ledger says recovery phrases are not affected by its Taproot warning. Ledger says the risk is for Taproot accounts that sent Bitcoin with its app older than 2.6.0.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Native SegWit, nested SegWit and legacy addresses are not at risk, and neither are Taproot accounts that only received. For affected accounts, Ledger says to update the Bitcoin app first, only through Ledger Wallet. And it warned users about phishing.",
+   "heard": "Native SegWit, nested SegWit, and legacy addresses are not at risk, and neither are taproot accounts that only received. For affected accounts, Ledger says to update the Bitcoin app first, only through Ledger Wallet. And it warned users about phishing.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Do you know which address type you use? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Do you know which address type you use? That's the Money Diff. Follow for the Daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.58
+   ],
+   "model_gaps": [
+    0.58
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.36,
+    0.3
+   ],
+   "model_gaps": [
+    0.36,
+    0.3
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.24
+   ]
+  }
+ ]
+}
