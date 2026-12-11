@@ -1,0 +1,61 @@
+{
+ "version": 2,
+ "topic": "LEDGER \u00b7 RECORDS",
+ "music": "calm",
+ "bg": {
+  "template": "ba",
+  "type": "H",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Ledger told some Taproot users to move funds. Moving coins to a wallet you own is not a sale.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero y' style='font-size:170px;letter-spacing:-3px;line-height:1'>MOVE<br>\u2260 SALE</div><div class='h' style='font-size:62px'>Ledger told some users to move funds. Is that a sale?</div><span class='tag'>LEDGER \u00b7 DEC 11</span>"
+    },
+    {
+     "say": "In this sample, you send coins from an old wallet to a new wallet you own.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='card left' style='--d:.1s'>Old wallet \u00b7 SEND<small>0.2000 COIN-A</small></div><div class='card right' style='--d:.5s'>New wallet \u00b7 RECEIVE<small>0.1998 COIN-A</small></div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Before the fix, the report counts the withdrawal as a sale.",
+     "html": "<span class='tag in'>BEFORE</span><div class='ba'><div class='card red left' style='--d:.1s'>Withdrawal 0.2000<small>counted as a sale</small></div><div class='card red left' style='--d:.4s'>Deposit 0.1998<small>new coins, no cost</small></div></div>"
+    },
+    {
+     "say": "After the fix, it's one transfer between your own wallets, with the fee on its own line.",
+     "html": "<span class='tag in'>AFTER</span><div class='ba'><div class='card bad strike' style='--d:.1s'>Sale + new coins</div><div class='arrow'>\u2193</div><div class='card grn pop' style='--d:.5s'>1 transfer: out 0.2000 \u00b7 in 0.1998<small>fee 0.0002 on its own line</small></div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.5
+    },
+    {
+     "say": "The IRS says the self-transfer itself is not taxable, but crypto used to pay the fee can be.",
+     "html": "<div class='card in' style='--d:.1s'>Self-transfer itself: not taxable.<br>Crypto paid as a fee: separate tax treatment.<small>IRS digital asset FAQ 81</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Would your records show the move as a transfer?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Would your records show the move as a transfer?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "version": 2,
+ "topic": "RECORD FIX \u00b7 IMPORTS",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "E",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "No, the same trade imported twice is not two trades.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='yn' no style='align-self:center;font-size:220px;transform:rotate(-6deg)'>NO</div><div class='h' style='font-size:64px'>Same trade imported twice = two trades?</div><span class='tag'>SAMPLE DATA</span>"
+    },
+    {
+     "say": "In this sample, one buy came in from both a CSV file and an API sync.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='card left' style='--d:.1s'>CSV import \u00b7 BUY 0.5000 COIN-A<small>Mar 3 \u00b7 14:02 \u00b7 ID 7F3A</small></div><div class='card right' style='--d:.5s'>API sync \u00b7 BUY 0.5000 COIN-A<small>Mar 3 \u00b7 14:02 \u00b7 ID 7F3A</small></div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Before the fix, the report shows twice the coins you hold.",
+     "html": "<span class='tag in'>BEFORE</span><div class='card red in' style='--d:.1s'>Report: 1.0000 COIN-A<small>two buys counted \u00b7 exchange shows 0.5000</small></div>"
+    },
+    {
+     "say": "Same time, same amount, same transaction ID.",
+     "html": "<div class='yn yes pop' style='--d:.1s;align-self:center;font-size:150px'>MATCH</div><div class='t in' style='--d:.5s;align-self:center'>time \u00b7 amount \u00b7 transaction ID</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "After the fix, one row stays, and the report matches the exchange.",
+     "html": "<span class='tag in'>AFTER</span><div class='ba'><div class='card bad strike' style='--d:.1s'>2 buys \u00b7 1.0000</div><div class='arrow'>\u2193</div><div class='card grn pop' style='--d:.5s'>1 buy \u00b7 0.5000<small>matches the exchange balance (sample)</small></div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.5
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Have you ever found doubled trades in your records?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Have you ever found doubled trades in your records?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

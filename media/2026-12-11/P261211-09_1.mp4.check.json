@@ -1,0 +1,69 @@
+{
+ "file": "media/2026-12-11/P261211-09_1.mp4",
+ "renderer": "md_render2",
+ "duration": 27.46,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.44,
+ "music": "calm",
+ "background_style": "yes-or-no game / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "No, the same trade imported twice is not two trades. In this sample, one buy came in from both a CSV file and an API sync.",
+   "heard": "No, the same trade imported twice is not two trades. In this sample, one buy came in from both a CSV file and an API sync.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Before the fix, the report shows twice the coins you hold. Same time, same amount, same transaction ID. After the fix, one row stays, and the report matches the exchange.",
+   "heard": "Before the fix, the report shows twice the coins you hold. Same time, same amount, same transaction ID. After the fix, one row stays, and the report matches the exchange.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Have you ever found doubled trades in your records? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Have you ever found double trades in your records? That's the money diff. Follow for the Daily Money Diff.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "doubled",
+     "double"
+    ]
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.44
+   ],
+   "model_gaps": [
+    0.44
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.43,
+    0.3
+   ],
+   "model_gaps": [
+    0.43,
+    0.24
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.32
+   ],
+   "model_gaps": [
+    0.32
+   ]
+  }
+ ]
+}
