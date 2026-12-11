@@ -1,0 +1,48 @@
+{
+ "version": 2,
+ "topic": "STAKING · TAXES",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "H",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Staking rewards didn't become tax free.",
+     "cap": "Staking rewards didn't become tax-free.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='yn' no style='align-self:center;font-size:220px;transform:rotate(-6deg)'>NO</div><div class='h' style='font-size:66px'>Staking rewards didn't become tax-free</div><span class='tag'>THE BLOCK · DEC 11</span>"
+    },
+    {
+     "say": "A Washington judge's initial order says Coinbase staking isn't a security under state law.",
+     "html": "<span class='tag in'>INITIAL ORDER — Washington state law</span><div class='card in' style='--d:.1s'>Washington judge's initial order<small>Coinbase staking: not a security under state law</small></div><div class='src fade' style='--d:.5s;font-size:40px'>The Block, Dec 11, 2026</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "For cash method taxpayers, staking rewards count as income once controlled.",
+     "html": "<div class='card in' style='--d:.1s'>IRS: cash-method taxpayers<small>validation rewards at FMV when controlled</small></div><div class='src fade' style='--d:.5s;font-size:40px'>IRS Rev. Rul. 2023-14</div>",
+     "cap": "For cash-method taxpayers, staking rewards count as income once controlled."
+    },
+    {
+     "say": "Do you track yours?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Do you track yours?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/81d4520e-916f-5adc-b386-7edaf132ed35/scratchpad/r/P261211-05_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 31.62,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.35,
+ "music": "calm",
+ "background_style": "before-and-after record fix / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "The gap in this sample transfer is a fee, not missing coin. You sent one coin from an exchange to your own wallet.",
+   "heard": "The gap in the sample transfer is a fee, not missing coin. You sent one coin from an exchange to your own wallet.",
+   "ratio": 0.983,
+   "diffs": [
+    [
+     "replace",
+     "this",
+     "the"
+    ]
+   ]
+  },
+  {
+   "script": "Before the fix, the report saw two unrelated rows. The gap is the network fee paid to send it.",
+   "heard": "Before the fix, the report saw two unrelated rows. The gap is the network fee paid to send it.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "After the fix, it's one transfer, with the fee on its own line. The IRS says the self-transfer itself is not taxable, but crypto used to pay the fee can be.",
+   "heard": "After the fix, it's one transfer, with the fee on its own line. The IRS says the self-transfer itself is not taxable, but crypto used to pay the fee can be.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Has a transfer ever shown up as a sale in your records? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Has a transfer ever shown up as a sale in your records? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.05
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.2
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.15
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.35
+   ],
+   "model_gaps": [
+    0.35
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "version": 2,
+ "topic": "STABLECOINS · FDIC RULE",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "No, payment stablecoin holders do not get pass through deposit insurance under the new rule.",
+     "cap": "No, payment stablecoin holders do not get pass-through deposit insurance under the new rule.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero r' style='font-size:170px;letter-spacing:-3px;line-height:1'>NOT<br>INSURED</div><div class='h' style='font-size:62px'>Payment stablecoin holders: no pass-through deposit insurance</div><span class='tag'>FDIC · DEC 10</span>"
+    },
+    {
+     "say": "The F D I C just approved its final GENIUS Act rule.",
+     "cap": "The FDIC just approved its final GENIUS Act rule.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:150px;align-self:center'>FINAL RULE</div><div class='t in' style='--d:.5s;align-self:center'>GENIUS Act · payment stablecoins</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Are reserves held at a bank insured for the people holding the tokens?",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>Reserves held as bank deposits: insured for token holders?</div><div class='opt'><i class='box'></i>Yes</div><div class='opt'><i class='box on' style='--td:1.6s'></i>No</div></div>",
+     "sfx": "tick",
+     "sfx_at": 1.6
+    },
+    {
+     "say": "No. The rule says they are not insured to token holders on a pass through basis.",
+     "cap": "No. The rule says they are not insured to token holders on a pass-through basis.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:180px;margin-bottom:40px'>NO</div><div class='quote fade' style='--d:.4s'>Reserve deposits do not provide pass-through insurance to stablecoin holders</div><div class='src fade' style='--d:.7s;font-size:40px'>ABA Banking Journal, Dec 10, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "The rule takes effect next January.",
+     "cap": "The rule takes effect next January (Jan 18, 2027).",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:180px;align-self:center;line-height:1'>JAN 18<br>2027</div><div class='t in' style='--d:.5s;align-self:center'>Effective date</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Did you think stablecoins were insured?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Did you think stablecoins were insured?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

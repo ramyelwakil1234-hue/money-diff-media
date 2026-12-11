@@ -1,0 +1,48 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/81d4520e-916f-5adc-b386-7edaf132ed35/scratchpad/r/P261211-04_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 19.01,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.38,
+ "music": "calm",
+ "background_style": "yes-or-no game / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Staking rewards didn't become tax free. A Washington judge's initial order says Coinbase staking isn't a security under state law.",
+   "heard": "Staking rewards didn't become tax-free. A Washington judge's initial order says Coinbase staking isn't a security under state law.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "For cash method taxpayers, staking rewards count as income once controlled. Do you track yours? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "For cash method taxpayers, staking rewards count as income once controlled. Do you track yours? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.14
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.38,
+    0.3
+   ],
+   "model_gaps": [
+    0.38,
+    0.23
+   ]
+  }
+ ]
+}

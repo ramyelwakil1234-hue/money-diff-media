@@ -1,0 +1,72 @@
+{
+ "version": 2,
+ "topic": "RECORD FIX · TRANSFERS",
+ "music": "calm",
+ "bg": {
+  "template": "ba",
+  "type": "E",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "The gap in this sample transfer is a fee, not missing coin.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero r' style='font-size:190px;letter-spacing:-4px;line-height:1'>-0.0005</div><div class='h' style='font-size:66px'>Sent 1.0000. Received 0.9995. Missing coin?</div><span class='tag'>SAMPLE DATA</span>"
+    },
+    {
+     "say": "You sent one coin from an exchange to your own wallet.",
+     "html": "<span class='tag in'>SAMPLE DATA</span><div class='card left' style='--d:.1s'>Exchange A · SEND<small>1.0000 COIN-A</small></div><div class='card right' style='--d:.5s'>Wallet B · RECEIVE<small>0.9995 COIN-A</small></div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Before the fix, the report saw two unrelated rows.",
+     "html": "<span class='tag in'>BEFORE</span><div class='ba'><div class='card red left' style='--d:.1s'>Withdrawal 1.0000<small>counted as a sale</small></div><div class='card red left' style='--d:.4s'>Deposit 0.9995<small>new coin, no cost</small></div></div>"
+    },
+    {
+     "say": "The gap is the network fee paid to send it.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:200px;align-self:center'>0.0005</div><div class='t in' style='--d:.5s;align-self:center'>= the network fee (sample)</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "After the fix, it's one transfer, with the fee on its own line.",
+     "html": "<span class='tag in'>AFTER</span><div class='ba'><div class='card bad strike' style='--d:.1s'>Sale + new coin</div><div class='arrow'>↓</div><div class='card grn pop' style='--d:.5s'>1 transfer: out 1.0000 · in 0.9995<small>fee 0.0005 on its own line</small></div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.5
+    },
+    {
+     "say": "The IRS says the self-transfer itself is not taxable, but crypto used to pay the fee can be.",
+     "html": "<div class='card in' style='--d:.1s'>Self-transfer itself: not taxable.<br>Crypto paid as a fee: separate tax treatment.<small>IRS digital asset FAQ 81</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Has a transfer ever shown up as a sale in your records?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Has a transfer ever shown up as a sale in your records?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}
