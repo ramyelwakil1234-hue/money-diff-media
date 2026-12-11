@@ -1,0 +1,36 @@
+{
+ "topic": "RECORD FIX \u00b7 TRANSFERS",
+ "bg": {
+  "template": "ba",
+  "type": "E",
+  "accent": "v2"
+ },
+ "slides": [
+  {
+   "align": "center",
+   "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero r' style='font-size:190px;letter-spacing:-4px'>-0.0005</div><div class='h'>Sent 1.0000. Received 0.9995. Missing coin?</div><span class='tag'>SAMPLE DATA</span>"
+  },
+  {
+   "html": "<span class='tag'>SAMPLE DATA</span><div class='h'>One move between your own wallets</div><div class='mono'>Exchange A  SEND     1.0000 COIN-A\nWallet B    RECEIVE  0.9995 COIN-A</div><div class='t'>The amounts don't match.</div>"
+  },
+  {
+   "html": "<span class='tag'>BEFORE</span><div class=ba><div class='card bad red'>Imported as two unrelated rows<small>a 1.0000 withdrawal and a 0.9995 deposit</small></div></div><div class='t'>In this sample, the report counted the withdrawal as a sale and the deposit as a new coin with no cost.</div>"
+  },
+  {
+   "html": "<span class='tag'>THE GAP</span><div class='hero y'>0.0005</div><div class='t'>In this sample, that's the network fee paid to send the coins.</div>"
+  },
+  {
+   "html": "<span class='tag'>AFTER</span><div class=ba><div class='card'>Transfer out: 1.0000<small>Exchange A</small></div><div class='arrow'>\u2193</div><div class='card grn'>Transfer in: 0.9995 \u00b7 Fee: 0.0005<small>Wallet B \u00b7 matched as one transfer</small></div></div>"
+  },
+  {
+   "html": "<div class='h'>Why it matters</div><div class='card'>IRS: moving coins between wallets you own is not taxable<small>Virtual currency FAQ Q38 \u00b7 FAQs generally cover transactions before Jan 1, 2025</small></div><div class='t'>How the fee is treated is a separate question.</div>"
+  },
+  {
+   "html": "<div class='h'>Quick check</div><div class='card'>1. Match each send to its receive</div><div class='card'>2. Log the fee as its own line</div><div class='card'>3. Keep the transaction IDs</div>"
+  },
+  {
+   "align": "center",
+   "html": "<div class='h'>Has a transfer ever shown up as a sale in your records?</div><div class='t'>Follow for the daily Money Diff.</div>"
+  }
+ ]
+}

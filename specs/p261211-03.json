@@ -1,0 +1,74 @@
+{
+ "version": 2,
+ "topic": "STABLECOINS \u00b7 FDIC RULE",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "No, your stablecoin isn't F D I C insured under the new rule.",
+     "cap": "No, your stablecoin isn't FDIC-insured under the new rule.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero r' style='font-size:170px;letter-spacing:-3px;line-height:1'>NOT<br>INSURED</div><div class='h' style='font-size:62px'>Stablecoin holders, under the new FDIC rule</div><span class='tag'>FDIC \u00b7 DEC 10</span>"
+    },
+    {
+     "say": "The F D I C just approved a final rule for stablecoins under the GENIUS Act.",
+     "cap": "The FDIC just approved a final rule for stablecoins under the GENIUS Act.",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:150px;align-self:center'>FINAL RULE</div><div class='t in' style='--d:.5s;align-self:center'>GENIUS Act \u00b7 payment stablecoins</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "Are reserves held at a bank insured for the people holding the tokens?",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>Reserves held as bank deposits: insured for token holders?</div><div class='opt'><i class='box'></i>Yes</div><div class='opt'><i class='box on' style='--td:1.6s'></i>No</div></div>",
+     "sfx": "tick",
+     "sfx_at": 1.6
+    },
+    {
+     "say": "No. The rule says they are not insured to token holders on a pass through basis.",
+     "cap": "No. The rule says they are not insured to token holders on a pass-through basis.",
+     "html": "<div class='yn stamp' no style='--d:.05s;align-self:center;font-size:180px;margin-bottom:40px'>NO</div><div class='quote fade' style='--d:.4s'>\"not insured to token holders on a pass-through basis\"</div><div class='src fade' style='--d:.7s;font-size:40px'>The Block, on the FDIC final rule, Dec 11</div>",
+     "sfx": "pop",
+     "sfx_at": 0.05
+    }
+   ]
+  },
+  {
+   "pause_after": 0.45,
+   "frames": [
+    {
+     "say": "The rule takes effect next January.",
+     "cap": "The rule takes effect next January (Jan 18, 2027).",
+     "html": "<div class='hero y pop' style='--d:.1s;font-size:180px;align-self:center;line-height:1'>JAN 18<br>2027</div><div class='t in' style='--d:.5s;align-self:center'>Effective date</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Did you think stablecoins were insured?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Did you think stablecoins were insured?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

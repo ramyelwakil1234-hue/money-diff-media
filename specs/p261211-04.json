@@ -1,0 +1,47 @@
+{
+ "version": 2,
+ "topic": "STAKING \u00b7 TAXES",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "H",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "No, a new staking ruling didn't make your rewards tax free.",
+     "cap": "No, a new staking ruling didn't make your rewards tax-free.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='yn stamp' no style='--d:.05s;align-self:center;font-size:220px'>NO</div><div class='h' style='font-size:66px'>Staking rewards didn't become tax-free</div><span class='tag'>THE BLOCK \u00b7 DEC 11</span>"
+    },
+    {
+     "say": "A Washington judge ruled Coinbase staking isn't a security under state law.",
+     "html": "<div class='card in' style='--d:.1s'>Washington judge<small>Coinbase staking: not a security under state law</small></div><div class='src fade' style='--d:.5s;font-size:40px'>The Block, Dec 11, 2026</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "The IRS counts rewards as income once you control them.",
+     "html": "<div class='card in' style='--d:.1s'>IRS: rewards are income<small>once you control them, at fair market value then</small></div><div class='src fade' style='--d:.5s;font-size:40px'>IRS Rev. Rul. 2023-14</div>"
+    },
+    {
+     "say": "Do you track yours?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Do you track yours?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}
