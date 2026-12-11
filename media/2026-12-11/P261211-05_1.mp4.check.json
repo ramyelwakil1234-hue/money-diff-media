@@ -1,0 +1,76 @@
+{
+ "file": "media/2026-12-11/P261211-05_1.mp4",
+ "renderer": "md_render2",
+ "duration": 30.27,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.35,
+ "music": "calm",
+ "background_style": "before-and-after record fix / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "This sample transfer lost a tiny bit of coin, and it isn't missing. You sent one coin from an exchange to your own wallet.",
+   "heard": "This sample transfer lost a tiny bit of coin, and it isn't missing. You sent one coin from an exchange to your own wallet.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Before the fix, the report saw two unrelated rows. The gap is the network fee paid to send it.",
+   "heard": "Before the fix, the report saw two unrelated rows. The gap is the network fee paid to send it.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "After the fix, it's one transfer, with the fee on its own line. The IRS says moving coins between wallets you own isn't taxable.",
+   "heard": "After the fix, it's one transfer with the fee on its own line. The IRS says moving coins between wallets you own isn't taxable.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Has a transfer ever shown up as a sale in your records? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Has a transfer ever shown up as a sale in your records? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.18
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.2
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.13
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.35
+   ],
+   "model_gaps": [
+    0.35
+   ]
+  }
+ ]
+}
