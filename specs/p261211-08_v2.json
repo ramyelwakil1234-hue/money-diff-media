@@ -1,0 +1,64 @@
+{
+ "version": 2,
+ "topic": "LEDGER \u00b7 TAPROOT",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "No, Ledger says recovery phrases are not affected by its Taproot warning.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='yn' no style='align-self:center;font-size:220px;transform:rotate(-6deg)'>NO</div><div class='h' style='font-size:64px'>Recovery phrase at risk? Ledger says no</div><span class='tag'>LEDGER \u00b7 DEC 11</span>"
+    },
+    {
+     "say": "Ledger says the risk is for Taproot accounts that sent bitcoin with its app older than 2.6.0.",
+     "cap": "Ledger says the risk is for Taproot accounts that sent bitcoin with its app older than 2.6.0.",
+     "html": "<div class='form pop' style='--d:.1s'><div class=fq>In scope, per Ledger:</div><div class='opt'><i class='box on' style='--td:.9s'></i>Taproot (bc1p) account</div><div class='opt'><i class='box on' style='--td:1.8s'></i>Sent bitcoin from it</div><div class='opt'><i class='box on' style='--td:2.9s'></i>Ledger Bitcoin app older than 2.6.0</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.9
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Native SegWit, nested SegWit and legacy addresses are not at risk, and neither are Taproot accounts that only received.",
+     "html": "<div class='card grn in' style='--d:.1s'>Not at risk, per Ledger<small>bc1q \u00b7 3\u2026 \u00b7 1\u2026 addresses<br>Taproot accounts that only received</small></div><div class='src fade' style='--d:.5s;font-size:40px'>Ledger on X \u00b7 The Block, Dec 11, 2026</div>",
+     "sfx": "whoosh",
+     "sfx_at": 0.1
+    },
+    {
+     "say": "Ledger says the steps depend on your device. Its official support notice explains them.",
+     "html": "<div class='card in' style='--d:.1s'>Ledger guidance varies by device<small>See Ledger\u2019s official support notice</small></div><div class='src fade' style='--d:.5s;font-size:40px'>Full steps: Ledger's own post</div>"
+    },
+    {
+     "say": "And it warned users about phishing.",
+     "html": "<div class='hero r pop' style='--d:.1s;font-size:150px;align-self:center;line-height:1'>PHISHING</div><div class='t in' style='--d:.5s;align-self:center'>Ledger: be wary of phishing scams</div>",
+     "sfx": "pop",
+     "sfx_at": 0.1
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Do you know which address type you use?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Do you know which address type you use?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}
