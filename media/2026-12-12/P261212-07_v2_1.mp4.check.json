@@ -1,0 +1,74 @@
+{
+ "file": "../media/2026-12-12/P261212-07_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.85,
+ "lufs": -14.2,
+ "true_peak": -2.0,
+ "sentence_gap_min": 0.33,
+ "sentence_gap_max": 0.58,
+ "music": "tense",
+ "background_style": "before-and-after record fix / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "A hacker exploited the Solana protocol Hylo in twelve seconds, The Block reports. Eleven flash loan transactions, from one wallet, on Friday evening.",
+   "heard": "A hacker exploited the Solana Protocol Hylo in 12 seconds, the block reports. 11 flash loan transactions from one wallet on Friday evening.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The protocol priced one token two ways, and the attacker pushed the live price above the stored one. Its hyUSD stablecoin went from about one dollar to about seventy two cents by Saturday morning. Hylo paused the protocol. The Block reported no repayment plan for Earn Pool depositors.",
+   "heard": "The protocol priced one token two ways, and the attacker pushed the live price above the stored one. Its high USD stablecoin went from about $1 to about 72 cents by Saturday morning. Hilo paused the protocol. The block reported no repayment plan for earn pool depositors.",
+   "ratio": 0.987,
+   "diffs": [
+    [
+     "replace",
+     "hyusd",
+     "high usd"
+    ],
+    [
+     "replace",
+     "hylo",
+     "hilo"
+    ]
+   ]
+  },
+  {
+   "script": "Do you check how a stablecoin holds its price? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Do you check how a stablecoin holds its price? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.47,
+    0.58
+   ],
+   "model_gaps": [
+    0.47,
+    0.58
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.34
+   ],
+   "model_gaps": [
+    0.34
+   ]
+  }
+ ]
+}
