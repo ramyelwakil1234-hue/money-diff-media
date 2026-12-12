@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf);font-weight:900}
+@font-face{font-family:Inter;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:Inter;src:url(file:///usr/share/fonts/opentype/inter/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf);font-weight:700}
+@font-face{font-family:Mono;src:url(file:///usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf);font-weight:400}
+:root{--bg:#07090d;--bg2:#101418;--g:#3ddc97;--r:#ff5c5c;--y:#ffd24d;--c:#f4f1ea;--m:#9aa3ad;--cy:#38e8ff}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:var(--w);height:var(--h);overflow:hidden;background:var(--bg)}
+.stage{position:relative;width:100%;height:100%;overflow:hidden;
+  background:
+    radial-gradient(ellipse at 78% 35%, rgba(61,220,151,.16), transparent 55%),
+    radial-gradient(ellipse at 18% 80%, rgba(255,92,92,.14), transparent 55%),
+    radial-gradient(ellipse at 50% 0%, rgba(56,232,255,.10), transparent 60%),
+    linear-gradient(180deg,#0a0e14,#05070a)}
+.grid{position:absolute;inset:-10%;
+  background-image:linear-gradient(rgba(56,232,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(56,232,255,.10) 1px,transparent 1px);
+  background-size:var(--gs) var(--gs)}
+.floor{position:absolute;left:-50%;right:-50%;bottom:-6%;height:46%;transform:perspective(var(--pp)) rotateX(62deg);transform-origin:bottom;
+  background-image:linear-gradient(rgba(61,220,151,.30) 2px,transparent 2px),linear-gradient(90deg,rgba(61,220,151,.30) 2px,transparent 2px);
+  background-size:calc(var(--gs)*1.4) calc(var(--gs)*1.4);
+  -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 95%)}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px)}
+.vign{position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 50%,rgba(0,0,0,.65))}
+.tile{display:flex;align-items:center;justify-content:center;gap:.18em;font-family:Mono;font-weight:700;color:#071016;border-radius:.16em;line-height:1}
+.tile.r{background:var(--r);box-shadow:0 0 .25em rgba(255,92,92,.85),0 0 .9em rgba(255,92,92,.45),inset 0 -.06em 0 rgba(0,0,0,.25)}
+.tile.g{background:var(--g);box-shadow:0 0 .25em rgba(61,220,151,.85),0 0 .9em rgba(61,220,151,.45),inset 0 -.06em 0 rgba(0,0,0,.25)}
+.mark{display:flex;flex-direction:column;gap:.16em}
+.mark .tile{width:2.5em;height:1.08em;font-size:1em}
+.tile{font-size:inherit}.tile>*{font-size:.82em}.tile{letter-spacing:0}
+.word{font-family:Inter;font-weight:900;color:var(--c);letter-spacing:-.02em;line-height:.95;
+  text-shadow:0 0 .06em rgba(244,241,234,.6),0 0 .35em rgba(56,232,255,.35)}
+.word b{color:var(--g);text-shadow:0 0 .08em rgba(61,220,151,.9),0 0 .4em rgba(61,220,151,.55);font-weight:900}
+.diff{font-family:Mono;line-height:1.55}
+.diff .rm{color:var(--r);text-shadow:0 0 .35em rgba(255,92,92,.55)}
+.diff .ad{color:var(--g);text-shadow:0 0 .35em rgba(61,220,151,.55)}
+.chip{display:inline-block;font-family:Mono;font-weight:700;background:var(--y);color:#111;padding:.18em .5em;border-radius:.15em;box-shadow:0 0 .6em rgba(255,210,77,.45)}
+.foot{font-family:Inter;font-weight:500;color:var(--m)}
+.corner{position:absolute;border-color:rgba(56,232,255,.55);border-style:solid}
+</style></head>
+<body>
+<div class="stage" id="s">
+  <div class="grid"></div><div class="floor"></div>
+  <div id="content"></div>
+  <div class="scan"></div><div class="vign"></div>
+</div>
+<script>
+const p=new URLSearchParams(location.search), v=p.get('v');
+const W=+p.get('w'),H=+p.get('h');
+document.documentElement.style.setProperty('--w',W+'px');document.documentElement.style.setProperty('--h',H+'px');
+const c=document.getElementById('content');
+const set=(k,val)=>document.documentElement.style.setProperty(k,val);
+if(v==='avatar'){
+  set('--gs',(W/12)+'px');set('--pp',(W*1.2)+'px');
+  c.innerHTML=`<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+     <div class="mark" style="font-size:${W*0.235}px"><div class="tile r"><span>−</span><span>$</span></div><div class="tile g"><span>+</span><span>$</span></div></div></div>`;
+}
+if(v==='xbanner'){ // 1500x500; avatar covers bottom-left ~ (0-260, 330-500)
+  set('--gs','50px');set('--pp','900px');
+  c.innerHTML=`
+  <div style="position:absolute;left:360px;top:78px;right:60px">
+    <div class="word" style="font-size:118px">Money <b>Diff</b></div>
+    <div class="diff" style="font-size:31px;margin-top:22px">
+      <div class="rm">− the headline</div>
+      <div class="ad">+ what it changes for your money &amp; records</div>
+    </div>
+    <div style="margin-top:22px;display:flex;gap:16px;align-items:center">
+      <span class="chip" style="font-size:20px">DAILY</span>
+      <span class="foot" style="font-size:21px">Crypto · AI · Money news. Sourced. Educational only, not financial or tax advice.</span>
+    </div>
+  </div>
+`;
+}
+if(v==='ytbanner'){ // 2560x1440, safe area 1546x423 centered (507..2053, 508..931)
+  set('--gs','80px');set('--pp','1500px');
+  c.innerHTML=`
+  <div style="position:absolute;left:560px;top:540px;width:1440px;height:360px;display:flex;align-items:center;gap:70px">
+    <div class="mark" style="font-size:118px"><div class="tile r"><span>−</span><span>$</span></div><div class="tile g"><span>+</span><span>$</span></div></div>
+    <div>
+      <div class="word" style="font-size:150px">Money <b>Diff</b></div>
+      <div class="diff" style="font-size:38px;margin-top:20px">
+        <div class="rm">− the headline</div>
+        <div class="ad">+ what it changes for your money &amp; records</div>
+      </div>
+      <div style="margin-top:20px;display:flex;gap:18px;align-items:center">
+        <span class="chip" style="font-size:24px">NEW SHORTS DAILY</span>
+        <span class="foot" style="font-size:24px">Sourced. Educational only, not financial or tax advice.</span>
+      </div>
+    </div>
+  </div>`;
+}
+</script></body></html>
