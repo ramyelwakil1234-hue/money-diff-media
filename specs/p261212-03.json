@@ -1,0 +1,20 @@
+{"version":2,"topic":"FED · DEFI","music":"calm","bg":{"template":"yesno","type":"N","accent":"v2"},
+"scenes":[
+{"pause_after":0.4,"frames":[
+{"say":"A Fed governor says DeFi can't escape the need for trust.","cap":"A Fed governor says DeFi can't escape the need for trust.",
+"html":"<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='h' style='font-size:70px'>DeFi with no trust at all?</div><div class='yn' no style='align-self:center;font-size:220px;transform:rotate(-6deg)'>NO</div><div class='t'>Fed Governor Waller, Dec 11</div><span class='tag'>THE BLOCK · DEC 11</span>"},
+{"say":"Christopher Waller spoke Friday at an Atlantic Council forum, The Block reports.",
+"html":"<div class='card in'>Fed Governor Christopher Waller<small>Atlantic Council forum · Friday, Dec 11</small></div><div class='src fade' style='--d:.5s;font-size:40px'>The Block, Dec 11, 2026</div>","sfx":"whoosh","sfx_at":0.1}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"He said the whole idea of DeFi was a system with no trust at all.",
+"html":"<div class='quote in'>\"the whole idea was we're gonna build a system that has no trust at all\"</div><div class='src fade' style='--d:.5s'>Waller, via The Block</div>"},
+{"say":"But when crypto comes into mainstream trading, he said, you're back in centralized finance.",
+"html":"<div class='quote red in'>\"Once you get into standard centralized finance, trust just re-emerges\"</div><div class='src fade' style='--d:.5s'>Waller, via The Block</div>"},
+{"say":"And in any financial deal, you come back to trusting the people you deal with.",
+"html":"<div class='card grn in'>Any financial transaction<small>you end up trusting the people on the other side</small></div><div class='src fade' style='--d:.5s'>Waller's point, via The Block</div>"}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"Can DeFi ever work without trust?","align":"center","html":"<div class='h in' style='align-self:center'>Can DeFi ever work without trust?</div>"},
+{"say":"That's the Money Diff. Follow for the daily Money Diff.","align":"center","html":"<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"}
+]}]}

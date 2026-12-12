@@ -1,0 +1,46 @@
+{
+ "file": "media/2026-12-12/P261212-05_1.mp4",
+ "renderer": "md_render2",
+ "duration": 17.16,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.3,
+ "music": "calm",
+ "background_style": "chart story / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Bitcoin miners now earn about twenty one dollars per petahash a day, a record low. At the 2022 bear market low, it was about fifty seven dollars.",
+   "heard": "Bitcoin miners now earn about $21 per petahash a day, a record low. At the 2022 bear market low, it was about $57.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Did you expect mining pay to fall this low? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Did you expect mining pay to fall this low? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.04
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.3
+   ]
+  }
+ ]
+}

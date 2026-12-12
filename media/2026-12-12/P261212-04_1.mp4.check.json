@@ -1,0 +1,71 @@
+{
+ "file": "media/2026-12-12/P261212-04_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.77,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.5,
+ "music": "calm",
+ "background_style": "form close-up / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Blank cost basis on a sample sale? Rebuild it from the very first buy. The IRS says your basis is what you spent to get the coin, including fees.",
+   "heard": "blank cost basis on a sample sale, rebuild it from the very first buy. The IRS says your basis is what you spent to get the coin, including fees.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Step one, the first buy: in this sample, point one coin for four thousand dollars, plus a twenty dollar fee. Step two, follow each transfer between your own wallets, so the trail doesn't break. Step three, the sale: the blank field now has a documented number.",
+   "heard": "Step 1. The first buy. In this sample, .1 coin for $4,000 plus a $20 fee. Step 2. Follow each transfer between your own wallets so the trail doesn't break. Step 3. The sale. The blank field now has a documented number.",
+   "ratio": 0.989,
+   "diffs": [
+    [
+     "delete",
+     "point",
+     ""
+    ]
+   ]
+  },
+  {
+   "script": "Keep the records that prove each step. Which step would be hardest for you to find? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Keep the records that prove each step. Which step would be hardest for you to find? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.09
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.5,
+    0.42
+   ],
+   "model_gaps": [
+    0.5,
+    0.42
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3,
+    0.31
+   ],
+   "model_gaps": [
+    0.18,
+    0.31
+   ]
+  }
+ ]
+}
