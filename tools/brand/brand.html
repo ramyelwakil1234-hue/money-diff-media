@@ -36,7 +36,7 @@ html,body{width:var(--w);height:var(--h);overflow:hidden;background:var(--bg)}
 .diff{font-family:Mono;line-height:1.55}
 .diff .rm{color:var(--r);text-shadow:0 0 .35em rgba(255,92,92,.55)}
 .diff .ad{color:var(--g);text-shadow:0 0 .35em rgba(61,220,151,.55)}
-.chip{display:inline-block;font-family:Mono;font-weight:700;background:var(--y);color:#111;padding:.18em .5em;border-radius:.15em;box-shadow:0 0 .6em rgba(255,210,77,.45)}
+.chip{display:inline-block;white-space:nowrap;flex-shrink:0;font-family:Mono;font-weight:700;background:var(--y);color:#111;padding:.18em .5em;border-radius:.15em;box-shadow:0 0 .6em rgba(255,210,77,.45)}
 .foot{font-family:Inter;font-weight:500;color:var(--m)}
 .corner{position:absolute;border-color:rgba(56,232,255,.55);border-style:solid}
 </style></head>
@@ -68,7 +68,7 @@ if(v==='xbanner'){ // 1500x500; avatar covers bottom-left ~ (0-260, 330-500)
     </div>
     <div style="margin-top:22px;display:flex;gap:16px;align-items:center">
       <span class="chip" style="font-size:20px">DAILY</span>
-      <span class="foot" style="font-size:21px">Crypto · AI · Money news. Sourced. Educational only, not financial or tax advice.</span>
+      <span class="foot" style="font-size:18px">Crypto news, plus the AI, markets &amp; policy stories that move it. Educational only, not financial or tax advice.</span>
     </div>
   </div>
 `;
@@ -86,7 +86,7 @@ if(v==='ytbanner'){ // 2560x1440, safe area 1546x423 centered (507..2053, 508..9
       </div>
       <div style="margin-top:20px;display:flex;gap:18px;align-items:center">
         <span class="chip" style="font-size:24px">NEW SHORTS DAILY</span>
-        <span class="foot" style="font-size:24px">Sourced. Educational only, not financial or tax advice.</span>
+        <span class="foot" style="font-size:24px">Crypto news, plus the AI, markets &amp; policy stories that move it. Educational only, not financial or tax advice.</span>
       </div>
     </div>
   </div>`;
