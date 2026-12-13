@@ -1,0 +1,6 @@
+{"topic": "SAMPLE DATA · 2024 RECORDS", "bg": {"template": "ba", "type": "E", "accent": "v3"}, "shots": [
+ {"dur": 3.2, "cap": "Me: moving my own coins to my own wallet", "html": "<span class='tag'>SAMPLE DATA · 2024</span><div class='h in' style='font-size:62px'>Me: moving my coins to my own wallet</div><div class='card grn in' style='--d:.4s'>Transfer to my own wallet<small>0.5 BTC · exchange → my wallet</small></div>"},
+ {"dur": 3.4, "cap": "My tax tool:", "html": "<div class='h in' style='font-size:62px'>My tax tool:</div><div class='card red in'>0.5 BTC<small>logged as a disposal</small></div><div class='yn stamp' style='align-self:center;color:#ff5c5c;--d:.5s'>SALE</div>"},
+ {"dur": 3.0, "html": "<div class='yn pop blink' style='align-self:center;color:#ff5c5c;font-size:260px'>SALE?</div>"},
+ {"dur": 4.4, "cap": "IRS: a transfer between wallets you own is non-taxable.", "html": "<div class='ba'><div class='card bad strike'>SALE</div><div class='arrow in' style='--d:.3s'>↓</div><div class='card grn in' style='--d:.6s'>Non-taxable transfer<small>wallets you own · transfer fees aside</small></div></div><div class='src fade' style='--d:1s;font-size:32px'>IRS virtual currency FAQ Q38 (pre-2025 transactions)</div>"}
+]}
