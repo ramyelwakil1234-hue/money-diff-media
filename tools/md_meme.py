@@ -32,7 +32,7 @@ with sync_playwright() as p:
     b.close()
 inputs = " ".join(f"-i {f}" for _, _, f in segs)
 n = int(D * FPS)
-flt = (f"[0:v]scale=2160:-2,crop=2160:3840,zoompan=z='1+({Z}-1)*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps={FPS}[bg];")
+flt = (f"[0:v]scale=2160:3840:force_original_aspect_ratio=increase,crop=2160:3840,zoompan=z='1+({Z}-1)*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps={FPS}[bg];")
 last = "bg"
 for i, (a, e, _) in enumerate(segs):
     flt += f"[{last}][{i+1}:v]overlay=0:0:enable='between(t,{a},{e - 0.001})'[v{i}];"; last = f"v{i}"
