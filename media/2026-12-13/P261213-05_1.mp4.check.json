@@ -1,0 +1,82 @@
+{
+ "file": "media/2026-12-13/P261213-05_1.mp4",
+ "renderer": "md_render2",
+ "duration": 37.87,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.58,
+ "music": "calm",
+ "background_style": "form close-up / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Spot bitcoin ETFs took in about five hundred seventy-one million dollars last week. That snapped a six-week outflow streak, per The Block's look at SoSoValue data.",
+   "heard": "Spot Bitcoin ETFs took in about $571 million last week. That snapped a six-week outflow streak, per the block's look at so-so value data.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "sosovalue",
+     "so so value"
+    ]
+   ]
+  },
+  {
+   "script": "Monday, Tuesday and Wednesday all brought money in. Then Thursday lost forty-one million, and Friday lost one hundred ninety-seven million.",
+   "heard": "Monday, Tuesday and Wednesday all brought money in. Then, Thursday lost 41 million, and Friday lost 197 million.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The streak before it had drained about seven point eight billion dollars. And total net assets fell to about fifty-four point five billion, the lowest since September 2024.",
+   "heard": "The streak before it had drained about $7.8 billion, and total net assets fell to about $54.5 billion, the lowest since September 2024.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Do flow numbers change how you read the news? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Do flow numbers change how you read the news? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.58
+   ],
+   "model_gaps": [
+    0.58
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.26
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.26
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  }
+ ]
+}

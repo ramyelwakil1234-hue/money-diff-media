@@ -1,0 +1,24 @@
+{"version":2,"topic":"BITCOIN ETF FLOWS","music":"calm","bg":{"template":"form","type":"N","accent":"v2"},
+"scenes":[
+{"pause_after":0.45,"frames":[
+{"say":"Spot bitcoin ETFs took in about five hundred seventy-one million dollars last week.","cap":"Spot bitcoin ETFs took in about $571 million last week.",
+"html":"<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='h' style='font-size:64px'>Spot bitcoin ETFs, last week</div><div class='yn' style='align-self:center;font-size:190px;color:#5fd38d'>+$571M</div><span class='tag'>THE BLOCK · DEC 12</span>"},
+{"say":"That snapped a six-week outflow streak, per The Block's look at SoSoValue data.",
+"html":"<div class='card in'>Six-week outflow streak: over<small>SoSoValue data, via The Block</small></div><div class='src fade' style='--d:.5s;font-size:36px'>The Block, Dec 12, 2026</div>","sfx":"whoosh","sfx_at":0.1}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"Monday, Tuesday and Wednesday all brought money in.",
+"html":"<div class='form in'><div class='fq'>Net flows, week to Fri Dec 11</div><div class='opt'><i class='box on' style='--td:.4s'></i>Mon +$213.9M</div><div class='opt'><i class='box on' style='--td:.8s'></i>Tue +$418.1M</div><div class='opt'><i class='box on' style='--td:1.2s'></i>Wed +$177.1M</div></div>"},
+{"say":"Then Thursday lost forty-one million, and Friday lost one hundred ninety-seven million.","cap":"Then Thursday lost $41 million, and Friday lost $197 million.",
+"html":"<div class='form in'><div class='fq'>Net flows, week to Fri Dec 11</div><div class='opt' style='color:#d43c3c'>Thu −$41.1M</div><div class='opt' style='color:#d43c3c'>Fri −$197.2M</div></div><div class='src fade' style='--d:.6s;font-size:34px'>The Block (SoSoValue)</div>"}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"The streak before it had drained about seven point eight billion dollars.","cap":"The streak before it had drained about $7.8 billion.",
+"html":"<div class='card bad in'>Six-week streak<small>drained about $7.78B</small></div>"},
+{"say":"And total net assets fell to about fifty-four point five billion, the lowest since September 2024.","cap":"And total net assets fell to about $54.5 billion, the lowest since September 2024.",
+"html":"<div class='card in'>Total net assets $54.51B<small>lowest since September 2024</small></div><div class='src fade' style='--d:.5s;font-size:34px'>The Block, Dec 12, 2026</div>"}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"Do flow numbers change how you read the news?","align":"center","html":"<div class='h in' style='align-self:center'>Do flow numbers change how you read the news?</div>"},
+{"say":"That's the Money Diff. Follow for the daily Money Diff.","align":"center","html":"<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"}
+]}]}

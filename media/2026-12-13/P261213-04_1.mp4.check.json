@@ -1,0 +1,74 @@
+{
+ "file": "media/2026-12-13/P261213-04_1.mp4",
+ "renderer": "md_render2",
+ "duration": 39.3,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.32,
+ "sentence_gap_max": 0.51,
+ "music": "calm",
+ "background_style": "yes-or-no game / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Four sample crypto moves. Which ones create a gain or loss?",
+   "heard": "4 sample crypto moves. Which ones create a gain or loss?",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "One, buying a coin with dollars. No, that buy sets your cost basis. Two, swapping one coin for another. Yes, the IRS FAQ says that exchange creates a gain or loss.",
+   "heard": "One, buying a coin with dollars. No, that buy sets your cost basis. Two, swapping one coin for another. Yes, the IRS FAQ says that exchange creates a gain or loss.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Three, moving coins from an exchange to your own wallet. No, the FAQ calls that non-taxable. Four, paying a freelancer in crypto. Yes, that's a gain or loss too.",
+   "heard": "3. Moving coins from an exchange to your own wallet. No, the FAQ calls that non-taxable. 4. Paying a freelancer in crypto. Yes, that's a gain or loss too.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "These FAQs generally cover transactions before 2025. Which one would your records get wrong? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "These FAQs generally cover transactions before 2025. Which one would your records get wrong? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.35
+   ],
+   "model_gaps": [
+    0.35
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.49
+   ],
+   "model_gaps": [
+    0.49
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.51,
+    0.32
+   ],
+   "model_gaps": [
+    0.51,
+    0.32
+   ]
+  }
+ ]
+}

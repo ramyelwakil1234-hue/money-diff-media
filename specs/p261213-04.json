@@ -1,0 +1,24 @@
+{"version":2,"topic":"SALE OR NOT · RECORDS","music":"calm","bg":{"template":"yesno","type":"E","accent":"v2"},
+"scenes":[
+{"pause_after":0.45,"frames":[
+{"say":"Four sample crypto moves. Which ones create a gain or loss?","cap":"Four sample crypto moves. Which ones create a gain or loss?",
+"html":"<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='h' style='font-size:72px'>Gain or loss?</div><div class='yn' style='align-self:center;font-size:200px;color:#ffd24d'>4 MOVES</div><span class='tag'>SAMPLE DATA</span>"}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"One, buying a coin with dollars. No, that buy sets your cost basis.",
+"html":"<span class='tag in'>1 · BUY WITH DOLLARS</span><div class='yn pop' style='align-self:center;color:#5fd38d'>NO</div><div class='t in' style='--d:.5s'>It sets your cost basis</div><div class='src fade' style='--d:.7s;font-size:34px'>IRS virtual currency FAQ Q8</div>"},
+{"say":"Two, swapping one coin for another. Yes, the IRS FAQ says that exchange creates a gain or loss.",
+"html":"<span class='tag in'>2 · COIN-A FOR COIN-B</span><div class='yn pop' style='align-self:center;color:#ff5c5c'>YES</div><div class='src fade' style='--d:.7s;font-size:34px'>IRS virtual currency FAQ Q16</div>"}
+]},
+{"pause_after":0.4,"frames":[
+{"say":"Three, moving coins from an exchange to your own wallet. No, the FAQ calls that non-taxable.",
+"html":"<span class='tag in'>3 · EXCHANGE → YOUR WALLET</span><div class='yn pop' style='align-self:center;color:#5fd38d'>NO</div><div class='src fade' style='--d:.7s;font-size:34px'>IRS virtual currency FAQ Q38</div>"},
+{"say":"Four, paying a freelancer in crypto. Yes, that's a gain or loss too.",
+"html":"<span class='tag in'>4 · PAY A FREELANCER</span><div class='yn pop' style='align-self:center;color:#ff5c5c'>YES</div><div class='src fade' style='--d:.7s;font-size:34px'>IRS virtual currency FAQ Q14</div>"}
+]},
+{"pause_after":0.45,"frames":[
+{"say":"These FAQs generally cover transactions before 2025.",
+"html":"<div class='card in'>Scope note<small>FAQs generally apply to transactions completed before Jan 1, 2025</small></div><div class='src fade' style='--d:.5s;font-size:34px'>IRS virtual currency FAQ</div>"},
+{"say":"Which one would your records get wrong?","align":"center","html":"<div class='h in' style='align-self:center'>Which one would your records get wrong?</div>"},
+{"say":"That's the Money Diff. Follow for the daily Money Diff.","align":"center","html":"<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"}
+]}]}

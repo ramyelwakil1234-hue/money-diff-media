@@ -1,0 +1,67 @@
+{
+ "file": "media/2026-12-13/P261213-03_1.mp4",
+ "renderer": "md_render2",
+ "duration": 42.02,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.49,
+ "music": "calm",
+ "background_style": "before-and-after record fix / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Bitcoin developers just named their top priority: new signatures built for the quantum era. Nine developers signed the statement on December third. Their goal is draft proposals by the end of January. They also say they know of no concrete attacks.",
+   "heard": "Bitcoin developers just named their top priority, new signatures built for the quantum era. Nine developers signed the statement on December 3rd. Their goal is draft proposals by the end of January. They also say they know of no concrete attacks.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "There's no migration plan yet, so here's what it means for your records. In this sample, a move to the holder's own new wallet got logged as a sale. Fixed, it's a transfer between your own wallets, and the IRS FAQ calls that non-taxable.",
+   "heard": "There's no migration plan yet, so here's what it means for your records. In this sample, a move to the holder's own new wallet got logged as a sale. Fixed. It's a transfer between your own wallets, and the IRS FAQ calls that non-taxable.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "A saved list of your own addresses makes that match easy. Would your software know both wallets are yours? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "A saved list of your own addresses makes that match easy. Would your software know both wallets are yours? That's the Money Diff. Follow for the Daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.32,
+    0.47
+   ],
+   "model_gaps": [
+    0.32,
+    0.47
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.34,
+    0.33
+   ],
+   "model_gaps": [
+    0.34,
+    0.33
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.49,
+    0.3
+   ],
+   "model_gaps": [
+    0.49,
+    0.22
+   ]
+  }
+ ]
+}
