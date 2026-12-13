@@ -1,0 +1,63 @@
+{
+"version": 2,
+"topic": "ETHEREUM STAKING · THE LINE FLIPPED",
+"music": "calm",
+"bg": {
+"template": "ba",
+"type": "N",
+"accent": "v2"
+},
+"scenes": [
+{
+"pause_after": 0.45,
+"frames": [
+{
+"say": "About one point four seven million ether is queued to leave Ethereum staking, CoinDesk reports, citing Ethwatch.",
+"cap": "About 1.47 million ether is queued to leave Ethereum staking, CoinDesk reports, citing Ethwatch.",
+"html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero pop'>1.47M ETH</div><div class='h in' style='--d:.4s;font-size:60px'>queued to EXIT staking</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk, Dec 13 · Ethwatch data</div>"
+},
+{
+"say": "CoinDesk puts that at roughly two point two billion dollars.",
+"cap": "CoinDesk puts that at roughly $2.2 billion.",
+"html": "<div class='hero pop' style='font-size:180px'>~$2.2B</div><div class='src fade' style='--d:.6s;font-size:34px'>CoinDesk estimate</div>"
+}
+]
+},
+{
+"pause_after": 0.45,
+"frames": [
+{
+"say": "In October, the line ran the other way, with nearly one point five million ether waiting to start staking.",
+"cap": "In October, the line ran the other way, with nearly 1.5 million ether waiting to start staking.",
+"html": "<span class='tag in'>THE LINE FLIPPED</span><div class='ba'><div class='card in'>Oct 5: ~1.5M ETH waiting to ENTER<small>similar 25-day delay</small></div><div class='arrow in' style='--d:.5s'>↓</div><div class='card red in' style='--d:.8s'>Dec 13: ~1.47M ETH waiting to EXIT<small>25 days 11 hours</small></div></div><div class='src fade' style='--d:1s;font-size:34px'>CoinDesk</div>"
+},
+{
+"say": "Now the exit wait is twenty-five days and eleven hours, with just four hundred five thousand ether waiting to enter.",
+"cap": "Now the exit wait is 25 days and 11 hours, with just 405,000 ether waiting to enter.",
+"html": "<div class='hero pop'>25d 11h</div><div class='t in' style='--d:.4s'>exit wait · 405K ETH waiting to enter</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk · Ethwatch</div>"
+}
+]
+},
+{
+"pause_after": 0.45,
+"frames": [
+{
+"say": "What the queue doesn't show is why. CoinDesk says it doesn't reveal whether holders plan to sell, switch services, or just take back control.",
+"cap": "What the queue doesn't show is why. CoinDesk says it doesn't reveal whether holders plan to sell, switch services, or just take back control.",
+"html": "<div class='card in'>Why are they leaving?<small>The queue doesn't say: sell, switch services or take back control</small></div><div class='src fade' style='--d:.5s;font-size:34px'>CoinDesk</div>"
+},
+{
+"say": "Would you wait twenty-five days in the exit queue?",
+"cap": "Would you wait 25 days in the exit queue?",
+"align": "center",
+"html": "<div class='h in' style='align-self:center'>Would you wait 25 days in the exit queue?</div>"
+},
+{
+"say": "That's the Money Diff. Follow for the daily Money Diff.",
+"align": "center",
+"html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+}
+]
+}
+]
+}

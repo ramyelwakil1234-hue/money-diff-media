@@ -1,0 +1,73 @@
+{
+ "file": "P261213-07_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.85,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.35,
+ "music": "calm",
+ "background_style": "yes-or-no game / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Twenty-nine physical bitcoin collectibles, holding six hundred thirty-four bitcoin. CoinDesk reports about thirty-one million dollars in bitcoin moved on Saturday.",
+   "heard": "29 physical Bitcoin collectibles, holding 634 Bitcoin. CoinDesk reports about $31 million in Bitcoin moved on Saturday.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Yes or no. Did it happen fast? Yes. Twenty-six addresses spent within two hours. Do the records show if anyone broke the seals? No. CoinDesk says they can't show that.",
+   "heard": "Yes or no, did it happen fast? Yes, 26 addresses spent within two hours. Do the records show if anyone broke the seals? No, CoinDesk says they can't show that.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "And as of December twelfth, sixteen thousand nine hundred thirty-seven of these old addresses had never been spent from. Would you ever unseal one? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "And as of December 12th, 16,937 of these old addresses had never been spent from. Would you ever unseal one? That's the money diff. Follow for the daily money diff.",
+   "ratio": 0.984,
+   "diffs": [
+    [
+     "replace",
+     "twelfth",
+     "twelve"
+    ]
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3,
+    0.3,
+    0.35
+   ],
+   "model_gaps": [
+    0.26,
+    0.26,
+    0.35
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.31,
+    0.3
+   ],
+   "model_gaps": [
+    0.31,
+    0.3
+   ]
+  }
+ ]
+}

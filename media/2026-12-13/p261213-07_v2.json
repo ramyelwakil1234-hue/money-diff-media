@@ -1,0 +1,72 @@
+{
+"version": 2,
+"topic": "CASASCIUS COINS · BITCOIN RECORDS",
+"music": "calm",
+"bg": {
+"template": "yesno",
+"type": "N",
+"accent": "v2"
+},
+"scenes": [
+{
+"pause_after": 0.45,
+"frames": [
+{
+"say": "Twenty-nine physical bitcoin collectibles, holding six hundred thirty-four bitcoin.",
+"cap": "29 physical bitcoin collectibles, holding 634 bitcoin.",
+"html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero pop'><b class=count data-to=\"634\" data-fmt=\"{} BTC\" data-dur=\"1.2\">634 BTC</b></div><div class='h in' style='--d:.4s;font-size:60px'>29 Casascius collectibles</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk, Dec 13</div>"
+},
+{
+"say": "CoinDesk reports about thirty-one million dollars in bitcoin moved on Saturday.",
+"cap": "CoinDesk reports about $31 million in bitcoin moved on Saturday.",
+"html": "<div class='hero pop' style='font-size:190px'>~$31M</div><div class='t in' style='--d:.4s'>moved on Saturday, Dec 12</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk report</div>"
+}
+]
+},
+{
+"pause_after": 0.4,
+"frames": [
+{
+"say": "Yes or no. Did it happen fast?",
+"cap": "Yes or no. Did it happen fast?",
+"html": "<span class='tag in'>YES OR NO</span><div class='h in' style='--d:.2s;align-self:center'>Did it happen fast?</div>"
+},
+{
+"say": "Yes. Twenty-six addresses spent within two hours.",
+"cap": "Yes. 26 addresses spent within two hours.",
+"html": "<span class='tag'>DID IT HAPPEN FAST?</span><div class='yn pop' style='align-self:center;color:#5fd38d'>YES</div><div class='t in' style='--d:.5s'>26 addresses · 03:37 to 05:34 UTC</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk, citing a Dec 12 analysis</div>"
+},
+{
+"say": "Do the records show if anyone broke the seals?",
+"cap": "Do the records show if anyone broke the seals?",
+"html": "<span class='tag in'>YES OR NO</span><div class='h in' style='--d:.2s;align-self:center'>Do records show broken seals?</div>"
+},
+{
+"say": "No. CoinDesk says they can't show that.",
+"cap": "No. CoinDesk says they can't show that.",
+"html": "<span class='tag'>DO RECORDS SHOW BROKEN SEALS?</span><div class='yn pop' style='align-self:center;color:#ff5c5c'>NO</div><div class='t in' style='--d:.5s'>Public records show coins moving, not seals</div><div class='src fade' style='--d:.7s;font-size:34px'>CoinDesk</div>"
+}
+]
+},
+{
+"pause_after": 0.45,
+"frames": [
+{
+"say": "And as of December twelfth, sixteen thousand nine hundred thirty-seven of these old addresses had never been spent from.",
+"cap": "And as of December 12th, 16,937 of these old addresses had never been spent from.",
+"html": "<div class='card in'>Still unspent, as of Dec 12<small>16,937 old addresses · 33,839 BTC</small></div><div class='src fade' style='--d:.5s;font-size:34px'>CoinDesk</div>"
+},
+{
+"say": "Would you ever unseal one?",
+"align": "center",
+"html": "<div class='h in' style='align-self:center'>Would you ever unseal one?</div>"
+},
+{
+"say": "That's the Money Diff. Follow for the daily Money Diff.",
+"align": "center",
+"html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+}
+]
+}
+]
+}
