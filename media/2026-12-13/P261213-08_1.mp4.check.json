@@ -1,0 +1,63 @@
+{
+ "file": "media/2026-12-13/P261213-08_1.mp4",
+ "renderer": "md_render2",
+ "duration": 41.99,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.38,
+ "music": "calm",
+ "background_style": "before-and-after record fix / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "About one point four seven million ether is queued to leave Ethereum staking, CoinDesk reports, citing Ethwatch. CoinDesk puts that at roughly two point two billion dollars.",
+   "heard": "About 1.47 million Ether is queued to leave Ethereum staking. CoinDesk reports, citing Ethwatch. CoinDesk puts that at roughly $2.2 billion.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "In October, the line ran the other way, with nearly one point five million ether waiting to start staking. Now the exit wait is twenty-five days and eleven hours, with just four hundred five thousand ether waiting to enter.",
+   "heard": "In October, the line ran the other way, with nearly 1.5 million ether waiting to start staking. Now, the exit wait is 25 days and 11 hours, with just 405,000 ether waiting to enter.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "What the queue doesn't show is why. CoinDesk says it doesn't reveal whether holders plan to sell, switch services, or just take back control. Would you wait twenty-five days to get your coins back? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "What the queue doesn't show is why. CoinDesk says it doesn't reveal whether holders plan to sell, switch services, or just take back control. Would you wait 25 days to get your coins back? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.25
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.17
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.38,
+    0.32
+   ],
+   "model_gaps": [
+    0.38,
+    0.32
+   ]
+  }
+ ]
+}
