@@ -1,0 +1,67 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/08b8a1e6-374a-524e-8acf-c99af8bb797a/scratchpad/r/P261213-03_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 44.53,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.54,
+ "music": "calm",
+ "background_style": "before-and-after record fix / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Nine Bitcoin developers made post-quantum signatures their priority, reiterated by Tim Ruffing on December 12. Nine developers signed the statement on December third. Their goal is draft proposals by the end of January. They also say they know of no concrete attacks.",
+   "heard": "Nine Bitcoin developers made post-quantum signatures their priority, reiterated by Tim Ruffing on December 12. Nine developers signed the statement on December 3. Their goal is draft proposals by the end of January. They also say they know of no concrete attacks.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The proposals still need public review and adoption. In this sample, a move to the holder's own new wallet got logged as a sale. Fixed, it's a transfer between your own wallets. The self-transfer itself is not taxable; this sample excludes fees.",
+   "heard": "The proposals still need public review and adoption. In this sample, a move to the holder's own new wallet got logged as a sale. Fixed. It's a transfer between your own wallets. The self-transfer itself is not taxable. This sample excludes fees.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "A saved list of your own addresses makes that match easy. Would your software know both wallets are yours? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "A saved list of your own addresses makes that match easy. Would your software know both wallets are yours? That's the Money Diff. Follow for the Daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.54,
+    0.52
+   ],
+   "model_gaps": [
+    0.54,
+    0.52
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3,
+    0.42
+   ],
+   "model_gaps": [
+    0.26,
+    0.42
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.49,
+    0.3
+   ],
+   "model_gaps": [
+    0.49,
+    0.22
+   ]
+  }
+ ]
+}

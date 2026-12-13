@@ -1,0 +1,80 @@
+{
+ "file": "/tmp/claude-0/-home-claude-money-diff-media/08b8a1e6-374a-524e-8acf-c99af8bb797a/scratchpad/r/P261213-04_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 43.83,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.51,
+ "music": "calm",
+ "background_style": "yes-or-no game / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Four sample crypto moves, assuming coins held as capital assets and no transfer fees. Which can trigger a gain or loss?",
+   "heard": "For sample crypto moves, assuming coins held as capital assets and no transfer fees, which can trigger a gain or loss.",
+   "ratio": 0.995,
+   "diffs": [
+    [
+     "replace",
+     "four",
+     "for"
+    ]
+   ]
+  },
+  {
+   "script": "One, buying a coin with dollars. No, that buy sets your cost basis. Two, swapping one coin for another. Yes, a swap can trigger a capital gain or loss.",
+   "heard": "1. Buying a coin with dollars. No, that buy sets your cost basis. 2. Swapping one coin for another. Yes, a swap can trigger a capital gain or loss.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Three, moving coins from an exchange to your own wallet. No, the FAQ calls that non-taxable. Four, paying a freelancer in crypto. Paying a freelancer can also trigger a capital gain or loss.",
+   "heard": "3. Moving coins from an exchange to your own wallet. No, the FAQ calls that non-taxable. 4. Paying a freelancer in crypto. Paying a freelancer can also trigger a capital gain or loss.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "These FAQs generally cover transactions before 2025. Which one would your records get wrong? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "These FAQs generally cover transactions before 2025. Which one would your records get wrong? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.38
+   ],
+   "model_gaps": [
+    0.38
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.23
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.51,
+    0.32
+   ],
+   "model_gaps": [
+    0.51,
+    0.32
+   ]
+  }
+ ]
+}
