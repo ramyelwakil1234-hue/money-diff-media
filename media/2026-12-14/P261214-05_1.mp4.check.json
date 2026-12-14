@@ -1,0 +1,84 @@
+{
+ "file": "media/2026-12-14/P261214-05_1.mp4",
+ "renderer": "md_render2",
+ "duration": 32.66,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.3,
+ "music": "calm",
+ "background_style": "before-and-after record fix / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Eighteen point five million dollars in customer funds, in limbo.",
+   "heard": "$18.5 million in customer funds in Limbo.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "CoinDesk reports Australian crypto app Bamboo froze withdrawals. It says about ten thousand six hundred active customers are affected, and the first creditors' meeting is December twenty-second.",
+   "heard": "CoinDesk reports Australian crypto app Bamboo froze withdrawals. It says about 10,600 active customers are affected and the first creditors meeting is December 22nd.",
+   "ratio": 0.997,
+   "diffs": [
+    [
+     "replace",
+     "creditors'",
+     "creditors"
+    ]
+   ]
+  },
+  {
+   "script": "If an app you use ever freezes, the app's screen is not your record. Keep regular exports of your balance, deposits and withdrawals, so you can prove a past balance.",
+   "heard": "If an app you use ever freezes, the app screen is not your record. Keep regular exports of your balance, deposits and withdrawals so you can prove a past balance.",
+   "ratio": 0.992,
+   "diffs": [
+    [
+     "replace",
+     "app's",
+     "app"
+    ]
+   ]
+  },
+  {
+   "script": "Could you prove your balance today? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Could you prove your balance today? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.11
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.3
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.26
+   ]
+  }
+ ]
+}

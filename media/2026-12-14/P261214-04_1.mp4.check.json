@@ -1,0 +1,104 @@
+{
+ "file": "media/2026-12-14/P261214-04_1.mp4",
+ "renderer": "md_render2",
+ "duration": 43.97,
+ "lufs": -14.3,
+ "true_peak": -1.9,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.6,
+ "music": "calm",
+ "background_style": "form close-up / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Why would a Form 1099-DA leave your cost basis blank?",
+   "heard": "Why would a Form 1099-DA leave your cost basis blank?",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "For 2026, the IRS instructions call a coin covered only if it was acquired after 2025, in that broker's custodial account. Coins transferred in are non-covered.",
+   "heard": "For 2026, the IRS instructions call a coin covered only if it was acquired after 2025 in that broker's custodial account. Coins transferred in are non-covered.",
+   "ratio": 0.966,
+   "diffs": [
+    [
+     "replace",
+     "two thousand",
+     "twenty"
+    ]
+   ]
+  },
+  {
+   "script": "For those, the broker isn't required to report basis, and checks box nine. Sample: you bought half a bitcoin in 2022, moved it to an exchange, then sold it this year.",
+   "heard": "For those, the broker isn't required to report basis and checks box nine. Sample, you bought half a Bitcoin in 2022, moved it to an exchange, then sold it this year.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Your form may show proceeds with no basis. Your own buy record fills that gap. Keep that buy record and the transfer-in date.",
+   "heard": "Your form may show proceeds with no basis. Your own by record fills that gap. Keep that by record and the transfer in date.",
+   "ratio": 0.989,
+   "diffs": [
+    [
+     "replace",
+     "buy",
+     "by"
+    ],
+    [
+     "replace",
+     "buy",
+     "by"
+    ]
+   ]
+  },
+  {
+   "script": "Does your exchange know what you paid? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Does your exchange know what you paid? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.6
+   ],
+   "model_gaps": [
+    0.6
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.51
+   ],
+   "model_gaps": [
+    0.51
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.26
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  }
+ ]
+}
