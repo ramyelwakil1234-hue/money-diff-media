@@ -1,0 +1,99 @@
+{
+ "file": "media/2026-12-14/P261214-04_3.mp4",
+ "renderer": "md_render2",
+ "duration": 41.3,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.43,
+ "music": "calm",
+ "background_style": "form close-up / E tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Why can Form ten ninety-nine D A leave basis blank?",
+   "heard": "Y can form 1099D, a leave basis blank.",
+   "ratio": 0.974,
+   "diffs": [
+    [
+     "replace",
+     "why",
+     "y"
+    ]
+   ]
+  },
+  {
+   "script": "For 2026, covered assets are generally acquired after 2025 and held in that broker's custody until sold. Transferred-in coins are noncovered.",
+   "heard": "For 2026, covered assets are generally acquired after 2025 and held in that broker's custody until sold. Transferred in coins are non-covered.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "noncovered",
+     "non covered"
+    ]
+   ]
+  },
+  {
+   "script": "A broker may check box nine and omit basis, or report basis voluntarily. Sample: half a bitcoin bought in 2022, transferred in, then sold in 2026.",
+   "heard": "A broker may check box 9 and omit basis or report basis voluntarily. Sample. Half a Bitcoin bought in 2022, transferred in, then sold in 2026.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "The original purchase record helps establish adjusted basis. Keep the purchase and transfer records.",
+   "heard": "The original purchase record helps establish adjusted basis. Keep the purchase and transfer records.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Does your exchange know what you paid? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Does your exchange know what you paid? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.43
+   ],
+   "model_gaps": [
+    0.43
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.11
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.27
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  }
+ ]
+}
