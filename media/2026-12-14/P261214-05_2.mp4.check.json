@@ -1,0 +1,63 @@
+{
+ "file": "/tmp/out/P261214-05_2.mp4",
+ "renderer": "md_render2",
+ "duration": 19.2,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.3,
+ "music": "calm",
+ "background_style": "before-and-after record fix / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Bamboo froze withdrawals, affecting about 28 million Australian dollars in customer investments.",
+   "heard": "Bamboo froze withdrawals, affecting about $28 million Australian dollars in customer investments.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Administrators say recoveries are uncertain. Saved transaction exports help document past balances.",
+   "heard": "Administrators say recoveries are uncertain. Save transaction exports help document past balances.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "saved",
+     "save"
+    ]
+   ]
+  },
+  {
+   "script": "What records do you keep? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "What records do you keep? That's the Money Diff. Follow for the Daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.03
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.28
+   ]
+  }
+ ]
+}

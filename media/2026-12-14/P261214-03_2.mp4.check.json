@@ -1,0 +1,81 @@
+{
+ "file": "/tmp/out/P261214-03_2.mp4",
+ "renderer": "md_render2",
+ "duration": 41.12,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.33,
+ "music": "calm",
+ "background_style": "yes-or-no game / H tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Over thirty billion dollars in bitcoin moved in about a week. Three questions, yes or no.",
+   "heard": "Over $30 billion in Bitcoin moved in about a week. Three questions, yes or no.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "One. Did it leave quantum-vulnerable addresses after the NSA's December second warning? Yes, Chainalysis says.",
+   "heard": "One, did it leave quantum vulnerable addresses after the NSA's December 2 warning? Yes, chainalysis says.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Two. Does it say coins are being cracked today? No. It says they could theoretically be targeted.",
+   "heard": "2. Does it say coins are being cracked today? No. It says they could theoretically be targeted.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Three. Is moving coins between wallets you own a sale? Moving coins between wallets you own is not a taxable transfer itself, but crypto used for fees can be a separate disposal. Keep the transaction ID, both addresses, date and fee.",
+   "heard": "3. Is moving coins between wallets you own a sale? Moving coins between wallets you own is not a taxable transfer itself, but crypto used for fees can be a separate disposal. Keep the transaction ID, both addresses, date and fee.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "What transfer details do you keep? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "What transfer details do you keep? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.3,
+    0.3
+   ],
+   "model_gaps": [
+    0.13,
+    0.29
+   ]
+  },
+  {
+   "scene": 5,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  }
+ ]
+}
