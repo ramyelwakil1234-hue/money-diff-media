@@ -1,0 +1,26 @@
+{"version": 2, "topic": "ETHERSCAN · SECURITY NOTICE", "music": "calm", "bg": {"template": "form", "type": "N", "accent": "v2"},
+ "scenes": [
+  {"pause_after": 0.4, "frames": [
+   {"say": "Etherscan says it found exploitation on some of its servers.",
+    "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='h' style='font-size:62px'>Etherscan: servers exploited</div><div class='form'><div class='fq'>Etherscan status page · Dec 14, 06:17 UTC</div><div class='opt'><i class='box on' style='--td:.5s'></i>Status: Investigating</div><div class='opt' style='color:#d43c3c'>\"exploitation on some of our servers\"</div></div>"}
+  ]},
+  {"pause_after": 0.4, "frames": [
+   {"say": "Its status page ties it to two recently disclosed flaws affecting Microsoft's A S P dot NET and I I S.",
+    "cap": "Its status page ties it to two recently disclosed flaws affecting Microsoft's ASP.NET and IIS.",
+    "html": "<div class='form in'><div class='fq'>Named by Etherscan</div><div class='opt'>NemesIIS · CVE-2026-142748</div><div class='opt'>IIS2Bleed · CVE-2026-145705</div></div><div class='src fade' style='--d:0.6s;font-size:34px'>status.etherscan.io</div>"},
+   {"say": "It says it is patching, rotating keys and credentials, and still investigating the scope and impact.",
+    "html": "<div class='form in'><div class='fq'>What Etherscan says it is doing</div><div class='opt'><i class='box on' style='--td:.3s'></i>Applying patches</div><div class='opt'><i class='box on' style='--td:.7s'></i>Rotating keys and credentials</div><div class='opt'><i class='box' style='--td:1.1s'></i>Scope and impact: still investigating</div></div>", "sfx": "tick", "sfx_at": 0.7}
+  ]},
+  {"pause_after": 0.4, "frames": [
+   {"say": "The page does not say whether user data or funds were affected.",
+    "html": "<div class='card red in'>User data or funds affected?<small>the page doesn't say</small></div>"},
+   {"say": "It does say Etherscan will never ask for your private keys or seed phrases.",
+    "html": "<div class='card grn in'>Never asks for keys or seed phrases<small>per Etherscan's status page</small></div>"}
+  ]},
+  {"pause_after": 0.35, "frames": [
+   {"say": "Have you seen a message claiming to be Etherscan?", "align": "center",
+    "html": "<div class='h in' style='align-self:center'>Seen a message claiming to be Etherscan?</div>"},
+   {"say": "That's the Money Diff. Follow for the daily Money Diff.", "align": "center",
+    "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"}
+  ]}
+ ]}

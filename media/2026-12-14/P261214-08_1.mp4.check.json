@@ -1,0 +1,80 @@
+{
+ "file": "media/2026-12-14/P261214-08_1.mp4",
+ "renderer": "md_render2",
+ "duration": 32.73,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.5,
+ "music": "calm",
+ "background_style": "chart story / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Bitcoin's daily close fell about twenty-seven percent in three days, per CoinGecko. From fifty-eight thousand, eight hundred ninety dollars on December second, to forty-three thousand and forty-two on December fifth.",
+   "heard": "Bitcoin's daily close fell about 27% in three days per coin get go from 58 thousand eight hundred ninety dollars on December 2nd to 43 thousand and 42 on December 5th.",
+   "ratio": 0.966,
+   "diffs": [
+    [
+     "delete",
+     "percent",
+     ""
+    ],
+    [
+     "replace",
+     "coingecko",
+     "coin get go"
+    ]
+   ]
+  },
+  {
+   "script": "Since then, eight daily closes have stayed between about forty-six and fifty thousand dollars. Sunday's close was forty-seven thousand, five hundred seventy-seven dollars.",
+   "heard": "Since then, eight daily closes have stayed between about $46,000 and $50,000. Sunday's close was $47,577.",
+   "ratio": 0.979,
+   "diffs": [
+    [
+     "insert",
+     "",
+     "thousand"
+    ]
+   ]
+  },
+  {
+   "script": "A chart shows the move, not the reason. How often do you check the price? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "A chart shows the move, not the reason. How often do you check the price? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.05
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.5
+   ],
+   "model_gaps": [
+    0.5
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.35,
+    0.3
+   ],
+   "model_gaps": [
+    0.35,
+    0.27
+   ]
+  }
+ ]
+}

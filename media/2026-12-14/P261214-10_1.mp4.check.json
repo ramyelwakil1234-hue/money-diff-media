@@ -1,0 +1,78 @@
+{
+ "file": "media/2026-12-14/P261214-10_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.35,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.55,
+ "music": "calm",
+ "background_style": "form close-up / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Etherscan says it found exploitation on some of its servers.",
+   "heard": "Etherscan says it found exploitation on some of its servers.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Its status page ties it to two recently disclosed flaws affecting Microsoft's A S P dot NET and I I S. It says it is patching, rotating keys and credentials, and still investigating the scope and impact.",
+   "heard": "Its status page ties it to two recently disclosed flaws affecting Microsoft's SP.NET and IIS. It says it is patching, rotating keys and credentials, and still investigating the scope and impact.",
+   "ratio": 0.987,
+   "diffs": [
+    [
+     "replace",
+     "asp dot",
+     "sp"
+    ]
+   ]
+  },
+  {
+   "script": "The page does not say whether user data or funds were affected. It does say Etherscan will never ask for your private keys or seed phrases.",
+   "heard": "The page does not say whether user data or funds were affected. It does say Etherscan will never ask for your private keys or seed phrases.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Have you seen a message claiming to be Etherscan? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Have you seen a message claiming to be Etherscan? That's the Money Diff. Follow for the daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.55
+   ],
+   "model_gaps": [
+    0.55
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.25
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{"version": 2, "topic": "BITCOIN · DAILY CLOSE", "music": "calm", "bg": {"template": "chart", "type": "N", "accent": "v2"},
+ "scenes": [
+  {"pause_after": 0.4, "frames": [
+   {"say": "Bitcoin's daily close fell about twenty-seven percent in three days, per CoinGecko.",
+    "cap": "Bitcoin's daily close fell about 27% in three days, per CoinGecko.",
+    "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero r' style='font-size:230px;letter-spacing:-5px;line-height:1'>-27%</div><div class='h' style='font-size:60px'>Bitcoin in 3 days: Dec 2 to Dec 5</div><div class='src' style='font-size:34px'>CoinGecko, daily close, UTC</div>"},
+   {"say": "From fifty-eight thousand, eight hundred ninety dollars on December second, to forty-three thousand and forty-two on December fifth.",
+    "cap": "From $58,890 on Dec 2 to $43,042 on Dec 5.",
+    "html": "{{chart from=2026-12-01 to=2026-12-13 d=0.1}}<div class='t fade' style='--d:.4s'>Dec 2: $58,890 → Dec 5: $43,042</div>", "sfx": "whoosh", "sfx_at": 0.1}
+  ]},
+  {"pause_after": 0.4, "frames": [
+   {"say": "Since then, eight daily closes have stayed between about forty-six and fifty thousand dollars.",
+    "cap": "Since then, 8 daily closes have stayed between about $46K and $50K.",
+    "html": "<div class='card in'>Dec 6 to Dec 13<small>8 closes · low $46,403 · high $50,425</small></div><div class='src fade' style='--d:0.6s;font-size:34px'>CoinGecko, daily close, UTC</div>"},
+   {"say": "Sunday's close was forty-seven thousand, five hundred seventy-seven dollars.",
+    "cap": "Sunday's close: $47,577.",
+    "html": "<div class='hero pop' style='--d:.1s;font-size:200px'><b class='count' data-to='47577' data-fmt='${}' data-dur='1.0' data-d='0.1'>$47,577</b></div><div class='src fade' style='--d:.5s;font-size:38px'>Dec 13, 2026 · CoinGecko, daily close, UTC</div>"}
+  ]},
+  {"pause_after": 0.35, "frames": [
+   {"say": "A chart shows the move, not the reason.",
+    "html": "<div class='card red left' style='--d:.1s'>The move, not the reason<small>no forecast here</small></div>"},
+   {"say": "How often do you check the price?", "align": "center",
+    "html": "<div class='h in' style='align-self:center'>How often do you check the price?</div>"},
+   {"say": "That's the Money Diff. Follow for the daily Money Diff.", "align": "center",
+    "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"}
+  ]}
+ ]}
