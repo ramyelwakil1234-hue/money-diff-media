@@ -1,0 +1,74 @@
+{
+ "file": "media/2026-12-15/P261215-09_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.59,
+ "lufs": -14.3,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.31,
+ "sentence_gap_max": 0.45,
+ "music": "calm",
+ "background_style": "yes-or-no game / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Circle set March thirty-first, twenty twenty-seven, as its target to make its most sensitive keys quantum-safe. That covers administration, minting and custody keys for U S D C, E U R C and six other products.",
+   "heard": "Circle set March 31, 2027, as its target to make its most sensitive keys quantum safe. That covers administration, minting and custody keys for USDC, EURC, and six other products.",
+   "ratio": 0.966,
+   "diffs": [
+    [
+     "replace",
+     "twenty",
+     "two thousand"
+    ],
+    [
+     "replace",
+     "usdceurc",
+     "usdc eurc"
+    ]
+   ]
+  },
+  {
+   "script": "A deadline for holders? No. This is Circle's own target. Do holders need to act today? Circle says no action is required today. Will Circle ask for your recovery phrase? No. Circle says it never will.",
+   "heard": "A deadline for holders? No, this is Circle's own target. Do holders need to act today? Circle says no action is required today. Will Circle ask for your recovery phrase? No. Circle says it never will.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Would you spot a fake upgrade message? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Would you spot a fake upgrade message? That's the Money Diff. Follow for the Daily Money Diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.45
+   ],
+   "model_gaps": [
+    0.45
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.39,
+    0.39
+   ],
+   "model_gaps": [
+    0.39,
+    0.39
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.31
+   ],
+   "model_gaps": [
+    0.31
+   ]
+  }
+ ]
+}
