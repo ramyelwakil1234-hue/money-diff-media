@@ -1,0 +1,86 @@
+{
+ "file": "media/2026-12-15/P261215-03_1.mp4",
+ "renderer": "md_render2",
+ "duration": 33.03,
+ "lufs": -14.2,
+ "true_peak": -2.1,
+ "sentence_gap_min": 0.33,
+ "sentence_gap_max": 0.61,
+ "music": "calm",
+ "background_style": "before-and-after record fix / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "A Cayman Islands court put three provisional liquidators in charge of BitMart's parent company.",
+   "heard": "A Cayman Islands court put three provisional liquidators in charge of Bit Mart's parent company.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "bitmart's",
+     "bit mart's"
+    ]
+   ]
+  },
+  {
+   "script": "CoinDesk reports the court suspended the powers of the board. That includes assets held for customers.",
+   "heard": "CoinDesk reports the court suspended the powers of the board. That includes assets held for customers.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Withdrawals remain suspended, and the liquidators are not yet accepting claims. Preliminary findings are due January sixth, with a hearing on January twentieth. The court made no finding of wrongdoing.",
+   "heard": "Withdrawals remain suspended, and the liquidators are not yet accepting claims. Preliminary findings are due January 6th, with a hearing on January 20th. The court made no finding of wrongdoing.",
+   "ratio": 0.994,
+   "diffs": [
+    [
+     "replace",
+     "sixth",
+     "six"
+    ]
+   ]
+  },
+  {
+   "script": "If an exchange froze tomorrow, could you prove your balance? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "If an exchange froze tomorrow, could you prove your balance? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [],
+   "model_gaps": []
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.33
+   ],
+   "model_gaps": [
+    0.33
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.42,
+    0.61
+   ],
+   "model_gaps": [
+    0.42,
+    0.61
+   ]
+  },
+  {
+   "scene": 4,
+   "sentence_gaps": [
+    0.35
+   ],
+   "model_gaps": [
+    0.35
+   ]
+  }
+ ]
+}
