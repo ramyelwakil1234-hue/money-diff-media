@@ -1,0 +1,59 @@
+{
+ "version": 2,
+ "topic": "QUANTUM SERIES · BITCOIN",
+ "music": "calm",
+ "bg": {
+  "template": "form",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Chainalysis says over thirty billion dollars in bitcoin moved out of quantum-vulnerable addresses in about a week.",
+     "cap": "Chainalysis says over $30 billion in bitcoin moved out of quantum-vulnerable addresses in about a week.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='hero y' style='font-size:240px;letter-spacing:-5px;line-height:1'>$30B+</div><div class='h' style='font-size:62px'>Bitcoin moved off quantum-exposed addresses</div><div class='src' style='font-size:34px'>Chainalysis, Dec 11, 2026 · actual figures, not sample</div>"
+    },
+    {
+     "say": "That's over six hundred ten thousand transactions, after the N S A's December second warning.",
+     "cap": "That's 610,000+ transactions, after the NSA's Dec 2 warning.",
+     "html": "<div class='form in'><div class='fq'>Chainalysis report · Dec 11, 2026</div><div class='opt'><i class='box on' style='--td:.3s'></i>More than $30 billion moved</div><div class='opt'><i class='box on' style='--td:.7s'></i>610,000+ transactions</div><div class='opt'><i class='box on' style='--td:1.1s'></i>About a week, after the NSA's Dec 2 warning</div></div>",
+     "sfx": "tick",
+     "sfx_at": 0.7
+    }
+   ]
+  },
+  {
+   "pause_after": 0.4,
+   "frames": [
+    {
+     "say": "Bitcoin at an address with an exposed public key could, in theory, be stolen by a powerful enough quantum computer.",
+     "cap": "Bitcoin at an address with an exposed public key could, in theory, be stolen by a powerful enough quantum computer.",
+     "html": "<div class='card in'>Bitcoin at an exposed-key address could theoretically be stolen by a sufficiently powerful quantum computer.<small>per Chainalysis</small></div>"
+    },
+    {
+     "say": "The share of bitcoin in those addresses fell from thirty-five point nine to thirty-three percent.",
+     "cap": "The share of bitcoin in those addresses fell from 35.9% to 33%.",
+     "html": "<div class='hero pop' style='--d:.1s;font-size:200px'><b class='count' data-from='35.9' data-to='33' data-dec='1' data-fmt='{}%' data-dur='1.0' data-d='0.1'>33.0%</b></div><div class='t fade' style='--d:.5s'>was 35.9% before the move</div><div class='src fade' style='--d:.6s;font-size:34px'>Chainalysis, Dec 11, 2026</div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.35,
+   "frames": [
+    {
+     "say": "Do you know if your coins sit at an exposed public key?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Do you know if your coins sit at an exposed public key?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "file": "media/2026-12-15/P261215-08_v2_1.mp4",
+ "renderer": "md_render2",
+ "duration": 34.2,
+ "lufs": -14.2,
+ "true_peak": -2.2,
+ "sentence_gap_min": 0.3,
+ "sentence_gap_max": 0.42,
+ "music": "calm",
+ "background_style": "form close-up / N tint / accent v2",
+ "stt_ok": true,
+ "stt": [
+  {
+   "script": "Chainalysis says over thirty billion dollars in bitcoin moved out of quantum-vulnerable addresses in about a week. That's over six hundred ten thousand transactions, after the N S A's December second warning.",
+   "heard": "Chainalysis says over $30 billion in Bitcoin moved out of quantum vulnerable addresses in about a week. That's over 610,000 transactions after the NSA's December 2 warning.",
+   "ratio": 1.0,
+   "diffs": [
+    [
+     "replace",
+     "ns a's",
+     "nsa's"
+    ]
+   ]
+  },
+  {
+   "script": "Bitcoin at an address with an exposed public key could, in theory, be stolen by a powerful enough quantum computer. The share of bitcoin in those addresses fell from thirty-five point nine to thirty-three percent.",
+   "heard": "Bitcoin at an address with an exposed public key could, in theory, be stolen by a powerful enough quantum computer. The share of Bitcoin in those addresses fell from 35.9 to 33 percent.",
+   "ratio": 1.0,
+   "diffs": []
+  },
+  {
+   "script": "Do you know if your coins sit at an exposed public key? That's the Money Diff. Follow for the daily Money Diff.",
+   "heard": "Do you know if your coins sit at an exposed public key? That's the money diff. Follow for the daily money diff.",
+   "ratio": 1.0,
+   "diffs": []
+  }
+ ],
+ "gaps": [
+  {
+   "scene": 1,
+   "sentence_gaps": [
+    0.42
+   ],
+   "model_gaps": [
+    0.42
+   ]
+  },
+  {
+   "scene": 2,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.26
+   ]
+  },
+  {
+   "scene": 3,
+   "sentence_gaps": [
+    0.3
+   ],
+   "model_gaps": [
+    0.3
+   ]
+  }
+ ]
+}

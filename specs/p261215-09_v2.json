@@ -1,0 +1,68 @@
+{
+ "version": 2,
+ "topic": "QUANTUM SERIES · USDC",
+ "music": "calm",
+ "bg": {
+  "template": "yesno",
+  "type": "N",
+  "accent": "v2"
+ },
+ "scenes": [
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "Circle set March thirty-first, twenty twenty-seven, as its target to make its most sensitive keys quantum-safe.",
+     "cap": "Circle set March 31, 2027 as its target to make its most sensitive keys quantum-safe.",
+     "html": "<span class='tag' style='background:#ffd24d;color:#0d1014'>MONEY DIFF</span><div class='h' style='font-size:78px'>Circle's quantum-safe target</div><div class='hero y' style='font-size:170px;letter-spacing:-4px;line-height:1'>Mar 31, 2027</div><div class='src' style='font-size:34px'>Circle blog, Dec 14, 2026</div>"
+    },
+    {
+     "say": "That covers administration, minting and custody keys for U S D C, E U R C and six other products.",
+     "cap": "That covers administration, minting and custody keys for USDC, EURC and 6 other products.",
+     "html": "<div class='card in'>Most sensitive keys<small>high-value administration, minting, custody · USDC, EURC, Arc, CCTP, Gateway, Circle Mint, cirBTC, USYC</small></div>"
+    }
+   ]
+  },
+  {
+   "pause_after": 0.3,
+   "frames": [
+    {
+     "say": "A deadline for holders? No. This is Circle's own target.",
+     "cap": "A deadline for holders? No. This is Circle's own target.",
+     "html": "<div class='h' style='font-size:70px'>A deadline for holders?</div><div class='yn no' style='align-self:center'>NO</div>",
+     "sfx": "pop",
+     "sfx_at": 0.9
+    },
+    {
+     "say": "Do U S D C and E U R C holders need to act today? Circle says no.",
+     "cap": "Do USDC and EURC holders need to act today? Circle says no.",
+     "html": "<div class='h' style='font-size:70px'>USDC and EURC holders: act today?</div><div class='yn no' style='align-self:center'>NO</div><div class='quote in' style='--d:.6s'>\"No action is required today.\"</div><div class='src fade' style='--d:.8s;font-size:34px'>Circle, Dec 14, 2026</div>",
+     "sfx": "pop",
+     "sfx_at": 0.9
+    },
+    {
+     "say": "Will Circle ask for your recovery phrase? No. Circle says it never will.",
+     "cap": "Will Circle ask for your recovery phrase? No. Circle says it never will.",
+     "html": "<div class='h' style='font-size:70px'>Asks for your recovery phrase?</div><div class='yn no' style='align-self:center'>NO</div><div class='src fade' style='--d:.8s;font-size:34px'>\"never ask for your private keys or recovery phrase\" · Circle</div>",
+     "sfx": "pop",
+     "sfx_at": 0.9
+    }
+   ]
+  },
+  {
+   "pause_after": 0.35,
+   "frames": [
+    {
+     "say": "Would you spot a fake upgrade message?",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>Would you spot a fake \"quantum upgrade\" message?</div>"
+    },
+    {
+     "say": "That's the Money Diff. Follow for the daily Money Diff.",
+     "align": "center",
+     "html": "<div class='h in' style='align-self:center'>That's the Money Diff.</div><div class='t in' style='--d:.4s;align-self:center'>Follow for the daily Money Diff</div>"
+    }
+   ]
+  }
+ ]
+}
